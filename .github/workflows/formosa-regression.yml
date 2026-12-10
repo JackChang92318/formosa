@@ -26,6 +26,8 @@ jobs:
       head: ${{ steps.range.outputs.head }}
       use_all: ${{ steps.range.outputs.use_all }}
     steps:
+      - name: Intentional failure test
+        run: exit 1
       - name: Check out repository
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
