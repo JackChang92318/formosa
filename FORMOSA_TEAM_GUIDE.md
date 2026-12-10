@@ -110,6 +110,47 @@ xmake test
 
 這是官方 CONTRIBUTING 的開發範例。成功後即可開始針對自己負責的元件開發，不必每位組員都先重跑完整 Regression。
 
+### 3.5 啟用團隊 Git Hook
+
+為避免建立 Pull Request 時誤選官方 FORMOSA Repository，團隊提供 `.githooks/pre-push`，在執行 `git push` 時自動顯示正確的團隊 PR 連結。
+
+首次 Clone 後，在專案目錄執行：
+
+```bash
+git config --show-origin --get core.hooksPath
+ls -la .git/hooks
+```
+
+確認沒有其他需要保留的自訂 Hook，再執行：
+
+```bash
+git config --local core.hooksPath .githooks
+```
+
+此設定只需執行一次，且只影響目前的 Repository，不會影響其他專案。
+
+往後正常使用：
+
+```bash
+git push
+```
+
+首次上傳新分支仍須設定遠端追蹤分支，例如：
+
+```bash
+git push -u origin feature/scheduler
+```
+
+Terminal 將顯示 Team Pull Request 連結，其目標為團隊 Repository 的 develop 分支。
+
+注意事項：
+
+- Git Hook 隨 Repository 一起下載及更新，但每位組員仍須在首次 Clone 後手動啟用。
+- Hook 只顯示連結，不會自動建立 PR，也不會阻擋 Push。
+- 連結在 Push 完成前顯示，因此必須確認 Push 成功後再使用。
+- 建立 PR 前仍須確認 Base Repository 為 JackChang92318/formosa，Base Branch 為 develop。
+- main、develop、upstream/*、Tag、刪除分支及非團隊 Repository 的 Push 不會產生團隊 PR 連結。
+
 ## 4. 日常工作流程（每位組員）
 
 ### 4.1 開始新任務
@@ -162,6 +203,8 @@ gh pr create --repo JackChang92318/formosa --base develop \
 ```
 
 送出前檢查 Files changed，確認沒有其他組員的無關修改、臨時測試文件、生成檔或秘密資訊。
+
+啟用團隊 Git Hook 後，請優先使用 Terminal 中 Team Pull Request 所提供的連結，不要直接使用 GitHub 預設提供的 PR 連結，以避免誤將 PR 提交至官方 FORMOSA Repository。
 
 ### 4.4 PR 描述範本（英文）
 
