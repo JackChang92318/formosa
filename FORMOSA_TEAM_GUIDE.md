@@ -1,7 +1,7 @@
 # FORMOSA 專題團隊開發手冊
 
 **CA2026 Term Project · 三人協作規範**
-版本：v1.1（2026-12-10）｜適用於團隊內部開發、測試及上游貢獻
+版本：v1.2（2026-12-10）｜適用於團隊內部開發、測試及上游貢獻
 
 > 本手冊補充 FORMOSA 官方 README 與 CONTRIBUTING，不取代官方規範。所有組員應先閱讀第 1–4 節；遇到 CI 失敗、分支落後或上游更新時，再查閱對應章節。分工與交付期限依團隊既有安排及課程公告，不在本手冊重新定義。
 
@@ -173,10 +173,18 @@ git diff
 git add <實際修改的檔案>
 git diff --cached
 git commit -m "feat: describe the actual change"
+
+# Local lint check before pushing
+git fetch origin
+pre-commit run --from-ref origin/develop --to-ref HEAD
+
+# Push only after lint passes
 git push -u origin feature/scheduler
 ```
 
 `<實際修改的檔案>` 是占位符，需換成真實路徑。避免不加檢查地 `git add .`。首次 Push 使用 `-u` 設定追蹤分支，後續可直接 `git push`。開發中可多次 Commit 與 Push，不需要每次都開 PR。
+
+每次 Push 前，應在 Nix 開發環境中執行上述 pre-commit 檢查。若檢查失敗或自動修改檔案，須檢查修改內容、重新 Commit 並再次執行檢查，確認通過後才能 Push。本機 Lint 不能取代 GitHub CI。
 
 建議 Commit 使用簡短英文、描述具體修改，如 `feat: add per-PC instruction counters`、`test: add divergent control-flow cases`、`fix: correct lane mask accounting`。這是團隊命名建議，不是 GitHub 強制規則。
 
@@ -241,6 +249,7 @@ git branch -d feature/scheduler
 
 | 目的 | 指令 |
 | --- | --- |
+| 本機 Lint | `pre-commit run --from-ref origin/develop --to-ref HEAD` |
 | 查看 workflows | `xmake workflow list` |
 | 針對 pipelined SM 設定 | `xmake f -m debug --workflow=simtix.pipelined_sm` |
 | 建置 | `xmake` |
@@ -353,6 +362,7 @@ git push -u origin upstream/scheduler
 
 - [ ] 工作分支從團隊 `develop` 建立，沒有修改 `main`。
 - [ ] 變更範圍符合分工，沒有夾帶無關檔案。
+- [ ] 已通過本機 pre-commit Lint 檢查。
 - [ ] 已完成相關本機測試並附可重現的指令與結果。
 - [ ] 若涉及實驗，已記錄 commit、設定、正確性與效能數據。
 - [ ] PR base 為 `JackChang92318/formosa:develop`。
