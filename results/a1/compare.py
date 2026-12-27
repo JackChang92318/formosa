@@ -106,7 +106,7 @@ for case in all_cases:
 output = ROOT / "differences.csv"
 
 with output.open("w", newline="") as f:
-    writer = csv.writer(f)
+    writer = csv.writer(f, lineterminator="\n")
     writer.writerow([
         "case", "field", "run1", "run2", "cause"
     ])

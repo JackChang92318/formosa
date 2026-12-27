@@ -1,0 +1,4 @@
+results/a1/run1.log:[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m84[0m, spent [1m1172.232s[0m
+results/a1/run1.log:Collected 84 cases: /workspace/results/a1/run1/result.json
+results/a1/run2.log:[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m84[0m, spent [1m1238.389s[0m
+results/a1/run2.log:Collected 84 cases: /workspace/results/a1/run2/result.json

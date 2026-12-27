@@ -47,7 +47,7 @@ for case in sorted(cases):
 output = ROOT / "baseline.csv"
 
 with output.open("x", newline="") as f:
-    writer = csv.writer(f)
+    writer = csv.writer(f, lineterminator="\n")
 
     writer.writerow([
         "case",
