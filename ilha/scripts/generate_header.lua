@@ -111,6 +111,7 @@ function main(output_file, source_dir, module_name)
     { "FSA_CP_OFF_FW_ABI_VERSION", hex(get("cp_off_fw_abi_version")) },
     { "FSA_CP_OFF_FW_BOOT_GENERATION", hex(get("cp_off_fw_boot_generation")) },
     { "FSA_CP_OFF_FW_FAULT_CODE", hex(get("cp_off_fw_fault_code")) },
+    { "FSA_CP_OFF_KERNEL_EVENT", hex(get("cp_off_kernel_event")) },
     { "FSA_CP_OFF_FW_ADDR", "FSA_CP_OFF_FW_HOST_ADDR" },
     { "FSA_CMD_RING_ENTRIES", hex(get("cmd_ring_entries")) },
     { "FSA_CMD_PACKET_SIZE", hex(get("cmd_packet_size")) },

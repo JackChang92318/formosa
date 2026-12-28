@@ -56,7 +56,7 @@ local AddressMap = {
   system_info_off_timebase_frequency = 0x48,
   cp_csr_base = 0x00060100,
   cp_csr_bank = 0x100,
-  cp_csr_size = 0x60,
+  cp_csr_size = 0x68,
   scratch_base = 0x00061000,
   scratch_size = 0x2000,
   cmd_ring_entries = 64,
@@ -83,6 +83,9 @@ local AddressMap = {
   cp_off_fw_abi_version = 0x148,
   cp_off_fw_boot_generation = 0x150,
   cp_off_fw_fault_code = 0x158,
+
+  -- 0x160 是既有 Address Map 使用的 ABI Offset；相對於 CP Register Bank 起點的位移則是 0x60。
+  cp_off_kernel_event = 0x160,
 
   -- SM MMIO
   sm_mmio_base = 0x00070000,

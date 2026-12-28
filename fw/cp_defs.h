@@ -55,6 +55,7 @@ typedef enum { kCacheOpNop = 0, kCacheOpFlush, kCacheOpInvalidate } CacheOpMode;
 _Static_assert(sizeof(union Packet) == 64,
                "Size of command packet should be 64 bytes");
 
+/* 這個 Structure 定義了 Firmware 所看到的 Command Processor 暫存器配置。 */
 struct cp_mmio {
   volatile uint64_t CP_RESET;
   volatile uint64_t CP_FW_HOST_ADDR;
@@ -68,7 +69,31 @@ struct cp_mmio {
   volatile uint64_t FW_ABI_VERSION;
   volatile uint64_t FW_BOOT_GENERATION;
   volatile uint64_t FW_FAULT_CODE;
+
+  /* 將新 Register 放在原有 Register 結構的最後面，不改變前面既有欄位的位移。 */
+  volatile uint64_t KERNEL_EVENT;
 };
+
+/* kKernelEventStart = 1；用於Kernel開始計時
+ * kKernelEventFirstEnq = 2；	第一個 Work-group 入列計時
+ * kKernelEventEnd = 3；Kernel 結束計時
+ * kKernelEventAbort = 4；	Kernel 啟動取消
+ */
+typedef enum {
+  kKernelEventStart = 1,
+  kKernelEventFirstEnq = 2,
+  kKernelEventEnd = 3,
+  kKernelEventAbort = 4,
+} KernelEvent;
+
+/* 之後我們只需要：cp_kernel_event(kKernelEventStart);
+ * 而不需要在每個計時點重複撰寫 MMIO Pointer。
+ * 這樣可以讓程式更容易閱讀和維護。 */
+static inline void cp_kernel_event(KernelEvent event) {
+  volatile struct cp_mmio *cp = (volatile struct cp_mmio *)CP_BASE;
+
+  cp->KERNEL_EVENT = (uint64_t)event;
+}
 
 _Static_assert(offsetof(struct cp_mmio, FW_STATUS) ==
                    FSA_CP_OFF_FW_STATUS - FSA_CP_OFF_RESET,
@@ -82,6 +107,10 @@ _Static_assert(offsetof(struct cp_mmio, FW_BOOT_GENERATION) ==
 _Static_assert(offsetof(struct cp_mmio, FW_FAULT_CODE) ==
                    FSA_CP_OFF_FW_FAULT_CODE - FSA_CP_OFF_RESET,
                "CP firmware fault offset mismatch");
+
+_Static_assert(offsetof(struct cp_mmio, KERNEL_EVENT) ==
+                   FSA_CP_OFF_KERNEL_EVENT - FSA_CP_OFF_RESET,
+               "CP kernel event offset mismatch");
 
 struct system_info_mmio {
   volatile uint64_t ABI_VERSION;

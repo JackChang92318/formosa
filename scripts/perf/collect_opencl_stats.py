@@ -22,6 +22,11 @@ METRICS = {
     "dcache_total_misses": "System.PipelinedSM0.DCache.total_misses",
     "icache_hit_rate": "System.PipelinedSM0.ICache.hit_rate",
     "icache_total_misses": "System.PipelinedSM0.ICache.total_misses",
+
+    "kernel_elapsed_cycles": "System.cp.kernel_elapsed_cycles",
+    "kernel_launch_latency_cycles": "System.cp.kernel_launch_latency_cycles",
+    "kernel_launches": "System.cp.kernel_launches",
+    "sim_cycles": "System.sim_cycles",
 }
 
 
@@ -158,7 +163,29 @@ def collect(input_dir, cases=None):
             if path.name == "stats.toml"
             else path.stem
         )
+
+        if path.name == "stats.toml":
+            case_file = path.parent / "case.json"
+
+            if case_file.is_file():
+                case_data = json.loads(case_file.read_text())
+
+                if "sim_wall_seconds" in case_data:
+                    value = case_data["sim_wall_seconds"]
+
+                    if (
+                        type(value) not in (int, float)
+                        or not math.isfinite(value)
+                        or value <= 0
+                    ):
+                        raise SystemExit(
+                            f"{key}: invalid sim_wall_seconds"
+                        )
+
+                    test_metrics["sim_wall_seconds"] = value
+
         metrics[key] = test_metrics
+
     validate_metrics(metrics)
     return metrics
 

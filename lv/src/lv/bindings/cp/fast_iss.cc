@@ -2,6 +2,7 @@
 //
 // SPDX-License-Identifier: Apache-2.0
 
+#include <fstream>
 #include <liblv/binding.h>
 #include <liblv/statistics.h>
 
@@ -31,6 +32,8 @@ class FastISS : public sc_module {
     sc_time instruction_cost = sc_time(2.5, SC_NS);
     sc_time quantum = sc_time(40, SC_NS);
     std::vector<LocalRegion> local_regions;
+
+    uint64_t kernel_event_addr = 0;
     LV_SCHEMA(FastISS, Param,
               LV_FIELD(instruction_cost,
                        "Fixed execution cost, excluding all memory latency"),
@@ -38,7 +41,9 @@ class FastISS : public sc_module {
                        "Local-time threshold for synchronization at "
                        "cost-accounting points"),
               LV_FIELD(local_regions,
-                       "Regions eligible for private DMI execution"))
+                       "Regions eligible for private DMI execution"),
+              LV_FIELD(kernel_event_addr,
+                   "Kernel timing event register address"));
   };
 
   using Target = TLM_MemIF::Target;
@@ -54,6 +59,20 @@ class FastISS : public sc_module {
   sc_in<bool> *timer_int() { return &timer_interrupt_; }
   lv::stats::Group stats() const { return stats_; }
 
+  /* ddActiveCyclesSource()	登記某個 SM 的 Active Cycles
+   * KernelLaunchOpen()	判斷目前是否存在尚未結束的 Launch
+   * WriteKernelTiming()	輸出計時資料 */
+  void AddActiveCyclesSource(lv::stats::Expr source) {
+    active_cycles_sources_.push_back(std::move(source));
+  }
+
+  bool KernelLaunchOpen() const {
+    return current_launch_.has_value();
+  }
+
+  void WriteKernelTiming(lv::stats::Group *system_stats,
+                         const std::string &filename) const;
+
  private:
   class Memory;
   const Param param_;
@@ -66,9 +85,45 @@ class FastISS : public sc_module {
   rv64::Core core_;
   std::unique_ptr<Memory> memory_;
   sc_time local_ = SC_ZERO_TIME;
+
+  /* launch；Kernel Launch 編號
+   * start_cycle；Kernel 開始週期
+   * first_enq_cycle；第一個 Work-group 入列週期
+   * end_cycle；Kernel 結束週期
+   * aborted；此次 Kernel 是否被取消
+   * current_launch_；目前尚未結束的 Kernel
+   * kernel_launches_；已結束的 Kernel 記錄*/
+  struct KernelLaunch {
+    uint64_t launch = 0;
+
+    uint64_t start_cycle = 0;
+
+    std::optional<uint64_t> first_enq_cycle;
+
+    uint64_t end_cycle = 0;
+
+    bool aborted = false;
+
+    std::vector<lv::stats::Integer> active_cycles_start;
+    std::vector<lv::stats::Integer> active_cycles_end;
+  };
+
+  std::optional<KernelLaunch> current_launch_;
+
+  std::vector<KernelLaunch> kernel_launches_;
+
+  std::vector<lv::stats::Expr> active_cycles_sources_;
+
+  std::vector<lv::stats::Integer> SnapshotActiveCycles() const;
+
+  void RecordKernelEvent(uint64_t event);
+
   struct Stats : lv::stats::Group {
     Metric instructions, dmi_fetches, dmi_reads, dmi_writes;
     Metric at_fetches, at_reads, at_writes, synchronizations;
+    Metric kernel_elapsed_cycles;
+    Metric kernel_launch_latency_cycles;
+    Metric kernel_launches;
     explicit Stats(const char *name)
         : Group(name),
           LV_STAT(instructions,
@@ -80,8 +135,15 @@ class FastISS : public sc_module {
                   "Instruction fetches using the AT transaction path"),
           LV_STAT(at_reads, "Data reads using the AT transaction path"),
           LV_STAT(at_writes, "Data writes using the AT transaction path"),
+
           LV_STAT(synchronizations,
-                  "Local time settlements and delta synchronization calls") {}
+            "Local time settlements and delta synchronization calls"),
+          LV_STAT(kernel_elapsed_cycles,
+            "Total elapsed cycles of completed kernel launches"),
+          LV_STAT(kernel_launch_latency_cycles,
+            "Total cycles before the first work-group enqueue"),
+          LV_STAT(kernel_launches,
+            "Number of completed kernel launches") {}
   } stats_;
 
   void Run();
@@ -255,6 +317,19 @@ class FastISS::Memory : public TLM_MemIF {
     owner_.Synchronize();
     owner_.stats_.at_writes++;
     fallback();
+
+    /* 保留了原本的：
+     * Local Time Synchronization
+     * TLM Transaction
+     * MMIO Store
+     * Memory Transaction Latency等正常流程
+     * 在 MMIO 交易完成後讀取時間戳記，因此計時點會包含此次事件寫入的交易成本，而不會憑空跳過它。
+     */
+    if (owner_.param_.kernel_event_addr != 0 &&
+        address == owner_.param_.kernel_event_addr &&
+        sizeof(T) == sizeof(uint64_t)) {
+      owner_.RecordKernelEvent(static_cast<uint64_t>(value));
+  }
   }
   void InvalidateDirectMemPtr(sc_dt::uint64 start, sc_dt::uint64 end) override {
     for (auto &grant : grants_) {
@@ -310,6 +385,182 @@ void FastISS::Synchronize() {
   wait(SC_ZERO_TIME);
 }
 
+std::vector<lv::stats::Integer>
+FastISS::SnapshotActiveCycles() const {
+  std::vector<lv::stats::Integer> values;
+  values.reserve(active_cycles_sources_.size());
+
+  for (const auto &source : active_cycles_sources_) {
+    values.push_back(
+        static_cast<lv::stats::Integer>(source));
+  }
+
+  return values;
+}
+
+void FastISS::RecordKernelEvent(uint64_t event) {
+  if (clock_ == nullptr) {
+    throw std::runtime_error("Kernel timing requires a system clock");
+  }
+
+  const uint64_t cycle =
+      sc_core::sc_time_stamp().value() /
+      clock_->period().value();
+
+  switch (event) {
+    case 1: {
+      // START
+      if (current_launch_) {
+        throw std::runtime_error("Overlapping kernel launches");
+      }
+
+      KernelLaunch launch;
+      launch.launch = kernel_launches_.size() + 1;
+      launch.start_cycle = cycle;
+
+      launch.active_cycles_start = SnapshotActiveCycles();
+
+      current_launch_ = launch;
+      break;
+    }
+
+    case 2: {
+      // FIRST_ENQ
+      if (!current_launch_ ||
+          current_launch_->first_enq_cycle.has_value()) {
+        throw std::runtime_error("Invalid FIRST_ENQ event");
+      }
+
+      current_launch_->first_enq_cycle = cycle;
+      break;
+    }
+
+    case 3: {
+      // END
+      if (!current_launch_ ||
+          !current_launch_->first_enq_cycle.has_value()) {
+        throw std::runtime_error("Invalid END event");
+      }
+
+      auto& launch = *current_launch_;
+
+      launch.end_cycle = cycle;
+
+      launch.active_cycles_end = SnapshotActiveCycles();
+
+      /* 計算 Kernel Time，對於每次成功完成的 Launch：C_elapsed = C_end - C_start
+       * 整個 Benchmark 可能執行多次 Kernel，因此使用 += 累加。
+       * Kernel 之間沒有工作的空檔不會被算入。*/
+      stats_.kernel_elapsed_cycles +=
+          launch.end_cycle - launch.start_cycle;
+
+      stats_.kernel_launch_latency_cycles +=
+          *launch.first_enq_cycle - launch.start_cycle;
+
+      stats_.kernel_launches++;
+
+      kernel_launches_.push_back(launch);
+      current_launch_.reset();
+
+      break;
+    }
+
+    case 4: {
+      // ABORT
+      if (!current_launch_) {
+        throw std::runtime_error("Invalid ABORT event");
+      }
+
+      current_launch_->end_cycle = cycle;
+
+      current_launch_->active_cycles_end = SnapshotActiveCycles();
+
+      current_launch_->aborted = true;
+
+      kernel_launches_.push_back(*current_launch_);
+      current_launch_.reset();
+
+      break;
+    }
+
+    default:
+      throw std::runtime_error("Unknown kernel timing event");
+  }
+}
+
+/* 1. 確認模擬結束時沒有尚未關閉的 Kernel。
+ * 2. 計算整次模擬的 sim_cycles。
+ * 3. 將 sim_cycles 加入 System Statistics Group。
+ * 4. 輸出每一次 Kernel Launch 的詳細資料。
+ * 其中 sim_cycles 使用 FORMOSA 原有的 Metric 介面。根據提供的 Statistics 原始碼，Group 會保留註冊後的統計資料，因此即使此區域變數離開函式，統計資料仍能被寫入 TOML。 */
+void FastISS::WriteKernelTiming(
+    lv::stats::Group *system_stats,
+    const std::string &filename) const {
+  if (current_launch_) {
+    throw std::runtime_error(
+        "Simulation ended with an unfinished kernel launch");
+  }
+
+  if (system_stats == nullptr || clock_ == nullptr) {
+    throw std::runtime_error(
+        "Kernel timing requires system statistics and clock");
+  }
+
+  const uint64_t cycles =
+      sc_core::sc_time_stamp().value() /
+      clock_->period().value();
+
+  lv::stats::Metric sim_cycles(
+      system_stats,
+      "sim_cycles",
+      "Total simulated system clock cycles");
+
+  sim_cycles.set(static_cast<lv::stats::Integer>(cycles));
+
+  std::ofstream out(filename);
+
+  if (!out) {
+    throw std::runtime_error(
+        "Cannot open kernel launch CSV: " + filename);
+  }
+
+  out << "launch,status,start_cycle,first_enq_cycle,"
+         "end_cycle,active_cycles_start,active_cycles_end\n";
+
+  auto write_snapshot =
+      [&out](const std::vector<lv::stats::Integer> &values) {
+        for (size_t i = 0; i < values.size(); ++i) {
+          if (i != 0) out << ';';
+          out << values[i];
+        }
+      };
+
+  for (const auto &launch : kernel_launches_) {
+    out << launch.launch << ','
+        << (launch.aborted ? "aborted" : "ok") << ','
+        << launch.start_cycle << ',';
+
+    if (launch.first_enq_cycle.has_value()) {
+      out << *launch.first_enq_cycle;
+    }
+
+    out << ',' << launch.end_cycle << ',';
+
+    write_snapshot(launch.active_cycles_start);
+    out << ',';
+
+    write_snapshot(launch.active_cycles_end);
+    out << '\n';
+  }
+
+  out.close();
+
+  if (!out) {
+    throw std::runtime_error(
+        "Failed to write kernel launch CSV: " + filename);
+  }
+}
+
 void FastISS::Run() {
   wait(clk_.posedge_event());
   while (true) {
@@ -351,6 +602,17 @@ LV_BINDING(cp, FastISS)
     .property("timer_int", &FastISS::timer_int,
               lv::doc("Timer interrupt input"))
     .property("stats", &FastISS::stats,
-              lv::doc("Initiator path and synchronization statistics"));
+              lv::doc("Initiator path and synchronization statistics"))
+    .method("add_active_cycles_source",
+            &FastISS::AddActiveCyclesSource,
+            lv::params("source"),
+            lv::doc("Register an SM active cycle statistic"))
+    .method("kernel_launch_open",
+            &FastISS::KernelLaunchOpen,
+            lv::doc("Return whether a kernel launch is open"))
+    .method("write_kernel_timing",
+            &FastISS::WriteKernelTiming,
+            lv::params("system_stats", "filename"),
+            lv::doc("Record simulation cycles and write kernel launch CSV"));
 
 }  // namespace cp

@@ -56,7 +56,16 @@ function run(target, opt)
     argv = table.join(opt.wrapper, { "--", binary }, argv)
     binary = "python3"
   end
+
+  -- 取得執行測試之前的時間。
+  local started = os.mclock()
+
+  -- 執行 Simulator、Benchmark；若該案例包含 Validation Wrapper，也會計入這段時間。
   local passed = import("testing").run_with(binary, argv, opt)
+
+  -- 計算經過時間，將毫秒轉換成秒。
+  local sim_wall_seconds = (os.mclock() - started) / 1000
+
   if perf then
     io.writefile(path.join(output, "stdout.log"), opt.stdout or "")
     io.writefile(path.join(output, "stderr.log"), opt.stderr or "")
@@ -83,6 +92,7 @@ function run(target, opt)
     json.savefile(path.join(output, "case.json"), {
       passed = passed,
       name = opt.name,
+      sim_wall_seconds = sim_wall_seconds,
       args = args,
       wrapper = wrapper,
       config = opt.config or "",

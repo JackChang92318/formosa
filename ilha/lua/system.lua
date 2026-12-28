@@ -132,6 +132,11 @@ function System.new(name, config, opts)
   self._cp = cp.FastISS("cp", 0, {
     instruction_cost = system.cp.instruction_cost_cycles * self._period,
     quantum = system.cp.quantum_cycles * self._period,
+
+    kernel_event_addr = addr.cp_csr_base
+      + addr.cp_off_kernel_event
+      - addr.cp_off_reset,
+
     local_regions = {
       { addr = 0, size = rom_size },
       { addr = cp_tcm_base, size = cp_tcm_size },
@@ -395,13 +400,23 @@ function System.new(name, config, opts)
   self._fab_sys.clock = self._clock
   self._l2cache.clock = self._clock
 
+  -- 可以將各個 Pipelined SM 的 Counter 依序登記到 FastISS，而沒有此欄位的 SM 模型則不登記。
   self.stats = stats.Group("System")
   self.stats:add_sub_group(self._cp.stats)
+
   for _, sm in ipairs(self._sm) do
     self.stats:add_sub_group(sm.stats)
+
+    if sm.active_cycles_expr then
+      self._cp:add_active_cycles_source(sm.active_cycles_expr)
+    end
   end
 
   return self
+end
+
+function System:write_kernel_timing(filename)
+  self._cp:write_kernel_timing(self.stats, filename)
 end
 
 function System:_initialize()

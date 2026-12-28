@@ -124,8 +124,29 @@ static bool sm_alloc(uint64_t local_mem_size, volatile struct sm_mmio **smp,
   return false;
 }
 
+/* CPU 透過 OpenCL 要求 GPU 執行 Kernel 時，CP 會收到一份 KernelDispatchPacket。
+ * 可以把它想像成 CPU 交給 GPU 的工作訂單，裡面包含:
+ * 要執行的 Kernel 程式位址。
+ * Work-group 的數量。
+ * 每個 Work-group 的大小。
+ * Kernel 的參數。
+ * Local Memory 的需求。
+ * 完成工作的通知資訊。
+ * 而 handle_kernel_dispatch_packet() 就是負責處理這份訂單的函式，正是我們未來新增 start 計時事件的位置。*/
 void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
+
+  /* 在 Kernel Dispatch 的最前面記錄 START，確保包含：
+   *  Packet Validation
+   * Cache Invalidation
+   *  Kernel State Allocation
+   * Work-group 資源準備
+   * 如果 Packet Validation 失敗，就發出 ABORT 關閉計時區間。 */
+  cp_kernel_event(kKernelEventStart);
+
+  /* 這段負責檢查 CPU 傳來的工作是否符合 GPU 的執行條件，如果不符合，就直接拒絕執行。
+   * 這也是為什麼 A2 需要 abort 事件。因為我們在函式入口就開始計時，如果 Kernel 不合法而直接返回，我們必須關閉計時區間。*/
   if (!valid_kernel_dispatch_packet(packet)) {
+    cp_kernel_event(kKernelEventAbort);
     signal_kernel_failure(packet, kFsaKernelCompletionBadDimension);
     return;
   }
@@ -142,6 +163,14 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
                                       kCacheTargetDCache);
   }
 
+  /* GPU 需要保存 Kernel 的執行進度，因此 CP 會分配一個 Kernel State Buffer，可以把它想像成一張工作進度紀錄表。
+   * kid:Kernel State Buffer 的編號
+   * in_use:這個紀錄是否正在使用
+   * completion_token:完成通知的識別資訊
+   * wg_left:剩餘尚未完成的 Work-group 數量
+   * result:Kernel 執行結果
+   * status:Kernel 執行狀態
+   */
   DPRINTF("[D]KallocStart\r\n");
   CP_WAIT_UNTIL((kid = cp_kernel_state_buf_alloc()) >= 0);
   DPRINTF("[D]KallocEnd:%d\r\n", kid);
@@ -154,11 +183,19 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
 
   kernel_state_buf[kid].in_use = 1;
   kernel_state_buf[kid].completion_token = packet->completion_token;
+
+  /* 有一個三維的 Work-group 配置：wg_left = num_x * num_y * num_z
+   * 每當一個 Work-group 完成，wg_left 就會減少 1。
+   * 當它變成 0 時，CP 就知道整個 Kernel 的 Work-group 都完成了(end)。
+   */
   kernel_state_buf[kid].wg_left = num_x * num_y * num_z;
   kernel_state_buf[kid].result = FSA_COMPLETION_RESULT_SUCCESS;
   kernel_state_buf[kid].status = (FsaKernelStatus){0};
 
   if (kernel_state_buf[kid].wg_left == 0) {
+
+    /* 提前返回路徑都會產生ABORT事件 */
+    cp_kernel_event(kKernelEventAbort);
     signal_kernel_failure(packet, kFsaKernelCompletionBadDimension);
     cp_kernel_state_buf_free(kid);
     return;
@@ -200,6 +237,10 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
   }
   wginfo.stack_size = PER_THREAD_STACK_SIZE;
   wginfo.local_memory_size = packet->local_mem_size;
+
+  /* 當 CPU 要求 GPU 執行一個 Kernel，CP 必須將其中的所有 Work-group 分派出去。
+   * 每次迴圈處理一個 Work-group，直到所有 Work-group 都被分派出去。
+   */
   int x = 0, y = 0, z = 0;
   /* Iterate through all wg id */
   do {
@@ -208,9 +249,15 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
     wginfo.wg_id[2] = z;
 
     int wbid = -1;
+
+    // 如果目前沒有可用的 Work-group Buffer，CP 就需要等待資源釋放，是一種資源不足造成的等待。
     CP_WAIT_UNTIL((wbid = cp_wgi_buf_alloc()) >= 0);
     wgi_buf[wbid].kid = kid;
     wgi_buf[wbid].wbid = wbid;
+
+    /* kernel_state_buf:記錄整個 Kernel 的執行進度
+     * wgi_buf:記錄個別 Work-group 的執行資訊
+     */
     wgi_buf[wbid].kernel_status_ptr = packet->kernel_status;
 
     memcpy(&wgi_buf[wbid].wginfo, &wginfo, sizeof(wginfo));
@@ -219,6 +266,8 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
             kid, wbid, packet->kernel_object, wginfo.kargs);
 
     /* Launch */
+    /* sm 並不是一般的資料結構，而是對應 SM 的 MMIO 暫存器。*/
+    /* volatile 告訴 Compiler，這些存取具有不能任意省略的副作用，因此不能像一般記憶體變數一樣將存取最佳化掉，他本身不等於 Memory Fence，不能單獨保證所有硬體存取順序。*/
     volatile struct sm_mmio *sm = sm_mmio_at(0);
     size_t sm_id = 0;
     uint64_t local_mem_base = 0;
@@ -247,10 +296,24 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
       wgi_buf[wbid].stack_remap_slot = stack_remap_slot;
     }
 
+    /* ENQ_KERNEL_PC:Kernel 程式入口位址
+     * ENQ_INFO_PTR:Work-group 資訊位址
+     * ENQ_NUM_THREADS:Work-group 的 Thread 數量
+     * ENQ_VALID:通知 SM 有新的工作
+    */
     sm->ENQ_KERNEL_PC = packet->kernel_object;
     sm->ENQ_INFO_PTR = (uint64_t)&wgi_buf[wbid];
     sm->ENQ_NUM_THREADS = wginfo.num_threads;
     asm volatile("fence w, w" ::: "memory");
+
+    /* 整個 Kernel 可能包含很多 Work-group，但 first_enq 只能記錄一次。
+     * "x == 0 && y == 0 && z == 0"，代表正在分派迴圈中的第一個 Work-group。
+     */
+    if (x == 0 && y == 0 && z == 0) {
+      cp_kernel_event(kKernelEventFirstEnq);
+    }
+
     sm->ENQ_VALID = 1;
+
   } while (update_id(num_x, num_y, num_z, &x, &y, &z));
 }
