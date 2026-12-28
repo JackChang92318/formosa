@@ -1,0 +1,1 @@
+{"sm":"simtix.pipelined_sm","outputs":{},"passed":true,"config":"","wrapper":[],"name":"opencl-conv2d\/simtix.pipelined_sm","source_dir":"\/workspace","build_dir":"\/workspace\/build-opencl","args":[],"rundir":"\/workspace","input_dirs":["\/workspace\/tests\/opencl\/formosa\/conv2d"]}

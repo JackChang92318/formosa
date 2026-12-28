@@ -1,0 +1,621 @@
+09:12:56.886  I  [         0 ns]  Loaded 89 modules in 3.234 ms
+[38;5;232m■ ■ [0m[38;5;22m■  [0m[1;37mDRAMSys 5.6.0, Copyright (c) 2026[0m
+[38;5;232m■ [0m[38;5;22m■ [0m[38;5;28m■  [0mRPTU Kaiserslautern-Landau,
+[38;5;22m■ [0m[38;5;28m■ [0m[38;5;82m■  [0mFraunhofer IESE
+===========================================================================
+Memory Configuration:
+
+ Memory type:           LPDDR4
+ Memory size in bytes:  2147483648
+ Channels:              1
+ Ranks per channel:     1
+ Banks per rank:        8
+ Rows per bank:         131072
+ Columns per row:       1024
+ Device width in bits:  16
+ Device size in bits:   17179869184
+ Device size in bytes:  2147483648
+ Devices per rank:      1
+
+Chose device: name='Formosa Open RISC-V ML-Oriented SIMT Architecture' index=0 id=0x5a3219ea1d90
+MBB168 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB148 is mark reconv
+MBB162 is mark reconv
+MBB146 is mark reconv
+MBB160 is mark reconv
+MBB144 is mark reconv
+MBB158 is mark reconv
+MBB142 is mark reconv
+MBB91 is mark reconv
+MBB132 is mark reconv
+MBB3 is mark reconv
+MBB124 is mark reconv
+MBB170 is mark reconv
+MBB90 is mark reconv
+MBB156 is mark reconv
+MBB12 is mark reconv
+MBB140 is mark reconv
+MBB152 is mark reconv
+MBB136 is mark reconv
+MBB126 is mark reconv
+MBB150 is mark reconv
+MBB134 is mark reconv
+MBB130 is mark reconv
+MBB154 is mark reconv
+MBB128 is mark reconv
+MBB138 is mark reconv
+MBB170 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB154 is mark reconv
+MBB152 is mark reconv
+MBB150 is mark reconv
+MBB146 is mark reconv
+MBB144 is mark reconv
+MBB142 is mark reconv
+MBB148 is mark reconv
+MBB91 is mark reconv
+MBB168 is mark reconv
+MBB124 is mark reconv
+MBB160 is mark reconv
+MBB12 is mark reconv
+MBB90 is mark reconv
+MBB126 is mark reconv
+MBB3 is mark reconv
+MBB134 is mark reconv
+MBB128 is mark reconv
+MBB136 is mark reconv
+MBB130 is mark reconv
+MBB138 is mark reconv
+MBB132 is mark reconv
+MBB140 is mark reconv
+MBB94 is mark reconv
+MBB174 is mark reconv
+MBB172 is mark reconv
+MBB170 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB154 is mark reconv
+MBB148 is mark reconv
+MBB97 is mark reconv
+MBB152 is mark reconv
+MBB3 is mark reconv
+MBB168 is mark reconv
+MBB13 is mark reconv
+MBB146 is mark reconv
+MBB134 is mark reconv
+MBB91 is mark reconv
+MBB176 is mark reconv
+MBB140 is mark reconv
+MBB130 is mark reconv
+MBB132 is mark reconv
+MBB136 is mark reconv
+MBB150 is mark reconv
+MBB138 is mark reconv
+MBB142 is mark reconv
+MBB144 is mark reconv
+Single precision tests:
+CSR Test
+CSR Scalar Kernel
+Test Passed
+CSR Vector Kernel
+Test Passed
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB154 is mark reconv
+MBB152 is mark reconv
+MBB150 is mark reconv
+MBB148 is mark reconv
+MBB146 is mark reconv
+MBB144 is mark reconv
+MBB164 is mark reconv
+MBB3 is mark reconv
+MBB132 is mark reconv
+MBB12 is mark reconv
+MBB142 is mark reconv
+MBB90 is mark reconv
+MBB140 is mark reconv
+MBB128 is mark reconv
+MBB168 is mark reconv
+MBB136 is mark reconv
+MBB91 is mark reconv
+MBB126 is mark reconv
+MBB166 is mark reconv
+MBB134 is mark reconv
+MBB162 is mark reconv
+MBB124 is mark reconv
+MBB130 is mark reconv
+MBB170 is mark reconv
+MBB138 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB156 is mark reconv
+MBB154 is mark reconv
+MBB150 is mark reconv
+MBB148 is mark reconv
+MBB146 is mark reconv
+MBB144 is mark reconv
+MBB142 is mark reconv
+MBB170 is mark reconv
+MBB91 is mark reconv
+MBB168 is mark reconv
+MBB124 is mark reconv
+MBB158 is mark reconv
+MBB12 is mark reconv
+MBB152 is mark reconv
+MBB90 is mark reconv
+MBB126 is mark reconv
+MBB134 is mark reconv
+MBB128 is mark reconv
+MBB130 is mark reconv
+MBB136 is mark reconv
+MBB138 is mark reconv
+MBB132 is mark reconv
+MBB3 is mark reconv
+MBB140 is mark reconv
+MBB174 is mark reconv
+MBB172 is mark reconv
+MBB170 is mark reconv
+MBB168 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB156 is mark reconv
+MBB154 is mark reconv
+MBB152 is mark reconv
+MBB148 is mark reconv
+MBB160 is mark reconv
+MBB97 is mark reconv
+MBB158 is mark reconv
+MBB3 is mark reconv
+MBB142 is mark reconv
+MBB136 is mark reconv
+MBB91 is mark reconv
+MBB130 is mark reconv
+MBB132 is mark reconv
+MBB134 is mark reconv
+MBB94 is mark reconv
+MBB150 is mark reconv
+MBB138 is mark reconv
+MBB176 is mark reconv
+MBB140 is mark reconv
+MBB13 is mark reconv
+MBB144 is mark reconv
+MBB146 is mark reconv
+CSR Test -- Padded Data
+CSR Scalar Kernel
+Test Passed
+CSR Vector Kernel
+Test Passed
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB154 is mark reconv
+MBB152 is mark reconv
+MBB150 is mark reconv
+MBB146 is mark reconv
+MBB144 is mark reconv
+MBB142 is mark reconv
+MBB91 is mark reconv
+MBB156 is mark reconv
+MBB3 is mark reconv
+MBB148 is mark reconv
+MBB12 is mark reconv
+MBB164 is mark reconv
+MBB132 is mark reconv
+MBB162 is mark reconv
+MBB130 is mark reconv
+MBB124 is mark reconv
+MBB128 is mark reconv
+MBB168 is mark reconv
+MBB136 is mark reconv
+MBB126 is mark reconv
+MBB166 is mark reconv
+MBB134 is mark reconv
+MBB170 is mark reconv
+MBB138 is mark reconv
+MBB90 is mark reconv
+MBB140 is mark reconv
+MBB170 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB152 is mark reconv
+MBB150 is mark reconv
+MBB148 is mark reconv
+MBB146 is mark reconv
+MBB144 is mark reconv
+MBB142 is mark reconv
+MBB12 is mark reconv
+MBB126 is mark reconv
+MBB154 is mark reconv
+MBB3 is mark reconv
+MBB90 is mark reconv
+MBB168 is mark reconv
+MBB124 is mark reconv
+MBB134 is mark reconv
+MBB128 is mark reconv
+MBB136 is mark reconv
+MBB130 is mark reconv
+MBB91 is mark reconv
+MBB138 is mark reconv
+MBB132 is mark reconv
+MBB140 is mark reconv
+MBB174 is mark reconv
+MBB172 is mark reconv
+MBB170 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB154 is mark reconv
+MBB152 is mark reconv
+MBB148 is mark reconv
+MBB136 is mark reconv
+MBB94 is mark reconv
+MBB168 is mark reconv
+MBB13 is mark reconv
+MBB176 is mark reconv
+MBB140 is mark reconv
+MBB91 is mark reconv
+MBB130 is mark reconv
+MBB3 is mark reconv
+MBB132 is mark reconv
+MBB134 is mark reconv
+MBB150 is mark reconv
+MBB138 is mark reconv
+MBB97 is mark reconv
+MBB142 is mark reconv
+MBB144 is mark reconv
+MBB146 is mark reconv
+ELLPACKR Test
+Test Passed
+MBB170 is mark reconv
+MBB168 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB154 is mark reconv
+MBB150 is mark reconv
+MBB148 is mark reconv
+MBB146 is mark reconv
+MBB144 is mark reconv
+MBB142 is mark reconv
+MBB91 is mark reconv
+MBB3 is mark reconv
+MBB128 is mark reconv
+MBB140 is mark reconv
+MBB124 is mark reconv
+MBB90 is mark reconv
+MBB134 is mark reconv
+MBB152 is mark reconv
+MBB126 is mark reconv
+MBB130 is mark reconv
+MBB132 is mark reconv
+MBB12 is mark reconv
+MBB136 is mark reconv
+MBB138 is mark reconv
+MBB166 is mark reconv
+MBB152 is mark reconv
+MBB164 is mark reconv
+MBB150 is mark reconv
+MBB162 is mark reconv
+MBB148 is mark reconv
+MBB160 is mark reconv
+MBB146 is mark reconv
+MBB158 is mark reconv
+MBB144 is mark reconv
+MBB156 is mark reconv
+MBB142 is mark reconv
+MBB132 is mark reconv
+MBB3 is mark reconv
+MBB12 is mark reconv
+MBB138 is mark reconv
+MBB90 is mark reconv
+MBB170 is mark reconv
+MBB91 is mark reconv
+MBB128 is mark reconv
+MBB124 is mark reconv
+MBB136 is mark reconv
+MBB168 is mark reconv
+MBB126 is mark reconv
+MBB130 is mark reconv
+MBB134 is mark reconv
+MBB154 is mark reconv
+MBB140 is mark reconv
+MBB94 is mark reconv
+MBB176 is mark reconv
+MBB168 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB97 is mark reconv
+MBB3 is mark reconv
+MBB172 is mark reconv
+MBB148 is mark reconv
+MBB13 is mark reconv
+MBB152 is mark reconv
+MBB91 is mark reconv
+MBB138 is mark reconv
+MBB174 is mark reconv
+MBB150 is mark reconv
+MBB136 is mark reconv
+MBB154 is mark reconv
+MBB140 is mark reconv
+MBB132 is mark reconv
+MBB142 is mark reconv
+MBB170 is mark reconv
+MBB130 is mark reconv
+MBB146 is mark reconv
+MBB134 is mark reconv
+MBB144 is mark reconv
+Double precision tests
+CSR Test
+CSR Scalar Kernel
+Test Passed
+CSR Vector Kernel
+Test Passed
+MBB170 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB154 is mark reconv
+MBB148 is mark reconv
+MBB146 is mark reconv
+MBB144 is mark reconv
+MBB142 is mark reconv
+MBB168 is mark reconv
+MBB91 is mark reconv
+MBB12 is mark reconv
+MBB150 is mark reconv
+MBB90 is mark reconv
+MBB152 is mark reconv
+MBB3 is mark reconv
+MBB126 is mark reconv
+MBB124 is mark reconv
+MBB128 is mark reconv
+MBB140 is mark reconv
+MBB130 is mark reconv
+MBB132 is mark reconv
+MBB134 is mark reconv
+MBB136 is mark reconv
+MBB138 is mark reconv
+MBB166 is mark reconv
+MBB152 is mark reconv
+MBB162 is mark reconv
+MBB148 is mark reconv
+MBB160 is mark reconv
+MBB146 is mark reconv
+MBB158 is mark reconv
+MBB144 is mark reconv
+MBB156 is mark reconv
+MBB142 is mark reconv
+MBB12 is mark reconv
+MBB164 is mark reconv
+MBB150 is mark reconv
+MBB3 is mark reconv
+MBB90 is mark reconv
+MBB124 is mark reconv
+MBB136 is mark reconv
+MBB168 is mark reconv
+MBB126 is mark reconv
+MBB170 is mark reconv
+MBB128 is mark reconv
+MBB91 is mark reconv
+MBB130 is mark reconv
+MBB132 is mark reconv
+MBB134 is mark reconv
+MBB138 is mark reconv
+MBB154 is mark reconv
+MBB140 is mark reconv
+MBB176 is mark reconv
+MBB168 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB156 is mark reconv
+MBB172 is mark reconv
+MBB148 is mark reconv
+MBB97 is mark reconv
+MBB152 is mark reconv
+MBB138 is mark reconv
+MBB174 is mark reconv
+MBB150 is mark reconv
+MBB13 is mark reconv
+MBB91 is mark reconv
+MBB136 is mark reconv
+MBB94 is mark reconv
+MBB154 is mark reconv
+MBB140 is mark reconv
+MBB132 is mark reconv
+MBB142 is mark reconv
+MBB170 is mark reconv
+MBB130 is mark reconv
+MBB146 is mark reconv
+MBB3 is mark reconv
+MBB134 is mark reconv
+MBB144 is mark reconv
+CSR Test -- Padded Data
+CSR Scalar Kernel
+Test Passed
+CSR Vector Kernel
+Test Passed
+MBB170 is mark reconv
+MBB168 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB158 is mark reconv
+MBB154 is mark reconv
+MBB148 is mark reconv
+MBB146 is mark reconv
+MBB144 is mark reconv
+MBB142 is mark reconv
+MBB91 is mark reconv
+MBB150 is mark reconv
+MBB3 is mark reconv
+MBB156 is mark reconv
+MBB90 is mark reconv
+MBB134 is mark reconv
+MBB12 is mark reconv
+MBB124 is mark reconv
+MBB152 is mark reconv
+MBB126 is mark reconv
+MBB128 is mark reconv
+MBB140 is mark reconv
+MBB130 is mark reconv
+MBB132 is mark reconv
+MBB136 is mark reconv
+MBB138 is mark reconv
+MBB166 is mark reconv
+MBB152 is mark reconv
+MBB164 is mark reconv
+MBB150 is mark reconv
+MBB162 is mark reconv
+MBB148 is mark reconv
+MBB160 is mark reconv
+MBB146 is mark reconv
+MBB158 is mark reconv
+MBB144 is mark reconv
+MBB3 is mark reconv
+MBB130 is mark reconv
+MBB156 is mark reconv
+MBB142 is mark reconv
+MBB12 is mark reconv
+MBB90 is mark reconv
+MBB168 is mark reconv
+MBB126 is mark reconv
+MBB124 is mark reconv
+MBB136 is mark reconv
+MBB170 is mark reconv
+MBB91 is mark reconv
+MBB128 is mark reconv
+MBB132 is mark reconv
+MBB134 is mark reconv
+MBB138 is mark reconv
+MBB154 is mark reconv
+MBB140 is mark reconv
+MBB176 is mark reconv
+MBB168 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB156 is mark reconv
+MBB172 is mark reconv
+MBB148 is mark reconv
+MBB97 is mark reconv
+MBB160 is mark reconv
+MBB3 is mark reconv
+MBB154 is mark reconv
+MBB140 is mark reconv
+MBB158 is mark reconv
+MBB13 is mark reconv
+MBB91 is mark reconv
+MBB174 is mark reconv
+MBB150 is mark reconv
+MBB136 is mark reconv
+MBB152 is mark reconv
+MBB138 is mark reconv
+MBB132 is mark reconv
+MBB142 is mark reconv
+MBB170 is mark reconv
+MBB130 is mark reconv
+MBB146 is mark reconv
+MBB94 is mark reconv
+MBB134 is mark reconv
+MBB144 is mark reconv
+ELLPACKR Test
+Test Passed
+test	atts	units	median	mean	stddev	min	max	trial0	trial1	
+CSR-Scalar-DP	768_elements_256_rows	Gflop/s	5.15832e-06	5.15832e-06	0	5.15832e-06	5.15832e-06	5.15832e-06	
+CSR-Scalar-DP_PCIe	768_elements_256_rows	Gflop/s	1.20312e-06	1.20312e-06	0	1.20312e-06	1.20312e-06	1.20312e-06	
+CSR-Scalar-SP	768_elements_256_rows	Gflop/s	5.25782e-06	5.25782e-06	0	5.25782e-06	5.25782e-06	5.25782e-06	
+CSR-Scalar-SP_PCIe	768_elements_256_rows	Gflop/s	1.78287e-06	1.78287e-06	0	1.78287e-06	1.78287e-06	1.78287e-06	
+CSR-Vector-DP	768_elements_256_rows	Gflop/s	9.42802e-07	9.42802e-07	0	9.42802e-07	9.42802e-07	9.42802e-07	
+CSR-Vector-DP_PCIe	768_elements_256_rows	Gflop/s	5.88332e-07	5.88332e-07	0	5.88332e-07	5.88332e-07	5.88332e-07	
+CSR-Vector-SP	768_elements_256_rows	Gflop/s	9.35694e-07	9.35694e-07	0	9.35694e-07	9.35694e-07	9.35694e-07	
+CSR-Vector-SP_PCIe	768_elements_256_rows	Gflop/s	6.93491e-07	6.93491e-07	0	6.93491e-07	6.93491e-07	6.93491e-07	
+ELLPACKR-DP	768_elements_256_rows	Gflop/s	4.69009e-06	4.69009e-06	0	4.69009e-06	4.69009e-06	4.69009e-06	
+ELLPACKR-SP	768_elements_256_rows	Gflop/s	5.85401e-06	5.85401e-06	0	5.85401e-06	5.85401e-06	5.85401e-06	
+Padded_CSR-Scalar-DP	4096_elements_256_rows	Gflop/s	1.7223e-05	1.7223e-05	0	1.7223e-05	1.7223e-05	1.7223e-05	
+Padded_CSR-Scalar-DP_PCIe	4096_elements_256_rows	Gflop/s	4.06393e-06	4.06393e-06	0	4.06393e-06	4.06393e-06	4.06393e-06	
+Padded_CSR-Scalar-SP	4096_elements_256_rows	Gflop/s	1.94857e-05	1.94857e-05	0	1.94857e-05	1.94857e-05	1.94857e-05	
+Padded_CSR-Scalar-SP_PCIe	4096_elements_256_rows	Gflop/s	6.27355e-06	6.27355e-06	0	6.27355e-06	6.27355e-06	6.27355e-06	
+Padded_CSR-Vector-DP	4096_elements_256_rows	Gflop/s	3.85756e-06	3.85756e-06	0	3.85756e-06	3.85756e-06	3.85756e-06	
+Padded_CSR-Vector-DP_PCIe	4096_elements_256_rows	Gflop/s	2.23233e-06	2.23233e-06	0	2.23233e-06	2.23233e-06	2.23233e-06	
+Padded_CSR-Vector-SP	4096_elements_256_rows	Gflop/s	3.9118e-06	3.9118e-06	0	3.9118e-06	3.9118e-06	3.9118e-06	
+Padded_CSR-Vector-SP_PCIe	4096_elements_256_rows	Gflop/s	2.74956e-06	2.74956e-06	0	2.74956e-06	2.74956e-06	2.74956e-06	
+_PCIe	768_elements_256_rows	Gflop/s	1.49511e-06	1.49511e-06	3.64713e-07	1.13039e-06	1.85982e-06	1.85982e-06	1.13039e-06	
+
+Note: Any results marked with (*) had missing values.
+      This can occur on systems with a mixture of
+      device types or architectural capabilities.
+===========================================================================
+Address Mapping:
+
+ By 0000000000000000000000000000000000000000000000000000000000000001
+ Co 0000000000000000000000000000000000000000000000000000000000000010
+ Co 0000000000000000000000000000000000000000000000000000000000000100
+ Co 0000000000000000000000000000000000000000000000000000000000001000
+ Co 0000000000000000000000000000000000000000000000000000000000010000
+ Co 0000000000000000000000000000000000000000000000000000000000100000
+ Co 0000000000000000000000000000000000000000000000000000000001000000
+ Co 0000000000000000000000000000000000000000000000000000000010000000
+ Co 0000000000000000000000000000000000000000000000000000000100000000
+ Co 0000000000000000000000000000000000000000000000000000001000000000
+ Co 0000000000000000000000000000000000000000000000000000010000000000
+ Ro 0000000000000000000000000000000000000000000000000100000000000000
+ Ro 0000000000000000000000000000000000000000000000001000000000000000
+ Ro 0000000000000000000000000000000000000000000000010000000000000000
+ Ro 0000000000000000000000000000000000000000000000100000000000000000
+ Ro 0000000000000000000000000000000000000000000001000000000000000000
+ Ro 0000000000000000000000000000000000000000000010000000000000000000
+ Ro 0000000000000000000000000000000000000000000100000000000000000000
+ Ro 0000000000000000000000000000000000000000001000000000000000000000
+ Ro 0000000000000000000000000000000000000000010000000000000000000000
+ Ro 0000000000000000000000000000000000000000100000000000000000000000
+ Ro 0000000000000000000000000000000000000001000000000000000000000000
+ Ro 0000000000000000000000000000000000000010000000000000000000000000
+ Ro 0000000000000000000000000000000000000100000000000000000000000000
+ Ro 0000000000000000000000000000000000001000000000000000000000000000
+ Ro 0000000000000000000000000000000000010000000000000000000000000000
+ Ro 0000000000000000000000000000000000100000000000000000000000000000
+ Ro 0000000000000000000000000000000001000000000000000000000000000000
+ Ba 0000000000000000000000000000000000000000000000000000100000000000
+ Ba 0000000000000000000000000000000000000000000000000001000000000000
+ Ba 0000000000000000000000000000000000000000000000000010000000000000
+===========================================================================
+Starting scheduler...
+09:13:16.380  I  [   6464527 ns]  [/OSCI/SystemC] Simulation stopped by user.
+09:13:16.380  I  [   6464527 ns]  Writing stats to /workspace/results/a1/run2/opencl-shoc-spmv/simtix.pipelined_sm/stats.toml
+Running OpenCL program: /workspace/build-opencl/bin/opencl-shoc-spmv --passes 1 --iterations 1 --mm_filename /workspace/build-opencl/testing-data/shoc/inputs/matrix.mtx
+OpenCL program exited with status: 0
+SHOC spmv: validation passed

@@ -1,0 +1,57 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+build-opencl/bin/lv: OK
+build-opencl/bin/gpufw.elf: OK
+build-opencl/bin/fwrom.elf: OK
+.a1-cache/pocl-local/lib64/libpocl.so.2.17.0: OK
+.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so: OK
+/workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+841e0456fec47b14e60dbb2587bf50fdaceeeee4db1049743c6826991942fb8b  /workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[ 11%]:[0m running.test opencl-parboil-histo/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 22%]:[0m running.test opencl-parboil-sgemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 33%]:[0m running.test opencl-parboil-spmv/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 44%]:[0m running.test opencl-rodinia-bfs/4k/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 55%]:[0m running.test opencl-rodinia-hotspot/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 66%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 77%]:[0m running.test opencl-shoc-fft/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 88%]:[0m running.test opencl-shoc-scan/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[100%]:[0m running.test opencl-shoc-sort/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[ 11%]:[0m opencl-parboil-histo/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m25.625s[0m
+[0m[38;5;2;1m[ 22%]:[0m opencl-parboil-sgemm/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m3.282s[0m
+[0m[38;5;2;1m[ 33%]:[0m opencl-parboil-spmv/simtix.pipelined_sm ... [38;5;2;1mpassed[0m [1m7.455s[0m
+[0m[38;5;2;1m[ 44%]:[0m opencl-rodinia-bfs/4k/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m10.801s[0m
+[0m[38;5;2;1m[ 55%]:[0m opencl-rodinia-hotspot/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m3.788s[0m
+[0m[38;5;2;1m[ 66%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m4.896s[0m
+[0m[38;5;2;1m[ 77%]:[0m opencl-shoc-fft/simtix.pipelined_sm ....... [38;5;2;1mpassed[0m [1m11.579s[0m
+[0m[38;5;2;1m[ 88%]:[0m opencl-shoc-scan/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m9.710s[0m
+[0m[38;5;2;1m[100%]:[0m opencl-shoc-sort/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m11.263s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m9[0m, spent [1m88.402s[0m
+Collected 9 cases: /workspace/results/a2/accept-sm2/result.json
+setting,case,launches,elapsed,latency,sim_cycles
+accept-sm2,opencl-parboil-histo/simtix.pipelined_sm,8,2108206,10684,2891011
+accept-sm2,opencl-parboil-sgemm/simtix.pipelined_sm,1,4937,1252,271563
+accept-sm2,opencl-parboil-spmv/simtix.pipelined_sm,50,201984,61584,1516275
+accept-sm2,opencl-rodinia-bfs/4k/simtix.pipelined_sm,16,345846,19794,1209649
+accept-sm2,opencl-rodinia-hotspot/simtix.pipelined_sm,2,61874,2756,341085
+accept-sm2,opencl-rodinia-kmeans/simtix.pipelined_sm,3,153096,3668,512179
+accept-sm2,opencl-shoc-fft/simtix.pipelined_sm,6,314013,7843,1076577
+accept-sm2,opencl-shoc-scan/simtix.pipelined_sm,6,167255,8164,905787
+accept-sm2,opencl-shoc-sort/simtix.pipelined_sm,24,769000,32384,1536625

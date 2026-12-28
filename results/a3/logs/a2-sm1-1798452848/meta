@@ -1,0 +1,22 @@
+7ba710c1cc5c586f6a58f78f39c14259c5912fd2
+wsl.exe -d Ubuntu -u wsl-user --exec docker run --name a2-sm1-1798452848 --rm --pull=never --network=none --user 1000:1000 -e HOME=/tmp -e TMP=/tmp -e TEMP=/tmp -e TEMPDIR=/tmp -e TMPDIR=/tmp -e NIX_BUILD_TOP=/tmp --tmpfs /tmp:rw\,exec\,mode=1777 -v /path/to/formosa:/workspace -w /workspace ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573 bash -c set\ -eo\ pipefail\;\ rc=\(/nix/store/\*-nix-shell-rc\)\;\ test\ \"\$\{#rc\[@\]\}\"\ =\ 1\;\ source\ \"\$\{rc\[0\]\}\"\;\ ln\ -s\ /workspace/.a1-cache\ /tmp/.xmake\;\ eval\ \"\$1\" bash cmp\ .xmake/linux/x86_64/xmake.conf\ results/a2/measured.conf\ \&\&\ sha256sum\ -c\ results/a3/artifacts.sha256\ \&\&\ source\ results/a2/env.sh\ \&\&\ test\ \!\ -e\ results/a3/sm1\ \&\&\ xmake\ perf\ -j1\ --ci\ -o\ results/a3/sm1\ --\ --system-config=/workspace/results/a3/sm1.lua\ \&\&\ python3\ results/a2/validate.py\ results/a3/sm1:1 
+2026-12-28T18:14:08+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1694679040  3237449728    78434304  3774070784  6634852352
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5163614208 1020945207296   1% /
+cpu  666914 0 133545 7156751 9968 0 131434 0 0 0
+exit=0 seconds=82
+2026-12-28T18:15:30+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1597304832  3331809280    78626816  3777388544  6732226560
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5165580288 1020943241216   1% /
+cpu  672356 0 135684 7213589 10003 0 133986 0 0 0
+264M	build
+271M	build-opencl
+268M	build-opencl-trace
+1.7M	outputs
+353M	.a1-cache

@@ -1,0 +1,7 @@
+7ba710c1 Aggregate per-SM counts and sample shared L2 egress during launch intervals
+ ilha/lua/system.lua                        | 10 +++++
+ lv/src/lv/bindings/cp/fast_iss.cc          |  7 ++++
+ lv/src/lv/bindings/simple/block_aligner.cc | 19 +++++++++
+ scripts/perf/collect_opencl_stats.py       | 49 ++++++++++++++++++++++
+ scripts/perf/test_opencl_perf.py           | 67 ++++++++++++++++++++++++++++++
+ 5 files changed, 152 insertions(+)

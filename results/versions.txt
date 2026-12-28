@@ -1,0 +1,135 @@
+A1 environment verification | 2026-12-28T15:59:44+08:00 Asia/Taipei
+Host: Ubuntu 26.04.1 LTS, WSL2, 6.18.58.1-microsoft-standard-WSL2
+CPU: x86_64, 8 logical processors (nproc)
+RAM: 8134308 KiB; swap: 8388608 KiB
+Filesystem: /dev/sdd ext4, 1007 GiB total, 953 GiB available (df -Th .)
+Repository: https://github.com/FORMOSA-GPGPU/formosa.git
+FORMOSA (detached HEAD): 8cfb9d9788acb808349ea19f29c368241af3bbe4
+No gitlinks. Clean before recording.
+Source pins from flake.nix and flake.lock (original and locked, not binary provenance):
+LLVM: f5837fa686b00a2dc4c8cdf79b900b39189e8fdb
+PoCL: 5d5b8b9e6184938bfe1a5817a48d3e6d8c5fb415 (Nix input includes submodules)
+Mesa: a3dc4c344de16e4f7a016030415c343b0bceaaa5
+flake.lock SHA-256: a37f135aea8b61f670102817cb61f224393f58872ece60041f747dff9c6c2ecb
+Docker Engine (server): 29.10.2
+Image reference: ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573
+RepoDigests: ghcr.io/formosa-gpgpu/formosa@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573
+Registry manifest digest (buildx imagetools inspect): sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573
+Local image ID (docker image inspect .Id): sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573
+OS/architecture: linux/amd64
+Size: 9319297004 bytes, 100 layers
+Entrypoint: /nix/store/qdi0gyxlhhf941b5axh7cd007qil59pj-formosa-container-entrypoint/bin/formosa-container-entrypoint /nix/store/5p86w1968gs5abgqkj9wv5gccxpy253c-bash-interactive-5.3p3/bin/bash /nix/store/0a33fbz94s15hh1sv5x9nii1sa8h8d86-nix-shell-rc
+Cmd: absent (direct template lookup failed, index returned null)
+
+Verification command (WSL Bash)
+wsl.exe -d Ubuntu -u wsl-user --exec docker run --rm --pull=never --network=none --user 1000:1000 -e HOME=/tmp -e TMP=/tmp -e TEMP=/tmp -e TEMPDIR=/tmp -e TMPDIR=/tmp -e NIX_BUILD_TOP=/tmp --tmpfs /tmp:rw,exec,mode=1777 -v /path/to/formosa:/workspace -w /workspace ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573 bash -c 'set -eo pipefail; rc=(/nix/store/*-nix-shell-rc); test "${#rc[@]}" = 1; source "${rc[0]}"; set +e; id; pwd; uname -m; grep " /workspace " /proc/self/mountinfo; head -1 README.md; sha256sum flake.lock; git rev-parse HEAD; for tool in xmake python3 clang cmake ninja git; do "$tool" --version; echo "$tool status=$?"; done; command -v clinfo; echo "clinfo lookup=$?"; echo "OCL_ICD_VENDORS=$OCL_ICD_VENDORS"; for f in "$OCL_ICD_VENDORS"/*.icd; do echo "$f"; cat "$f"; echo; test -r "$(head -1 "$f")"; echo "library readability=$?"; done; xmake workflow check; echo "check=$?"; xmake workflow list; echo "list=$?"'
+
+Output (ANSI codes and Xmake banner art omitted)
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+uid=1000 gid=1000(nixbld) groups=1000(nixbld)
+/workspace
+x86_64
+2292 2282 8:48 /path/to/formosa /workspace rw,relatime - ext4 /dev/sdd rw,discard,errors=remount-ro,data=ordered
+<!--
+a37f135aea8b61f670102817cb61f224393f58872ece60041f747dff9c6c2ecb  flake.lock
+8cfb9d9788acb808349ea19f29c368241af3bbe4
+xmake v3.0.4+19800101, A cross-platform build utility based on Lua
+xmake status=0
+Python 3.13.11
+python3 status=0
+clang version 20.1.8
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin
+clang status=0
+cmake version 4.1.2
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+cmake status=0
+1.13.1
+ninja status=0
+git version 2.51.2
+git status=0
+/nix/store/b1i8zlr079v2zxfvbv6s6nnjcvcl3vda-clinfo-3.0.25.02.14/bin/clinfo
+clinfo lookup=0
+OCL_ICD_VENDORS=/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl/etc/OpenCL/vendors
+/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl/etc/OpenCL/vendors/pocl.icd
+/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl/lib/libpocl.so.2.17.0
+library readability=0
+Workflow definitions and build-option unions are valid.
+check=0
+Workflows:
+  hal                 - Validate firmware, HAL, libcomm, and HAL daemon behavior.
+  ilha.platform       - Validate the Ilha platform configuration, bindings, work-group lifecycle, and SM composition.
+  lv                  - Validate the complete Lunaverse runtime and bindings.
+  opencl              - Validate the OpenCL tests and software stack.
+  simtix.atomic_sm    - Validate the simtix atomic SM with unit and integration tests.
+  simtix.cache        - Validate the simtix cache model with unit and integration tests.
+  simtix.pipelined_sm - Validate the simtix pipelined SM with unit and integration tests.
+  simtix.scalar_core  - Validate the simtix scalar core with the CPU test programs.
+  vulkan              - Validate Vulkan compute with both Simtix SM models.
+Test suites:
+  - fw.unit
+  - hal.daemon
+  - hal.integration
+  - hal.qemu
+  - hal.unit
+  - ilha.integration
+  - ilha.qemu
+  - ilha.unit
+  - kernel-sim.simtix.atomic_sm
+  - kernel-sim.simtix.pipelined_sm
+  - libcomm.unit
+  - lv.bindings
+  - lv.unit
+  - opencl.qemu
+  - opencl.simtix.atomic_sm
+  - opencl.simtix.pipelined_sm
+  - opencl.validation
+  - simtix.cache.unit
+  - simtix.decode.unit
+  - simtix.pipelined_core.unit
+  - simtix.scalar_core
+  - simtix.sm.integration
+  - simtix.utils.unit
+  - vulkan.simtix.atomic_sm
+  - vulkan.simtix.pipelined_sm
+Build profiles:
+  - coverage
+  - debug
+  - release
+list=0
+
+OpenCL enumeration
+wsl.exe -d Ubuntu -u wsl-user --exec docker run --rm --pull=never --network=none --user 1000:1000 -e HOME=/tmp -e TMP=/tmp -e TEMP=/tmp -e TEMPDIR=/tmp -e TMPDIR=/tmp -e NIX_BUILD_TOP=/tmp --tmpfs /tmp:rw,exec,mode=1777 -v /path/to/formosa:/workspace -w /workspace ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573 bash -c 'set -eo pipefail; rc=(/nix/store/*-nix-shell-rc); test "${#rc[@]}" = 1; source "${rc[0]}"; clinfo -l'
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+connect: No such file or directory
+Failed to connect to agent socket
+Platform #0: Portable Computing Language
+Exit code: 0
+
+Issues and disposition
+Sandbox DNS failed. Clone succeeded with approved network access.
+The original session lacked the active docker group. sg was unavailable. A fresh Ubuntu session as wsl-user included group 1001 and could access Docker.
+Non-TTY interactive Bash reported job control warnings. Tool and workflow checks returned zero.
+PoCL platform detected. Agent connection failed and no device was listed. tests/opencl/run_opencl.lua creates the socket with the simulator. No simulator was started. Device operation remains unverified.
+No image pull, build, test suite or benchmark performed.
+
+2026-12-28 A1 addendum (original entry retained)
+Host CPU: 12th Gen Intel(R) Core(TM) i5-12500H. WSL sees 8 logical CPUs.
+Pinned LLVM, PoCL and Mesa commits resolved via GitHub API (logs/companions.txt).
+Failed offline command: xmake workflow build opencl --profile=release --jobs=2
+Exit 255 at xmake-mirror/build-artifacts clone, blocking all measurements until cache initialization. Original full invocation and errors in logs/resources.log and logs/release-build.log.
+Bridge retry resolved repository access. Floating repositories are recorded by URL, Git commit and tree in logs/dependencies.txt. A fresh cache could resolve different commits.
+Offline measurement build xmake -j2 failed at 38% (exit 255, logs/a1-perfbuild-1798446398). The SpMV archives must exist separately under each build directory. Reused the two CASLab archives fetched by the release workflow, verified against tests/opencl/xmake.lua:224–232. See logs/spmv.sha256.
+CI subset: xmake perf -j1 --ci -o results/env/ci passed 9/9. cases.json wall_seconds = 79.607.

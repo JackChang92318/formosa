@@ -1,0 +1,198 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+build-opencl/bin/lv: OK
+build-opencl/bin/gpufw.elf: OK
+build-opencl/bin/fwrom.elf: OK
+build-opencl/bin/opencl-smoke-kernel_args: OK
+build-opencl/bin/run_opencl.lua: OK
+outputs/out/lib/libfalloc.a: OK
+outputs/out/lib/libformosa-hal.a: OK
+outputs/out/lib/libformosa-real.a: OK
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[  1%]:[0m running.test opencl-activation/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[  2%]:[0m running.test opencl-attention/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[  3%]:[0m running.test opencl-batched_gemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[  4%]:[0m running.test opencl-bias_relu/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[  5%]:[0m running.test opencl-conv2d/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[  7%]:[0m running.test opencl-embedding/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[  8%]:[0m running.test opencl-gemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[  9%]:[0m running.test opencl-gru/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 10%]:[0m running.test opencl-gustavson_gemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 11%]:[0m running.test opencl-image_blur/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 13%]:[0m running.test opencl-layernorm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 14%]:[0m running.test opencl-lmem_bank_parallel/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 15%]:[0m running.test opencl-mandelbrot/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 16%]:[0m running.test opencl-montecarlo/seeded/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 17%]:[0m running.test opencl-montecarlo/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 19%]:[0m running.test opencl-parboil-cutcp/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 20%]:[0m running.test opencl-parboil-histo/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 21%]:[0m running.test opencl-parboil-lbm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 22%]:[0m running.test opencl-parboil-mri-gridding/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 23%]:[0m running.test opencl-parboil-mri-q/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 25%]:[0m running.test opencl-parboil-sad/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 26%]:[0m running.test opencl-parboil-sgemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 27%]:[0m running.test opencl-parboil-spmv/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 28%]:[0m running.test opencl-parboil-stencil/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 29%]:[0m running.test opencl-parboil-tpacf/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 30%]:[0m running.test opencl-pooling/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 32%]:[0m running.test opencl-prefix_sum/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 33%]:[0m running.test opencl-residual_mlp/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 34%]:[0m running.test opencl-rmsnorm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 35%]:[0m running.test opencl-rodinia-backprop/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 36%]:[0m running.test opencl-rodinia-bfs/32/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 38%]:[0m running.test opencl-rodinia-bfs/4k/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 39%]:[0m running.test opencl-rodinia-btree/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 40%]:[0m running.test opencl-rodinia-cfd/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 41%]:[0m running.test opencl-rodinia-dwt2d/default/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 42%]:[0m running.test opencl-rodinia-dwt2d/explicit/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 44%]:[0m running.test opencl-rodinia-gaussian/25/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 45%]:[0m running.test opencl-rodinia-gaussian/33/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 46%]:[0m running.test opencl-rodinia-gaussian/4/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 47%]:[0m running.test opencl-rodinia-gaussian/writeback/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 48%]:[0m running.test opencl-rodinia-hotspot/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 50%]:[0m running.test opencl-rodinia-hotspot3d/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 51%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 52%]:[0m running.test opencl-rodinia-lavamd/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 53%]:[0m running.test opencl-rodinia-lud/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 54%]:[0m running.test opencl-rodinia-myocyte/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 55%]:[0m running.test opencl-rodinia-nn/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 57%]:[0m running.test opencl-rodinia-nw/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 58%]:[0m running.test opencl-rodinia-particlefilter/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 59%]:[0m running.test opencl-rodinia-particlefilter_double/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 60%]:[0m running.test opencl-rodinia-particlefilter_naive/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 61%]:[0m running.test opencl-rodinia-pathfinder/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 63%]:[0m running.test opencl-rodinia-srad/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 64%]:[0m running.test opencl-rodinia-streamcluster/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 65%]:[0m running.test opencl-shoc-bfs/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 66%]:[0m running.test opencl-shoc-bfs/uiuc/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 67%]:[0m running.test opencl-shoc-busspeeddownload/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 69%]:[0m running.test opencl-shoc-busspeeddownload/unpinned/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 70%]:[0m running.test opencl-shoc-busspeedreadback/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 71%]:[0m running.test opencl-shoc-busspeedreadback/unpinned/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 72%]:[0m running.test opencl-shoc-devicememory/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 73%]:[0m running.test opencl-shoc-fft/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 75%]:[0m running.test opencl-shoc-gemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 76%]:[0m running.test opencl-shoc-kernelcompile/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 77%]:[0m running.test opencl-shoc-maxflops/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 78%]:[0m running.test opencl-shoc-md/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 79%]:[0m running.test opencl-shoc-md5hash/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 80%]:[0m running.test opencl-shoc-queuedelay/default/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 82%]:[0m running.test opencl-shoc-queuedelay/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 83%]:[0m running.test opencl-shoc-reduction/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 84%]:[0m running.test opencl-shoc-s3d/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 85%]:[0m running.test opencl-shoc-scan/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 86%]:[0m running.test opencl-shoc-sort/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 88%]:[0m running.test opencl-shoc-spmv/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 89%]:[0m running.test opencl-shoc-stencil2d/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 90%]:[0m running.test opencl-shoc-triad/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 91%]:[0m running.test opencl-softmax/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 92%]:[0m running.test opencl-spmv/irregular/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 94%]:[0m running.test opencl-spmv/regular/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 95%]:[0m running.test opencl-swiglu/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 96%]:[0m running.test opencl-transformer_block/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 97%]:[0m running.test opencl-transpose/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 98%]:[0m running.test opencl-vecadd/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[100%]:[0m running.test opencl-vecmul/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[  1%]:[0m opencl-activation/simtix.pipelined_sm .................... [38;5;2;1mpassed[0m [1m4.970s[0m
+[0m[38;5;2;1m[  2%]:[0m opencl-attention/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m45.121s[0m
+[0m[38;5;2;1m[  3%]:[0m opencl-batched_gemm/simtix.pipelined_sm .................. [38;5;2;1mpassed[0m [1m3.126s[0m
+[0m[38;5;2;1m[  4%]:[0m opencl-bias_relu/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m2.756s[0m
+[0m[38;5;2;1m[  5%]:[0m opencl-conv2d/simtix.pipelined_sm ........................ [38;5;2;1mpassed[0m [1m4.923s[0m
+[0m[38;5;2;1m[  7%]:[0m opencl-embedding/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m2.938s[0m
+[0m[38;5;2;1m[  8%]:[0m opencl-gemm/simtix.pipelined_sm .......................... [38;5;2;1mpassed[0m [1m15.893s[0m
+[0m[38;5;2;1m[  9%]:[0m opencl-gru/simtix.pipelined_sm ........................... [38;5;2;1mpassed[0m [1m7.365s[0m
+[0m[38;5;2;1m[ 10%]:[0m opencl-gustavson_gemm/simtix.pipelined_sm ................ [38;5;2;1mpassed[0m [1m12.285s[0m
+[0m[38;5;2;1m[ 11%]:[0m opencl-image_blur/simtix.pipelined_sm .................... [38;5;2;1mpassed[0m [1m5.693s[0m
+[0m[38;5;2;1m[ 13%]:[0m opencl-layernorm/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m4.969s[0m
+[0m[38;5;2;1m[ 14%]:[0m opencl-lmem_bank_parallel/simtix.pipelined_sm ............ [38;5;2;1mpassed[0m [1m3.384s[0m
+[0m[38;5;2;1m[ 15%]:[0m opencl-mandelbrot/simtix.pipelined_sm .................... [38;5;2;1mpassed[0m [1m38.270s[0m
+[0m[38;5;2;1m[ 16%]:[0m opencl-montecarlo/seeded/simtix.pipelined_sm ............. [38;5;2;1mpassed[0m [1m3.555s[0m
+[0m[38;5;2;1m[ 17%]:[0m opencl-montecarlo/simtix.pipelined_sm .................... [38;5;2;1mpassed[0m [1m17.367s[0m
+[0m[38;5;2;1m[ 19%]:[0m opencl-parboil-cutcp/simtix.pipelined_sm ................. [38;5;2;1mpassed[0m [1m4.027s[0m
+[0m[38;5;2;1m[ 20%]:[0m opencl-parboil-histo/simtix.pipelined_sm ................. [38;5;2;1mpassed[0m [1m22.024s[0m
+[0m[38;5;2;1m[ 21%]:[0m opencl-parboil-lbm/simtix.pipelined_sm ................... [38;5;2;1mpassed[0m [1m9.091s[0m
+[0m[38;5;2;1m[ 22%]:[0m opencl-parboil-mri-gridding/simtix.pipelined_sm .......... [38;5;2;1mpassed[0m [1m9.453s[0m
+[0m[38;5;2;1m[ 23%]:[0m opencl-parboil-mri-q/simtix.pipelined_sm ................. [38;5;2;1mpassed[0m [1m3.882s[0m
+[0m[38;5;2;1m[ 25%]:[0m opencl-parboil-sad/simtix.pipelined_sm ................... [38;5;2;1mpassed[0m [1m16.008s[0m
+[0m[38;5;2;1m[ 26%]:[0m opencl-parboil-sgemm/simtix.pipelined_sm ................. [38;5;2;1mpassed[0m [1m2.877s[0m
+[0m[38;5;2;1m[ 27%]:[0m opencl-parboil-spmv/simtix.pipelined_sm .................. [38;5;2;1mpassed[0m [1m5.609s[0m
+[0m[38;5;2;1m[ 28%]:[0m opencl-parboil-stencil/simtix.pipelined_sm ............... [38;5;2;1mpassed[0m [1m2.892s[0m
+[0m[38;5;2;1m[ 29%]:[0m opencl-parboil-tpacf/simtix.pipelined_sm ................. [38;5;2;1mpassed[0m [1m37.943s[0m
+[0m[38;5;2;1m[ 30%]:[0m opencl-pooling/simtix.pipelined_sm ....................... [38;5;2;1mpassed[0m [1m3.429s[0m
+[0m[38;5;2;1m[ 32%]:[0m opencl-prefix_sum/simtix.pipelined_sm .................... [38;5;2;1mpassed[0m [1m6.685s[0m
+[0m[38;5;2;1m[ 33%]:[0m opencl-residual_mlp/simtix.pipelined_sm .................. [38;5;2;1mpassed[0m [1m8.335s[0m
+[0m[38;5;2;1m[ 34%]:[0m opencl-rmsnorm/simtix.pipelined_sm ....................... [38;5;2;1mpassed[0m [1m3.739s[0m
+[0m[38;5;2;1m[ 35%]:[0m opencl-rodinia-backprop/simtix.pipelined_sm .............. [38;5;2;1mpassed[0m [1m3.066s[0m
+[0m[38;5;2;1m[ 36%]:[0m opencl-rodinia-bfs/32/simtix.pipelined_sm ................ [38;5;2;1mpassed[0m [1m3.382s[0m
+[0m[38;5;2;1m[ 38%]:[0m opencl-rodinia-bfs/4k/simtix.pipelined_sm ................ [38;5;2;1mpassed[0m [1m9.055s[0m
+[0m[38;5;2;1m[ 39%]:[0m opencl-rodinia-btree/simtix.pipelined_sm ................. [38;5;2;1mpassed[0m [1m3.919s[0m
+[0m[38;5;2;1m[ 40%]:[0m opencl-rodinia-cfd/simtix.pipelined_sm ................... [38;5;2;1mpassed[0m [1m4.683s[0m
+[0m[38;5;2;1m[ 41%]:[0m opencl-rodinia-dwt2d/default/simtix.pipelined_sm ......... [38;5;2;1mpassed[0m [1m4.731s[0m
+[0m[38;5;2;1m[ 42%]:[0m opencl-rodinia-dwt2d/explicit/simtix.pipelined_sm ........ [38;5;2;1mpassed[0m [1m4.739s[0m
+[0m[38;5;2;1m[ 44%]:[0m opencl-rodinia-gaussian/25/simtix.pipelined_sm ........... [38;5;2;1mpassed[0m [1m8.767s[0m
+[0m[38;5;2;1m[ 45%]:[0m opencl-rodinia-gaussian/33/simtix.pipelined_sm ........... [38;5;2;1mpassed[0m [1m13.247s[0m
+[0m[38;5;2;1m[ 46%]:[0m opencl-rodinia-gaussian/4/simtix.pipelined_sm ............ [38;5;2;1mpassed[0m [1m3.028s[0m
+[0m[38;5;2;1m[ 47%]:[0m opencl-rodinia-gaussian/writeback/simtix.pipelined_sm .... [38;5;2;1mpassed[0m [1m3.041s[0m
+[0m[38;5;2;1m[ 48%]:[0m opencl-rodinia-hotspot/simtix.pipelined_sm ............... [38;5;2;1mpassed[0m [1m3.225s[0m
+[0m[38;5;2;1m[ 50%]:[0m opencl-rodinia-hotspot3d/simtix.pipelined_sm ............. [38;5;2;1mpassed[0m [1m6.240s[0m
+[0m[38;5;2;1m[ 51%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm ................ [38;5;2;1mpassed[0m [1m4.108s[0m
+[0m[38;5;2;1m[ 52%]:[0m opencl-rodinia-lavamd/simtix.pipelined_sm ................ [38;5;2;1mpassed[0m [1m3.469s[0m
+[0m[38;5;2;1m[ 53%]:[0m opencl-rodinia-lud/simtix.pipelined_sm ................... [38;5;2;1mpassed[0m [1m3.359s[0m
+[0m[38;5;2;1m[ 54%]:[0m opencl-rodinia-myocyte/simtix.pipelined_sm ............... [38;5;2;1mpassed[0m [1m13.351s[0m
+[0m[38;5;2;1m[ 55%]:[0m opencl-rodinia-nn/simtix.pipelined_sm .................... [38;5;2;1mpassed[0m [1m9.195s[0m
+[0m[38;5;2;1m[ 57%]:[0m opencl-rodinia-nw/simtix.pipelined_sm .................... [38;5;2;1mpassed[0m [1m3.227s[0m
+[0m[38;5;2;1m[ 58%]:[0m opencl-rodinia-particlefilter/simtix.pipelined_sm ........ [38;5;2;1mpassed[0m [1m5.531s[0m
+[0m[38;5;2;1m[ 59%]:[0m opencl-rodinia-particlefilter_double/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m6.069s[0m
+[0m[38;5;2;1m[ 60%]:[0m opencl-rodinia-particlefilter_naive/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m3.426s[0m
+[0m[38;5;2;1m[ 61%]:[0m opencl-rodinia-pathfinder/simtix.pipelined_sm ............ [38;5;2;1mpassed[0m [1m4.441s[0m
+[0m[38;5;2;1m[ 63%]:[0m opencl-rodinia-srad/simtix.pipelined_sm .................. [38;5;2;1mpassed[0m [1m3.794s[0m
+[0m[38;5;2;1m[ 64%]:[0m opencl-rodinia-streamcluster/simtix.pipelined_sm ......... [38;5;2;1mpassed[0m [1m21.249s[0m
+[0m[38;5;2;1m[ 65%]:[0m opencl-shoc-bfs/simtix.pipelined_sm ...................... [38;5;2;1mpassed[0m [1m5.011s[0m
+[0m[38;5;2;1m[ 66%]:[0m opencl-shoc-bfs/uiuc/simtix.pipelined_sm ................. [38;5;2;1mpassed[0m [1m6.550s[0m
+[0m[38;5;2;1m[ 67%]:[0m opencl-shoc-busspeeddownload/simtix.pipelined_sm ......... [38;5;2;1mpassed[0m [1m3.558s[0m
+[0m[38;5;2;1m[ 69%]:[0m opencl-shoc-busspeeddownload/unpinned/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m3.198s[0m
+[0m[38;5;2;1m[ 70%]:[0m opencl-shoc-busspeedreadback/simtix.pipelined_sm ......... [38;5;2;1mpassed[0m [1m3.557s[0m
+[0m[38;5;2;1m[ 71%]:[0m opencl-shoc-busspeedreadback/unpinned/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m2.733s[0m
+[0m[38;5;2;1m[ 72%]:[0m opencl-shoc-devicememory/simtix.pipelined_sm ............. [38;5;2;1mpassed[0m [1m31.278s[0m
+[0m[38;5;2;1m[ 73%]:[0m opencl-shoc-fft/simtix.pipelined_sm ...................... [38;5;2;1mpassed[0m [1m10.750s[0m
+[0m[38;5;2;1m[ 75%]:[0m opencl-shoc-gemm/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m13.964s[0m
+[0m[38;5;2;1m[ 76%]:[0m opencl-shoc-kernelcompile/simtix.pipelined_sm ............ [38;5;2;1mpassed[0m [1m2.935s[0m
+[0m[38;5;2;1m[ 77%]:[0m opencl-shoc-maxflops/simtix.pipelined_sm ................. [38;5;2;1mpassed[0m [1m43.723s[0m
+[0m[38;5;2;1m[ 78%]:[0m opencl-shoc-md/simtix.pipelined_sm ....................... [38;5;2;1mpassed[0m [1m18.737s[0m
+[0m[38;5;2;1m[ 79%]:[0m opencl-shoc-md5hash/simtix.pipelined_sm .................. [38;5;2;1mpassed[0m [1m3.384s[0m
+[0m[38;5;2;1m[ 80%]:[0m opencl-shoc-queuedelay/default/simtix.pipelined_sm ....... [38;5;2;1mpassed[0m [1m4.783s[0m
+[0m[38;5;2;1m[ 82%]:[0m opencl-shoc-queuedelay/simtix.pipelined_sm ............... [38;5;2;1mpassed[0m [1m4.083s[0m
+[0m[38;5;2;1m[ 83%]:[0m opencl-shoc-reduction/simtix.pipelined_sm ................ [38;5;2;1mpassed[0m [1m5.258s[0m
+[0m[38;5;2;1m[ 84%]:[0m opencl-shoc-s3d/simtix.pipelined_sm ...................... [38;5;2;1mpassed[0m [1m66.829s[0m
+[0m[38;5;2;1m[ 85%]:[0m opencl-shoc-scan/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m8.071s[0m
+[0m[38;5;2;1m[ 86%]:[0m opencl-shoc-sort/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m9.075s[0m
+[0m[38;5;2;1m[ 88%]:[0m opencl-shoc-spmv/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m19.675s[0m
+[0m[38;5;2;1m[ 89%]:[0m opencl-shoc-stencil2d/simtix.pipelined_sm ................ [38;5;2;1mpassed[0m [1m4.802s[0m
+[0m[38;5;2;1m[ 90%]:[0m opencl-shoc-triad/simtix.pipelined_sm .................... [38;5;2;1mpassed[0m [1m4.482s[0m
+[0m[38;5;2;1m[ 91%]:[0m opencl-softmax/simtix.pipelined_sm ....................... [38;5;2;1mpassed[0m [1m7.103s[0m
+[0m[38;5;2;1m[ 92%]:[0m opencl-spmv/irregular/simtix.pipelined_sm ................ [38;5;2;1mpassed[0m [1m218.025s[0m
+[0m[38;5;2;1m[ 94%]:[0m opencl-spmv/regular/simtix.pipelined_sm .................. [38;5;2;1mpassed[0m [1m8.238s[0m
+[0m[38;5;2;1m[ 95%]:[0m opencl-swiglu/simtix.pipelined_sm ........................ [38;5;2;1mpassed[0m [1m28.482s[0m
+[0m[38;5;2;1m[ 96%]:[0m opencl-transformer_block/simtix.pipelined_sm ............. [38;5;2;1mpassed[0m [1m149.355s[0m
+[0m[38;5;2;1m[ 97%]:[0m opencl-transpose/simtix.pipelined_sm ..................... [38;5;2;1mpassed[0m [1m7.262s[0m
+[0m[38;5;2;1m[ 98%]:[0m opencl-vecadd/simtix.pipelined_sm ........................ [38;5;2;1mpassed[0m [1m3.781s[0m
+[0m[38;5;2;1m[100%]:[0m opencl-vecmul/simtix.pipelined_sm ........................ [38;5;2;1mpassed[0m [1m11.014s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m84[0m, spent [1m1170.665s[0m
+Collected 84 cases: /workspace/results/a1/run1/result.json

@@ -1,0 +1,125 @@
+2026-12-28T17:37:29+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1356521472  6158946304    78438400  1122799616  6973009920
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4692451328 1021416370176   1% /
+cpu  444918 0 103246 5658111 7553 0 104476 0 0 0
+Error response from daemon: No such container: a2-tracebuild-1798450649
+2026-12-28T17:38:14+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2004369408  4523642880    78708736  2120790016  6325161984
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4708466688 1021400354816   1% /
+cpu  452440 0 104204 5685414 7905 0 105232 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   193.65%   360.1MiB / 7.757GiB   4.53%     0B / 0B   410MB / 463kB   7
+2026-12-28T17:39:00+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2100219904  4406816768    78770176  2142044160  6229311488
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4723458048 1021385363456   1% /
+cpu  461003 0 105114 5712830 7939 0 106029 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT   MEM %     NET I/O   BLOCK I/O        PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   194.41%   812MiB / 7.757GiB   10.22%    0B / 0B   411MB / 13.9MB   7
+2026-12-28T17:39:46+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2305773568  4086632448    78680064  2257289216  6023757824
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4731895808 1021376925696   1% /
+cpu  469745 0 105877 5740125 7984 0 106672 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O        PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   196.81%   498.4MiB / 7.757GiB   6.27%     0B / 0B   412MB / 20.3MB   7
+2026-12-28T17:40:33+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1904185344  4325158912    78966784  2424623104  6425346048
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4786466816 1021322354688   1% /
+cpu  477768 0 107139 5767490 8132 0 107578 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O        PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   195.05%   620.2MiB / 7.757GiB   7.81%     0B / 0B   503MB / 50.5MB   7
+2026-12-28T17:41:19+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2782535680  3414409216    80121856  2458701824  5546995712
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4817301504 1021291520000   1% /
+cpu  486666 0 107715 5794872 8142 0 108246 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   195.28%   898.3MiB / 7.757GiB   11.31%    0B / 0B   503MB / 100MB   7
+2026-12-28T17:42:05+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  3044900864  3138375680    78966784  2471399424  5284630528
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4830142464 1021278679040   1% /
+cpu  495446 0 108503 5822152 8151 0 108901 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   197.35%   1.628GiB / 7.757GiB   20.99%    0B / 0B   503MB / 117MB   7
+2026-12-28T17:42:51+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2914754560  3250839552    78761984  2489077760  5414776832
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4846510080 1021262311424   1% /
+cpu  504380 0 109010 5849581 8157 0 109526 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   199.32%   1.539GiB / 7.757GiB   19.84%    0B / 0B   503MB / 127MB   7
+2026-12-28T17:43:37+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2778005504  3373551616    79765504  2504400896  5551525888
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4860149760 1021248671744   1% /
+cpu  513289 0 109533 5877020 8166 0 110166 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT   MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   198.33%   880MiB / 7.757GiB   11.08%    0B / 0B   503MB / 146MB   7
+2026-12-28T17:44:23+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2892283904  3208343552    80064512  2556178432  5437247488
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4877496320 1021231325184   1% /
+cpu  522130 0 110122 5904442 8177 0 110900 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   195.36%   1.441GiB / 7.757GiB   18.58%    0B / 0B   536MB / 159MB   7
+2026-12-28T17:45:10+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2877648896  3202662400    80719872  2577395712  5451882496
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4897255424 1021211566080   1% /
+cpu  531113 0 110574 5931887 8182 0 111464 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT    MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   196.76%   1.04GiB / 7.757GiB   13.41%    0B / 0B   536MB / 178MB   7
+2026-12-28T17:45:56+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  3019722752  3042516992    80089088  2595139584  5309808640
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4914847744 1021193973760   1% /
+cpu  540066 0 111070 5959384 8189 0 112074 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   195.31%   1.079GiB / 7.757GiB   13.91%    0B / 0B   536MB / 198MB   7
+2026-12-28T17:46:42+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2043424768  4012167168    78913536  2601078784  6286106624
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4919685120 1021189136384   1% /
+cpu  548913 0 111648 5986791 8207 0 112734 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   187.56%   578.9MiB / 7.757GiB   7.29%     0B / 0B   536MB / 213MB   7
+2026-12-28T17:47:28+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2074820608  3908177920    79069184  2676523008  6254710784
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4965691392 1021143130112   1% /
+cpu  556950 0 112743 6014368 8340 0 113668 0 0 0
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O       PIDS
+dab3189ee2ae   a2-tracebuild-1798450649   88.89%    537.5MiB / 7.757GiB   6.77%     0B / 0B   552MB / 243MB   3

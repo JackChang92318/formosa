@@ -1,0 +1,189 @@
+{
+  "cases": {
+    "opencl-parboil-histo/simtix.pipelined_sm": {
+      "args": [
+        "-o",
+        "result.dat",
+        "-i",
+        "<input:arg/3/0:histo.bin>",
+        "2"
+      ],
+      "config": "large_sm",
+      "inputs": {
+        "arg/3/0:histo.bin": "d67048f90c7d19549a6ca1d888d84f853784905023256f3e0fd8bd3c20f77998",
+        "reference/1/0:histo.bin": "d67048f90c7d19549a6ca1d888d84f853784905023256f3e0fd8bd3c20f77998",
+        "source/0/OpenCL_common.h": "737ac9ce97f8697bccf26e471df00665b1d5c3aa404fb73e1c04b8142650de62",
+        "source/0/bmp.h": "9ae4f2bd82d83d4080889e3802d7a036bf122c1ed6757d66ee873ccb11cc1718",
+        "source/0/histo_final.cl": "c2aa0994eb83265447e509b47e2d6e1c2b5a4016b8ba82850a11740a0f05bef1",
+        "source/0/histo_intermediates.cl": "fc6f3fb480372f79f8279729c420c377798fdcd76477b597de8903625581210b",
+        "source/0/histo_main.cl": "466c3cff50f04159bec1d69425f7411a295727785a61fbbc5ad48554c024b845",
+        "source/0/histo_prescan.cl": "0123cd7fc2aef15e9192bd8644263e0dde9c0d46fb15db31e1dc7ee3e62e71db",
+        "source/0/util.h": "54d287202953fff9ec696b3f537cb1b320c8b7f92c61e89ef2909e702b05e618"
+      }
+    },
+    "opencl-parboil-sgemm/simtix.pipelined_sm": {
+      "args": [
+        "-o",
+        "result.dat",
+        "-i",
+        "<input:arg/3/0:sgemm_a.txt>,<input:arg/3/1:sgemm_b.txt>,<input:arg/3/2:sgemm_bt.txt>"
+      ],
+      "config": "large_sm",
+      "inputs": {
+        "arg/3/0:sgemm_a.txt": "b8d1c75e8c5697493e367e9e3178ebeb815f228bc83905d46ef72e44999a39dc",
+        "arg/3/1:sgemm_b.txt": "a37572fbf2aac9fc5a5441dc1ee3cc54e3b311e80933b3ce6663f2fe22ca71fc",
+        "arg/3/2:sgemm_bt.txt": "74a399543724612c77510651ee491b36990e8f83e2ba710b26cc04b56bcea1d3",
+        "reference/1/0:sgemm_a.txt": "b8d1c75e8c5697493e367e9e3178ebeb815f228bc83905d46ef72e44999a39dc",
+        "reference/1/1:sgemm_b.txt": "a37572fbf2aac9fc5a5441dc1ee3cc54e3b311e80933b3ce6663f2fe22ca71fc",
+        "reference/1/2:sgemm_bt.txt": "74a399543724612c77510651ee491b36990e8f83e2ba710b26cc04b56bcea1d3",
+        "source/0/kernel.cl": "3f04ef13208000f697ed2ad0bb94c84d6f40dbd59ccb36150184a9fd743b863b"
+      }
+    },
+    "opencl-parboil-spmv/simtix.pipelined_sm": {
+      "args": [
+        "-o",
+        "result.dat",
+        "-i",
+        "<input:arg/3/0:spmv.mtx>,<input:arg/3/1:spmv-vector.bin>"
+      ],
+      "config": "",
+      "inputs": {
+        "arg/3/0:spmv.mtx": "17b2ad300f9947f0afd225338a2062fa9abb87440fd60de4558b101f1972842e",
+        "arg/3/1:spmv-vector.bin": "27f402e6b5c83d8018bdc2291dc05887fc21242f61a4176a71c8ebc9793904cc",
+        "reference/1/0:spmv.mtx": "17b2ad300f9947f0afd225338a2062fa9abb87440fd60de4558b101f1972842e",
+        "reference/1/1:spmv-vector.bin": "27f402e6b5c83d8018bdc2291dc05887fc21242f61a4176a71c8ebc9793904cc",
+        "source/0/convert_dataset.h": "19b97bfa45c42fe043ca6d0d45c0b65db4774ac6000969b9267143ce9a683a22",
+        "source/0/mmio.h": "06cb5f79615781304c1e5d00812f47f8ea39479f4e505a1f4eb5585768aac2ff",
+        "source/1/file.h": "b24c9949ea7ebd7c9874c2cea1fcae988b0a9cbf4b345ec87e78d706cf06020c",
+        "source/1/gpu_info.h": "d45c55a578d653c368ebaec8386e6d8d42c1b3f710bcbda0603819faa2512b85",
+        "source/1/kernel.cl": "2ec6c378da763a11303a78329649a9982434716abe803b70b5a54d247a6065e8",
+        "source/1/ocl.h": "8f79d50f17d9cd4345b4445361cc48d30224a6bccfc2ec05707c2cd1af737528"
+      }
+    },
+    "opencl-rodinia-bfs/4k/simtix.pipelined_sm": {
+      "args": [
+        "<input:arg/0/0:graph4k.txt>"
+      ],
+      "config": "large_sm",
+      "inputs": {
+        "arg/0/0:graph4k.txt": "b695d07bbea389989fc8ba4ed1f44eea3425d810c096e150ca4774525ebb8100",
+        "reference/0/0:graph4k.txt": "b695d07bbea389989fc8ba4ed1f44eea3425d810c096e150ca4774525ebb8100",
+        "source/0/CLHelper.h": "cff5c8eb131bcf5e9f12f3f147f57a8639ac1318109608df4d4acb24c33e8e88",
+        "source/0/Kernels.cl": "8dd6e72833356ca16026e81a51340448dab7e343c9a0bbfe0a1a5dc0c3cab912",
+        "source/0/timer.h": "e4836679040a16b805c65fb45fb731ee0a172ccd9d2ea7f3e49cb3c765889fa8",
+        "source/0/util.h": "4ce3f045b87d66015409b7c73852514d539f25238dd28d66e7f78725a8a43ce9",
+        "source/1/timing.h": "867c300b96c79e1e8c6f00a6d1ddeeb5a01bb4d25f8fb4d67b9c5173f059da86"
+      }
+    },
+    "opencl-rodinia-hotspot/simtix.pipelined_sm": {
+      "args": [
+        "16",
+        "1",
+        "2",
+        "<input:arg/3/0:temperature16.txt>",
+        "<input:arg/4/0:power16.txt>",
+        "result.txt"
+      ],
+      "config": "large_sm",
+      "inputs": {
+        "arg/3/0:temperature16.txt": "c540823f4a5549eaea939285368c59f9f6260a3c1bb4a96cf9273fff8ba6bf16",
+        "arg/4/0:power16.txt": "998fe94b439944da1a9ba9aebd18fae547067e27ce3b14891ba32dbb3b43a089",
+        "reference/4/0:temperature16.txt": "c540823f4a5549eaea939285368c59f9f6260a3c1bb4a96cf9273fff8ba6bf16",
+        "reference/5/0:power16.txt": "998fe94b439944da1a9ba9aebd18fae547067e27ce3b14891ba32dbb3b43a089",
+        "source/0/OpenCL_helper_library.h": "99ce84d78c3103e4370173918a8651d4baa32010c90d2d4ed9461d86c19bb88f",
+        "source/0/hotspot.h": "d18bf44955b6b9bbbd1ac7e6bb5728f512ac665618205e2d66cbe09aae05e06f",
+        "source/0/hotspot_kernel.cl": "27936a12b63c7ec9c7fc3b028924868c4a1612ca21aa9869847a6bf4a0d820be"
+      }
+    },
+    "opencl-rodinia-kmeans/simtix.pipelined_sm": {
+      "args": [
+        "-i",
+        "<input:arg/1/0:kmeans100.txt>",
+        "-n",
+        "5",
+        "-m",
+        "5",
+        "-o"
+      ],
+      "config": "large_sm",
+      "inputs": {
+        "arg/1/0:kmeans100.txt": "862caa2f70975eaab14e68a1e99871b4ad796a4933263e2d551633cbcfb57405",
+        "reference/0/0:kmeans100.txt": "862caa2f70975eaab14e68a1e99871b4ad796a4933263e2d551633cbcfb57405",
+        "source/0/kmeans.cl": "f0ad62ae2783e3c95fb2f70920975498221259c4a8ff7c764ac777226ffebf66",
+        "source/0/kmeans.h": "fbc0187bde3f9a0a6d2fe51e7ef6bd30dcac543712d7bedecfb47c4cdde43e90",
+        "source/1/timing.h": "867c300b96c79e1e8c6f00a6d1ddeeb5a01bb4d25f8fb4d67b9c5173f059da86"
+      }
+    },
+    "opencl-shoc-fft/simtix.pipelined_sm": {
+      "args": [
+        "--passes",
+        "1",
+        "--KiB",
+        "16"
+      ],
+      "config": "",
+      "inputs": {
+        "source/1/Event.h": "e088ce52c6dad761a539377ff7dc4c86e6e64f0fd375a652ff05da316529d518",
+        "source/1/OpenCLDeviceInfo.h": "b0db3448225b9c8280b3a887ce64629966a56b28689d45b1fa006e19839548c3",
+        "source/1/OpenCLNodePlatformContainer.h": "1259d40923e330618369236588ae2c7e3cab722e05d1086af066348e98f86c8b",
+        "source/1/OpenCLPlatform.h": "39fd97035f4eef453f916778eb9ebc0f5f90aacfb9c9a2174014abea25b6be2c",
+        "source/1/PMSMemMgmt.h": "4a33ff0a6717b679390482c23316ef975a1f449afb62852161e5e074e03115ec",
+        "source/1/support.h": "9650d356221c4d29f15a94a2015ed6e1d4bed9f4cf1e247229a5edebeb911a88",
+        "source/2/fft.cl": "bb86e46ac9c3d7b0ca162218a3e6fe4d89d488446e321f7d3efcb80d6aa34cb5",
+        "source/2/fftlib.h": "9916a24b99b24411bd30344791ca1af888404e67cfa2faf2f040f097a59bac9c"
+      }
+    },
+    "opencl-shoc-scan/simtix.pipelined_sm": {
+      "args": [
+        "--passes",
+        "1",
+        "--elements",
+        "4096",
+        "--iterations",
+        "1"
+      ],
+      "config": "large_sm",
+      "inputs": {
+        "source/1/Event.h": "e088ce52c6dad761a539377ff7dc4c86e6e64f0fd375a652ff05da316529d518",
+        "source/1/OpenCLDeviceInfo.h": "b0db3448225b9c8280b3a887ce64629966a56b28689d45b1fa006e19839548c3",
+        "source/1/OpenCLNodePlatformContainer.h": "1259d40923e330618369236588ae2c7e3cab722e05d1086af066348e98f86c8b",
+        "source/1/OpenCLPlatform.h": "39fd97035f4eef453f916778eb9ebc0f5f90aacfb9c9a2174014abea25b6be2c",
+        "source/1/PMSMemMgmt.h": "4a33ff0a6717b679390482c23316ef975a1f449afb62852161e5e074e03115ec",
+        "source/1/support.h": "9650d356221c4d29f15a94a2015ed6e1d4bed9f4cf1e247229a5edebeb911a88",
+        "source/2/TPScan.h": "9d809213a35ff0cbd009812a119f8bd5d91705e3e447a8b723ee8d0d9825cb71",
+        "source/2/scan.cl": "151df336ffd318b3088abfa017d63d1fc5db5eb2055b43895465027b6358eb8a"
+      }
+    },
+    "opencl-shoc-sort/simtix.pipelined_sm": {
+      "args": [
+        "--passes",
+        "1",
+        "--elements",
+        "1024",
+        "--validation-input"
+      ],
+      "config": "large_sm",
+      "inputs": {
+        "source/1/Event.h": "e088ce52c6dad761a539377ff7dc4c86e6e64f0fd375a652ff05da316529d518",
+        "source/1/OpenCLDeviceInfo.h": "b0db3448225b9c8280b3a887ce64629966a56b28689d45b1fa006e19839548c3",
+        "source/1/OpenCLNodePlatformContainer.h": "1259d40923e330618369236588ae2c7e3cab722e05d1086af066348e98f86c8b",
+        "source/1/OpenCLPlatform.h": "39fd97035f4eef453f916778eb9ebc0f5f90aacfb9c9a2174014abea25b6be2c",
+        "source/1/PMSMemMgmt.h": "4a33ff0a6717b679390482c23316ef975a1f449afb62852161e5e074e03115ec",
+        "source/1/support.h": "9650d356221c4d29f15a94a2015ed6e1d4bed9f4cf1e247229a5edebeb911a88",
+        "source/2/Sort.h": "241b252f30be62a72aad4235a872f8cd4c96d1e840a3036ef74a3faf1c1dc82b",
+        "source/2/sort.cl": "4c92cc0a5f11a67a2eee694ce21c971b9e05f08689e5a9dde65554019ad1d1ab"
+      }
+    }
+  },
+  "runner_args": [
+    "--system-config=/workspace/results/a2/sm2.lua"
+  ],
+  "runner_inputs": {
+    "0": {
+      "path": "/workspace/results/a2/sm2.lua",
+      "sha256": "4008f48eeaa4c60c152a998dda847ec446d1be27a2271596e74dcbd05400b27e"
+    }
+  },
+  "sm": "simtix.pipelined_sm",
+  "wall_seconds": 93.107
+}

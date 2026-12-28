@@ -1,0 +1,1 @@
+{"name":"opencl-embedding\/simtix.pipelined_sm","rundir":"\/workspace","args":[],"sm":"simtix.pipelined_sm","wrapper":[],"input_dirs":["\/workspace\/tests\/opencl\/formosa\/embedding"],"config":"","outputs":{},"passed":true,"build_dir":"\/workspace\/build-opencl","source_dir":"\/workspace"}

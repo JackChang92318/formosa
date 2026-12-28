@@ -1,0 +1,228 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+build-opencl/bin/lv: OK
+build-opencl/bin/gpufw.elf: OK
+build-opencl/bin/fwrom.elf: OK
+.a1-cache/pocl-local/lib64/libpocl.so.2.17.0: OK
+.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so: OK
+/workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+841e0456fec47b14e60dbb2587bf50fdaceeeee4db1049743c6826991942fb8b  /workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so
+/workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+841e0456fec47b14e60dbb2587bf50fdaceeeee4db1049743c6826991942fb8b  /workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so
+/tmp/affinity/taskset
+{2}
+model name	: 12th Gen Intel(R) Core(TM) i5-12500H
+load 1 2026-12-28T10:02:00+00:00 1.28
+load 1 2026-12-28T10:02:10+00:00 1.09
+load 1 2026-12-28T10:02:20+00:00 0.92
+load 1 2026-12-28T10:02:30+00:00 0.86
+load 1 2026-12-28T10:02:40+00:00 0.73
+load 1 2026-12-28T10:02:50+00:00 0.61
+load 1 2026-12-28T10:03:00+00:00 0.52
+load 1 2026-12-28T10:03:10+00:00 0.44
+start 1 2026-12-28T10:03:10+00:00 0.44
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[ 11%]:[0m running.test opencl-parboil-histo/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 22%]:[0m running.test opencl-parboil-sgemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 33%]:[0m running.test opencl-parboil-spmv/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 44%]:[0m running.test opencl-rodinia-bfs/4k/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 55%]:[0m running.test opencl-rodinia-hotspot/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 66%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 77%]:[0m running.test opencl-shoc-fft/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 88%]:[0m running.test opencl-shoc-scan/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[100%]:[0m running.test opencl-shoc-sort/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[ 11%]:[0m opencl-parboil-histo/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m16.898s[0m
+[0m[38;5;2;1m[ 22%]:[0m opencl-parboil-sgemm/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m2.295s[0m
+[0m[38;5;2;1m[ 33%]:[0m opencl-parboil-spmv/simtix.pipelined_sm ... [38;5;2;1mpassed[0m [1m3.959s[0m
+[0m[38;5;2;1m[ 44%]:[0m opencl-rodinia-bfs/4k/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m6.257s[0m
+[0m[38;5;2;1m[ 55%]:[0m opencl-rodinia-hotspot/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m2.526s[0m
+[0m[38;5;2;1m[ 66%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m2.992s[0m
+[0m[38;5;2;1m[ 77%]:[0m opencl-shoc-fft/simtix.pipelined_sm ....... [38;5;2;1mpassed[0m [1m5.962s[0m
+[0m[38;5;2;1m[ 88%]:[0m opencl-shoc-scan/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m4.773s[0m
+[0m[38;5;2;1m[100%]:[0m opencl-shoc-sort/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m6.297s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m9[0m, spent [1m51.963s[0m
+Collected 9 cases: /workspace/results/a2/speed1/result.json
+done 1 2026-12-28T10:04:07+00:00 exit=0
+load 2 2026-12-28T10:04:07+00:00 0.84
+load 2 2026-12-28T10:04:17+00:00 0.71
+load 2 2026-12-28T10:04:27+00:00 0.60
+load 2 2026-12-28T10:04:37+00:00 0.58
+load 2 2026-12-28T10:04:47+00:00 0.49
+start 2 2026-12-28T10:04:47+00:00 0.49
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[ 11%]:[0m running.test opencl-parboil-histo/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 22%]:[0m running.test opencl-parboil-sgemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 33%]:[0m running.test opencl-parboil-spmv/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 44%]:[0m running.test opencl-rodinia-bfs/4k/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 55%]:[0m running.test opencl-rodinia-hotspot/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 66%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 77%]:[0m running.test opencl-shoc-fft/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 88%]:[0m running.test opencl-shoc-scan/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[100%]:[0m running.test opencl-shoc-sort/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[ 11%]:[0m opencl-parboil-histo/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m17.786s[0m
+[0m[38;5;2;1m[ 22%]:[0m opencl-parboil-sgemm/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m2.219s[0m
+[0m[38;5;2;1m[ 33%]:[0m opencl-parboil-spmv/simtix.pipelined_sm ... [38;5;2;1mpassed[0m [1m4.075s[0m
+[0m[38;5;2;1m[ 44%]:[0m opencl-rodinia-bfs/4k/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m6.355s[0m
+[0m[38;5;2;1m[ 55%]:[0m opencl-rodinia-hotspot/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m1.541s[0m
+[0m[38;5;2;1m[ 66%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m3.010s[0m
+[0m[38;5;2;1m[ 77%]:[0m opencl-shoc-fft/simtix.pipelined_sm ....... [38;5;2;1mpassed[0m [1m6.887s[0m
+[0m[38;5;2;1m[ 88%]:[0m opencl-shoc-scan/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m4.745s[0m
+[0m[38;5;2;1m[100%]:[0m opencl-shoc-sort/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m7.220s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m9[0m, spent [1m53.840s[0m
+Collected 9 cases: /workspace/results/a2/speed2/result.json
+done 2 2026-12-28T10:05:47+00:00 exit=0
+load 3 2026-12-28T10:05:47+00:00 0.91
+load 3 2026-12-28T10:05:57+00:00 0.77
+load 3 2026-12-28T10:06:07+00:00 0.65
+load 3 2026-12-28T10:06:17+00:00 0.55
+load 3 2026-12-28T10:06:27+00:00 0.47
+start 3 2026-12-28T10:06:27+00:00 0.47
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[ 11%]:[0m running.test opencl-parboil-histo/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 22%]:[0m running.test opencl-parboil-sgemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 33%]:[0m running.test opencl-parboil-spmv/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 44%]:[0m running.test opencl-rodinia-bfs/4k/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 55%]:[0m running.test opencl-rodinia-hotspot/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 66%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 77%]:[0m running.test opencl-shoc-fft/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 88%]:[0m running.test opencl-shoc-scan/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[100%]:[0m running.test opencl-shoc-sort/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[ 11%]:[0m opencl-parboil-histo/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m17.688s[0m
+[0m[38;5;2;1m[ 22%]:[0m opencl-parboil-sgemm/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m2.261s[0m
+[0m[38;5;2;1m[ 33%]:[0m opencl-parboil-spmv/simtix.pipelined_sm ... [38;5;2;1mpassed[0m [1m4.042s[0m
+[0m[38;5;2;1m[ 44%]:[0m opencl-rodinia-bfs/4k/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m6.278s[0m
+[0m[38;5;2;1m[ 55%]:[0m opencl-rodinia-hotspot/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m1.536s[0m
+[0m[38;5;2;1m[ 66%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m2.977s[0m
+[0m[38;5;2;1m[ 77%]:[0m opencl-shoc-fft/simtix.pipelined_sm ....... [38;5;2;1mpassed[0m [1m5.881s[0m
+[0m[38;5;2;1m[ 88%]:[0m opencl-shoc-scan/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m3.801s[0m
+[0m[38;5;2;1m[100%]:[0m opencl-shoc-sort/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m7.402s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m9[0m, spent [1m51.868s[0m
+Collected 9 cases: /workspace/results/a2/speed3/result.json
+done 3 2026-12-28T10:07:23+00:00 exit=0
+load 4 2026-12-28T10:07:23+00:00 0.92
+load 4 2026-12-28T10:07:33+00:00 0.78
+load 4 2026-12-28T10:07:43+00:00 0.81
+load 4 2026-12-28T10:07:53+00:00 0.68
+load 4 2026-12-28T10:08:03+00:00 0.58
+load 4 2026-12-28T10:08:13+00:00 0.56
+load 4 2026-12-28T10:08:23+00:00 0.47
+start 4 2026-12-28T10:08:23+00:00 0.47
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[ 11%]:[0m running.test opencl-parboil-histo/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 22%]:[0m running.test opencl-parboil-sgemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 33%]:[0m running.test opencl-parboil-spmv/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 44%]:[0m running.test opencl-rodinia-bfs/4k/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 55%]:[0m running.test opencl-rodinia-hotspot/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 66%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 77%]:[0m running.test opencl-shoc-fft/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 88%]:[0m running.test opencl-shoc-scan/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[100%]:[0m running.test opencl-shoc-sort/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[ 11%]:[0m opencl-parboil-histo/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m17.600s[0m
+[0m[38;5;2;1m[ 22%]:[0m opencl-parboil-sgemm/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m2.203s[0m
+[0m[38;5;2;1m[ 33%]:[0m opencl-parboil-spmv/simtix.pipelined_sm ... [38;5;2;1mpassed[0m [1m4.103s[0m
+[0m[38;5;2;1m[ 44%]:[0m opencl-rodinia-bfs/4k/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m6.306s[0m
+[0m[38;5;2;1m[ 55%]:[0m opencl-rodinia-hotspot/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m2.552s[0m
+[0m[38;5;2;1m[ 66%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m2.992s[0m
+[0m[38;5;2;1m[ 77%]:[0m opencl-shoc-fft/simtix.pipelined_sm ....... [38;5;2;1mpassed[0m [1m5.921s[0m
+[0m[38;5;2;1m[ 88%]:[0m opencl-shoc-scan/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m4.712s[0m
+[0m[38;5;2;1m[100%]:[0m opencl-shoc-sort/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m7.257s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m9[0m, spent [1m53.648s[0m
+Collected 9 cases: /workspace/results/a2/speed4/result.json
+done 4 2026-12-28T10:09:22+00:00 exit=0
+load 5 2026-12-28T10:09:22+00:00 0.88
+load 5 2026-12-28T10:09:32+00:00 0.74
+load 5 2026-12-28T10:09:42+00:00 0.63
+load 5 2026-12-28T10:09:52+00:00 0.53
+load 5 2026-12-28T10:10:02+00:00 0.45
+start 5 2026-12-28T10:10:02+00:00 0.45
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[ 11%]:[0m running.test opencl-parboil-histo/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 22%]:[0m running.test opencl-parboil-sgemm/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 33%]:[0m running.test opencl-parboil-spmv/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 44%]:[0m running.test opencl-rodinia-bfs/4k/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 55%]:[0m running.test opencl-rodinia-hotspot/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 66%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 77%]:[0m running.test opencl-shoc-fft/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[ 88%]:[0m running.test opencl-shoc-scan/simtix.pipelined_sm[0m
+[0m[38;5;2;1m[100%]:[0m running.test opencl-shoc-sort/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[ 11%]:[0m opencl-parboil-histo/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m16.587s[0m
+[0m[38;5;2;1m[ 22%]:[0m opencl-parboil-sgemm/simtix.pipelined_sm .. [38;5;2;1mpassed[0m [1m1.202s[0m
+[0m[38;5;2;1m[ 33%]:[0m opencl-parboil-spmv/simtix.pipelined_sm ... [38;5;2;1mpassed[0m [1m4.059s[0m
+[0m[38;5;2;1m[ 44%]:[0m opencl-rodinia-bfs/4k/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m6.256s[0m
+[0m[38;5;2;1m[ 55%]:[0m opencl-rodinia-hotspot/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m2.523s[0m
+[0m[38;5;2;1m[ 66%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm . [38;5;2;1mpassed[0m [1m3.012s[0m
+[0m[38;5;2;1m[ 77%]:[0m opencl-shoc-fft/simtix.pipelined_sm ....... [38;5;2;1mpassed[0m [1m7.004s[0m
+[0m[38;5;2;1m[ 88%]:[0m opencl-shoc-scan/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m4.763s[0m
+[0m[38;5;2;1m[100%]:[0m opencl-shoc-sort/simtix.pipelined_sm ...... [38;5;2;1mpassed[0m [1m7.261s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m9[0m, spent [1m52.670s[0m
+Collected 9 cases: /workspace/results/a2/speed5/result.json
+done 5 2026-12-28T10:11:00+00:00 exit=0

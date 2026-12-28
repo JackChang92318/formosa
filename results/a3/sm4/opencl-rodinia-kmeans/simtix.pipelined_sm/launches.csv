@@ -1,0 +1,4 @@
+launch,status,start_cycle,first_enq_cycle,end_cycle,active_cycles_start,active_cycles_end
+1,ok,285521,286841,300761,0;0;0;0,12913;0;0;0
+2,ok,331083,332359,400446,12913;0;0;0,12913;67248;0;0
+3,ok,435680,436956,505000,12913;67248;0;0,12913;67248;67204;0

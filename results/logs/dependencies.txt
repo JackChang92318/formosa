@@ -1,0 +1,7 @@
+https://github.com/xmake-mirror/build-artifacts.git
+45eeee2b2cf9b219513c38b832ee661e65761a05
+7174280ad588484e04cae0c6ec12a350570cb484
+?? updated
+https://github.com/xmake-io/xmake-repo.git
+398a515acfc152bfeeb86b7c306ce0adce148b01
+d133706c7e2b704472893ed30fe71d383124ab15

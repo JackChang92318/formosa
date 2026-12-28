@@ -1,0 +1,18 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+-rwxr-xr-x 1 1000 nixbld 49280 Dec 28 09:47 build-opencl-trace/.gens/gpufw-embedded/gpufw.bin
+-rwxr-xr-x 1 1000 nixbld 49024 Dec 28 08:38 build-opencl/.gens/gpufw-embedded/gpufw.bin
+BusyBox v1.36.1 () multi-call binary.
+
+Usage: taskset [-ap] [HEXMASK | -c LIST] { PID | PROG ARGS }
+
+Set or get CPU affinity
+
+	-p	Operate on PID
+	-a	Operate on all threads
+	-c	Affinity is a list, not mask
+{0, 1, 2, 3, 4, 5, 6, 7}

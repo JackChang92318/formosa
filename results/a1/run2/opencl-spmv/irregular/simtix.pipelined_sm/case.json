@@ -1,0 +1,1 @@
+{"name":"opencl-spmv\/irregular\/simtix.pipelined_sm","rundir":"\/workspace","args":["\/workspace\/build-opencl\/.gens\/opencl.spmv-data\/dc2\/dc2.mtx"],"sm":"simtix.pipelined_sm","wrapper":[],"input_dirs":["\/workspace\/tests\/opencl\/formosa\/spmv"],"config":"","outputs":{},"passed":true,"build_dir":"\/workspace\/build-opencl","source_dir":"\/workspace"}

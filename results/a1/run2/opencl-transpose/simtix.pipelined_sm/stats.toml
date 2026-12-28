@@ -1,0 +1,1197 @@
+[System.PipelinedSM0.DCache.bank0.hit_rate]
+desc = 'The percentage of requests looked up in the tag array that hit in the cache'
+formula = '((total_hits * 100) / (total_hits + total_misses))'
+val = 93.680405890804593
+
+[System.PipelinedSM0.DCache.bank0.primary_misses]
+desc = 'Number of misses that allocate a new MSHR entry'
+val = 2536
+
+[System.PipelinedSM0.DCache.bank0.secondary_misses]
+desc = 'Number of misses merged into an existing MSHR entry'
+val = 279
+
+[System.PipelinedSM0.DCache.bank0.total_atomics]
+desc = 'Total number of atomic requests'
+val = 0
+
+[System.PipelinedSM0.DCache.bank0.total_cacheable_requests]
+desc = 'Total number of requests routed through the cache'
+val = 44544
+
+[System.PipelinedSM0.DCache.bank0.total_evictions]
+desc = 'Total number of cache lines evicted'
+val = 2265
+
+[System.PipelinedSM0.DCache.bank0.total_hits]
+desc = 'Total number of hits in cache'
+val = 41729
+
+[System.PipelinedSM0.DCache.bank0.total_misses]
+desc = 'Total number of misses in cache'
+val = 2815
+
+[System.PipelinedSM0.DCache.bank0.total_non_cacheable_requests]
+desc = 'Total number of requests routed around the cache'
+val = 26320
+
+[System.PipelinedSM0.DCache.bank0.total_reads]
+desc = 'Total number of non-atomic read requests'
+val = 57040
+
+[System.PipelinedSM0.DCache.bank0.total_requests]
+desc = 'Total number of requests'
+formula = '(total_cacheable_requests + total_non_cacheable_requests)'
+val = 70864
+
+[System.PipelinedSM0.DCache.bank0.total_writes]
+desc = 'Total number of non-atomic write requests'
+val = 13824
+
+[System.PipelinedSM0.DCache.bank1.hit_rate]
+desc = 'The percentage of requests looked up in the tag array that hit in the cache'
+formula = '((total_hits * 100) / (total_hits + total_misses))'
+val = 79.506655092592595
+
+[System.PipelinedSM0.DCache.bank1.primary_misses]
+desc = 'Number of misses that allocate a new MSHR entry'
+val = 2534
+
+[System.PipelinedSM0.DCache.bank1.secondary_misses]
+desc = 'Number of misses merged into an existing MSHR entry'
+val = 299
+
+[System.PipelinedSM0.DCache.bank1.total_atomics]
+desc = 'Total number of atomic requests'
+val = 0
+
+[System.PipelinedSM0.DCache.bank1.total_cacheable_requests]
+desc = 'Total number of requests routed through the cache'
+val = 13824
+
+[System.PipelinedSM0.DCache.bank1.total_evictions]
+desc = 'Total number of cache lines evicted'
+val = 2251
+
+[System.PipelinedSM0.DCache.bank1.total_hits]
+desc = 'Total number of hits in cache'
+val = 10991
+
+[System.PipelinedSM0.DCache.bank1.total_misses]
+desc = 'Total number of misses in cache'
+val = 2833
+
+[System.PipelinedSM0.DCache.bank1.total_non_cacheable_requests]
+desc = 'Total number of requests routed around the cache'
+val = 25904
+
+[System.PipelinedSM0.DCache.bank1.total_reads]
+desc = 'Total number of non-atomic read requests'
+val = 35120
+
+[System.PipelinedSM0.DCache.bank1.total_requests]
+desc = 'Total number of requests'
+formula = '(total_cacheable_requests + total_non_cacheable_requests)'
+val = 39728
+
+[System.PipelinedSM0.DCache.bank1.total_writes]
+desc = 'Total number of non-atomic write requests'
+val = 4608
+
+[System.PipelinedSM0.DCache.hit_rate]
+desc = 'The percentage of requests looked up in the tag array that hit in the cache'
+formula = '((DCache.total_hits * 100) / (DCache.total_hits + DCache.total_misses))'
+val = 90.323464912280699
+
+[System.PipelinedSM0.DCache.primary_misses]
+desc = 'Number of misses that allocate a new MSHR entry'
+formula = '(bank0.primary_misses + bank1.primary_misses)'
+val = 5070
+
+[System.PipelinedSM0.DCache.secondary_misses]
+desc = 'Number of misses merged into an existing MSHR entry'
+formula = '(bank0.secondary_misses + bank1.secondary_misses)'
+val = 578
+
+[System.PipelinedSM0.DCache.total_atomics]
+desc = 'Total number of atomic requests'
+formula = '(bank0.total_atomics + bank1.total_atomics)'
+val = 0
+
+[System.PipelinedSM0.DCache.total_cacheable_requests]
+desc = 'Total number of requests routed through the cache'
+formula = '(bank0.total_cacheable_requests + bank1.total_cacheable_requests)'
+val = 58368
+
+[System.PipelinedSM0.DCache.total_evictions]
+desc = 'Total number of cache lines evicted'
+formula = '(bank0.total_evictions + bank1.total_evictions)'
+val = 4516
+
+[System.PipelinedSM0.DCache.total_hits]
+desc = 'Total number of hits in cache'
+formula = '(bank0.total_hits + bank1.total_hits)'
+val = 52720
+
+[System.PipelinedSM0.DCache.total_misses]
+desc = 'Total number of misses in cache'
+formula = '(bank0.total_misses + bank1.total_misses)'
+val = 5648
+
+[System.PipelinedSM0.DCache.total_non_cacheable_requests]
+desc = 'Total number of requests routed around the cache'
+formula = '(bank0.total_non_cacheable_requests + bank1.total_non_cacheable_requests)'
+val = 52224
+
+[System.PipelinedSM0.DCache.total_reads]
+desc = 'Total number of non-atomic read requests'
+formula = '(bank0.total_reads + bank1.total_reads)'
+val = 92160
+
+[System.PipelinedSM0.DCache.total_requests]
+desc = 'Total number of requests'
+formula = '(bank0.total_requests + bank1.total_requests)'
+val = 110592
+
+[System.PipelinedSM0.DCache.total_writes]
+desc = 'Total number of non-atomic write requests'
+formula = '(bank0.total_writes + bank1.total_writes)'
+val = 18432
+
+[System.PipelinedSM0.ICache.hit_rate]
+desc = 'The percentage of requests looked up in the tag array that hit in the cache'
+formula = '((total_hits * 100) / (total_hits + total_misses))'
+val = 99.980819538496789
+
+[System.PipelinedSM0.ICache.primary_misses]
+desc = 'Number of misses that allocate a new MSHR entry'
+val = 27
+
+[System.PipelinedSM0.ICache.secondary_misses]
+desc = 'Number of misses merged into an existing MSHR entry'
+val = 9
+
+[System.PipelinedSM0.ICache.total_atomics]
+desc = 'Total number of atomic requests'
+val = 0
+
+[System.PipelinedSM0.ICache.total_cacheable_requests]
+desc = 'Total number of requests routed through the cache'
+val = 187691
+
+[System.PipelinedSM0.ICache.total_evictions]
+desc = 'Total number of cache lines evicted'
+val = 0
+
+[System.PipelinedSM0.ICache.total_hits]
+desc = 'Total number of hits in cache'
+val = 187655
+
+[System.PipelinedSM0.ICache.total_misses]
+desc = 'Total number of misses in cache'
+val = 36
+
+[System.PipelinedSM0.ICache.total_non_cacheable_requests]
+desc = 'Total number of requests routed around the cache'
+val = 0
+
+[System.PipelinedSM0.ICache.total_reads]
+desc = 'Total number of non-atomic read requests'
+val = 187691
+
+[System.PipelinedSM0.ICache.total_requests]
+desc = 'Total number of requests'
+formula = '(total_cacheable_requests + total_non_cacheable_requests)'
+val = 187691
+
+[System.PipelinedSM0.ICache.total_writes]
+desc = 'Total number of non-atomic write requests'
+val = 0
+
+[System.PipelinedSM0.LocalMem.bank0.fifo_full_events]
+desc = 'Number of FIFO full events'
+val = 0
+
+[System.PipelinedSM0.LocalMem.bank0.total_reads]
+desc = 'Total number of read requests'
+val = 0
+
+[System.PipelinedSM0.LocalMem.bank0.total_requests]
+desc = 'Total number of requests'
+formula = '(total_reads + total_writes)'
+val = 0
+
+[System.PipelinedSM0.LocalMem.bank0.total_writes]
+desc = 'Total number of write requests'
+val = 0
+
+[System.PipelinedSM0.LocalMem.bank1.fifo_full_events]
+desc = 'Number of FIFO full events'
+val = 0
+
+[System.PipelinedSM0.LocalMem.bank1.total_reads]
+desc = 'Total number of read requests'
+val = 0
+
+[System.PipelinedSM0.LocalMem.bank1.total_requests]
+desc = 'Total number of requests'
+formula = '(total_reads + total_writes)'
+val = 0
+
+[System.PipelinedSM0.LocalMem.bank1.total_writes]
+desc = 'Total number of write requests'
+val = 0
+
+[System.PipelinedSM0.PipelinedCore.active_cycles]
+desc = 'Number of active cycles'
+val = 264095
+
+[System.PipelinedSM0.PipelinedCore.amo_instr_ratio]
+desc = 'Ratio of committed amo instructions'
+formula = '(sum(committed_amo_instr) / sum(warp_instret))'
+val = 0.0
+
+[System.PipelinedSM0.PipelinedCore.amo_instr_time]
+desc = 'Accumulated execution time of AMO instructions per warp'
+val = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+
+[System.PipelinedSM0.PipelinedCore.arithmetic_instr_ratio]
+desc = 'Ratio of committed arithmetic instructions'
+formula = '(sum(committed_arithmetic_instr) / sum(warp_instret))'
+val = 0.47999999999999998
+
+[System.PipelinedSM0.PipelinedCore.arithmetic_instr_time]
+desc = 'Accumulated execution time of arithmetic instructions per warp'
+val = [
+    326440000,
+    324687500,
+    326617500,
+    327125000,
+    329177500,
+    326007500,
+    327180000,
+    330335000,
+    326817500,
+    326515000,
+    327037500,
+    326855000,
+    327827500,
+    327710000,
+    327230000,
+    327945000
+]
+
+[System.PipelinedSM0.PipelinedCore.avg_amo_instr_time]
+desc = 'Average execution time of AMO instructions (ns)'
+formula = '((sum(amo_instr_time) / sum(committed_amo_instr)) * 0.001)'
+val = nan
+
+[System.PipelinedSM0.PipelinedCore.avg_arithmetic_instr_time]
+desc = 'Average execution time of arithmetic instructions (ns)'
+formula = '((sum(arithmetic_instr_time) / sum(committed_arithmetic_instr)) * 0.001)'
+val = 28.404446072048611
+
+[System.PipelinedSM0.PipelinedCore.avg_cond_branch_instr_time]
+desc = 'Average execution time of conditional branch instructions (ns)'
+formula = '((sum(cond_branch_instr_time) / sum(committed_cond_branch_instr)) * 0.001)'
+val = 2.5238715277777777
+
+[System.PipelinedSM0.PipelinedCore.avg_custom_instr_time]
+desc = 'Average execution time of custom instructions (ns)'
+formula = '((sum(custom_instr_time) / sum(committed_custom_instr)) * 0.001)'
+val = 2.5236002604166665
+
+[System.PipelinedSM0.PipelinedCore.avg_fence_instr_time]
+desc = 'Average execution time of FENCE instructions (ns)'
+formula = '((sum(fence_instr_time) / sum(committed_fence_instr)) * 0.001)'
+val = nan
+
+[System.PipelinedSM0.PipelinedCore.avg_fp_instr_time]
+desc = 'Average execution time of floating-point instructions (ns)'
+formula = '((sum(fp_instr_time) / sum(committed_fp_instr)) * 0.001)'
+val = nan
+
+[System.PipelinedSM0.PipelinedCore.avg_frontend_starved_warps]
+desc = 'Average scheduler-eligible warps with an empty I-buffer per scheduler cycle'
+formula = '(frontend_starved_warp_count_sum / scheduler_cycles)'
+val = 0.81328534564201205
+
+[System.PipelinedSM0.PipelinedCore.avg_instr_shared]
+desc = 'Average number of instructions that can be shared between warps'
+formula = '(instr_shared / instr_filled)'
+val = 0.28358312332503954
+
+[System.PipelinedSM0.PipelinedCore.avg_load_instr_time]
+desc = 'Average execution time of load instructions (ns)'
+formula = '((sum(load_instr_time) / sum(committed_load_instr)) * 0.001)'
+val = 48.007209683641975
+
+[System.PipelinedSM0.PipelinedCore.avg_non_stack_load_instr_time]
+desc = 'Average execution time of non-stack load instructions (ns)'
+formula = '((sum(non_stack_load_instr_time) / sum(committed_non_stack_load_instr)) * 0.001)'
+val = 49.047200520833336
+
+[System.PipelinedSM0.PipelinedCore.avg_non_stack_store_instr_time]
+desc = 'Average execution time of non-stack store instructions (ns)'
+formula = '((sum(non_stack_store_instr_time) / sum(committed_non_stack_store_instr)) * 0.001)'
+val = 51.2615966796875
+
+[System.PipelinedSM0.PipelinedCore.avg_ready_warps]
+desc = 'Average number of ready warps per scheduler cycle'
+formula = '(ready_warp_count_sum / scheduler_cycles)'
+val = 1.6889193492505552
+
+[System.PipelinedSM0.PipelinedCore.avg_stack_load_instr_time]
+desc = 'Average execution time of stack load instructions (ns)'
+formula = '((sum(stack_load_instr_time) / sum(committed_stack_load_instr)) * 0.001)'
+val = 35.00732421875
+
+[System.PipelinedSM0.PipelinedCore.avg_stack_store_instr_time]
+desc = 'Average execution time of stack store instructions (ns)'
+formula = '((sum(stack_store_instr_time) / sum(committed_stack_store_instr)) * 0.001)'
+val = 54.370524088541664
+
+[System.PipelinedSM0.PipelinedCore.avg_store_instr_time]
+desc = 'Average execution time of store instructions (ns)'
+formula = '((sum(store_instr_time) / sum(committed_store_instr)) * 0.001)'
+val = 52.297905815972221
+
+[System.PipelinedSM0.PipelinedCore.avg_system_instr_time]
+desc = 'Average execution time of system instructions (ns)'
+formula = '((sum(system_instr_time) / sum(committed_system_instr)) * 0.001)'
+val = 25.999632019927535
+
+[System.PipelinedSM0.PipelinedCore.avg_uncond_jump_instr_time]
+desc = 'Average execution time of unconditional jump instructions (ns)'
+formula = '((sum(uncond_jump_instr_time) / sum(committed_uncond_jump_instr)) * 0.001)'
+val = 26.702311197916668
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.operand_collected_instrs]
+desc = 'Number of operand-collected instructions'
+val = 192125
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_bank_utilization]
+desc = 'Regfile bank utilization rate'
+formula = '((rf_read_reqs + rf_write_reqs) / rf_total_available_banks)'
+val = 0.13090122158132547
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_read_conflict_ratio]
+desc = 'Ratio of bank-conflicted regfile read requests'
+formula = '(rf_read_conflicts / rf_read_reqs)'
+val = 0.21698113207547171
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_read_conflicts]
+desc = 'Number of regfile read conflicts'
+val = 34017
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_read_reqs]
+desc = 'Number of regfile read requests'
+val = 156774
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_total_available_banks]
+desc = 'Number of total available regfile banks'
+val = 2407044
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_total_bank_conflicts]
+desc = 'Number of total regfile conflicts'
+val = 34017
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_total_conflict_ratio]
+desc = 'Ratio of bank-conflicted total regfile requests'
+formula = '(rf_total_bank_conflicts / (rf_read_reqs + rf_write_reqs))'
+val = 0.10796134376438105
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_total_reqs]
+desc = 'Number of total regfile requests'
+formula = '(rf_read_reqs + rf_write_reqs)'
+val = 315085
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_write_conflict_ratio]
+desc = 'Ratio of bank-conflicted regfile write requests'
+formula = '(rf_write_conflicts / rf_write_reqs)'
+val = 0.0
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_write_conflicts]
+desc = 'Number of regfile write conflicts'
+val = 0
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.rf_write_reqs]
+desc = 'Number of regfile write requests'
+val = 158311
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.scalarizable_instr_ratio]
+desc = 'Ratio of instructions executable by the scalar unit'
+formula = '(scalarizable_instrs / operand_collected_instrs)'
+val = 0.38400000000000001
+
+[System.PipelinedSM0.PipelinedCore.backends__0.arbitrator.scalarizable_instrs]
+desc = 'Number of instructions executable by the scalar unit'
+val = 73776
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.memory_coalescing_efficiency]
+desc = 'Active memory lanes per coalesced line request'
+formula = '((stack_lane_reqs + non_stack_lane_reqs) / ((stack_reads_line_reqs + stack_writes_line_reqs) + (non_stack_reads_line_reqs + non_stack_writes_line_reqs)))'
+val = 3.6666666666666665
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.non_stack_lane_reqs]
+desc = 'Number of active non-stack memory lanes'
+val = 178292
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.non_stack_reads_line_reqs]
+desc = 'Number of line requests for non-stack reads'
+val = 43036
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.non_stack_writes_line_reqs]
+desc = 'Number of line requests for non-stack writes'
+val = 6148
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.stack_lane_reqs]
+desc = 'Number of active stack memory lanes'
+val = 24592
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.stack_reads_line_reqs]
+desc = 'Number of line requests for stack reads'
+val = 3074
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.stack_writes_line_reqs]
+desc = 'Number of line requests for stack writes'
+val = 3074
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.total_lane_request]
+desc = 'Total number of active memory lanes'
+formula = '(stack_lane_reqs + non_stack_lane_reqs)'
+val = 202884
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.total_line_request]
+desc = 'Total number of coalesced line requests'
+formula = '((stack_reads_line_reqs + stack_writes_line_reqs) + (non_stack_reads_line_reqs + non_stack_writes_line_reqs))'
+val = 55332
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.total_non_stack_line_request]
+desc = 'Total number of line requests for non-stack accesses'
+formula = '(non_stack_reads_line_reqs + non_stack_writes_line_reqs)'
+val = 49184
+
+[System.PipelinedSM0.PipelinedCore.backends__0.lsu.total_stack_line_request]
+desc = 'Total number of line requests for stack accesses'
+formula = '(stack_reads_line_reqs + stack_writes_line_reqs)'
+val = 6148
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.operand_collected_instrs]
+desc = 'Number of operand-collected instructions'
+val = 191875
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_bank_utilization]
+desc = 'Regfile bank utilization rate'
+formula = '((rf_read_reqs + rf_write_reqs) / rf_total_available_banks)'
+val = 0.12973271371112038
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_read_conflict_ratio]
+desc = 'Ratio of bank-conflicted regfile read requests'
+formula = '(rf_read_conflicts / rf_read_reqs)'
+val = 0.21876476975154882
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_read_conflicts]
+desc = 'Number of regfile read conflicts'
+val = 34252
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_read_reqs]
+desc = 'Number of regfile read requests'
+val = 156570
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_total_available_banks]
+desc = 'Number of total available regfile banks'
+val = 2425564
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_total_bank_conflicts]
+desc = 'Number of total regfile conflicts'
+val = 34252
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_total_conflict_ratio]
+desc = 'Ratio of bank-conflicted total regfile requests'
+formula = '(rf_total_bank_conflicts / (rf_read_reqs + rf_write_reqs))'
+val = 0.1088488122666243
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_total_reqs]
+desc = 'Number of total regfile requests'
+formula = '(rf_read_reqs + rf_write_reqs)'
+val = 314675
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_write_conflict_ratio]
+desc = 'Ratio of bank-conflicted regfile write requests'
+formula = '(rf_write_conflicts / rf_write_reqs)'
+val = 0.0
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_write_conflicts]
+desc = 'Number of regfile write conflicts'
+val = 0
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.rf_write_reqs]
+desc = 'Number of regfile write requests'
+val = 158105
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.scalarizable_instr_ratio]
+desc = 'Ratio of instructions executable by the scalar unit'
+formula = '(scalarizable_instrs / operand_collected_instrs)'
+val = 0.38400000000000001
+
+[System.PipelinedSM0.PipelinedCore.backends__1.arbitrator.scalarizable_instrs]
+desc = 'Number of instructions executable by the scalar unit'
+val = 73680
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.memory_coalescing_efficiency]
+desc = 'Active memory lanes per coalesced line request'
+formula = '((stack_lane_reqs + non_stack_lane_reqs) / ((stack_reads_line_reqs + stack_writes_line_reqs) + (non_stack_reads_line_reqs + non_stack_writes_line_reqs)))'
+val = 3.6666666666666665
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.non_stack_lane_reqs]
+desc = 'Number of active non-stack memory lanes'
+val = 178060
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.non_stack_reads_line_reqs]
+desc = 'Number of line requests for non-stack reads'
+val = 42980
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.non_stack_writes_line_reqs]
+desc = 'Number of line requests for non-stack writes'
+val = 6140
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.stack_lane_reqs]
+desc = 'Number of active stack memory lanes'
+val = 24560
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.stack_reads_line_reqs]
+desc = 'Number of line requests for stack reads'
+val = 3070
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.stack_writes_line_reqs]
+desc = 'Number of line requests for stack writes'
+val = 3070
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.total_lane_request]
+desc = 'Total number of active memory lanes'
+formula = '(stack_lane_reqs + non_stack_lane_reqs)'
+val = 202620
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.total_line_request]
+desc = 'Total number of coalesced line requests'
+formula = '((stack_reads_line_reqs + stack_writes_line_reqs) + (non_stack_reads_line_reqs + non_stack_writes_line_reqs))'
+val = 55260
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.total_non_stack_line_request]
+desc = 'Total number of line requests for non-stack accesses'
+formula = '(non_stack_reads_line_reqs + non_stack_writes_line_reqs)'
+val = 49120
+
+[System.PipelinedSM0.PipelinedCore.backends__1.lsu.total_stack_line_request]
+desc = 'Total number of line requests for stack accesses'
+formula = '(stack_reads_line_reqs + stack_writes_line_reqs)'
+val = 6140
+
+[System.PipelinedSM0.PipelinedCore.can_share_instr]
+desc = 'Number of events that the filling instruction can be shared with other warps'
+val = 89470
+
+[System.PipelinedSM0.PipelinedCore.collect_queue_full_stall_cycles]
+desc = 'Number of scheduler cycles blocked by collect queue backpressure'
+val = 3170
+
+[System.PipelinedSM0.PipelinedCore.committed_amo_instr]
+desc = 'Number of committed AMO instructions per warp'
+val = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_arithmetic_instr]
+desc = 'Number of committed arithmetic instructions per warp'
+val = [ 11520, 11460, 11520, 11520, 11580, 11460, 11520, 11580, 11520, 11520, 11520, 11520, 11520, 11520, 11520, 11520 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_cond_branch_instr]
+desc = 'Number of committed conditional branch instructions per warp'
+val = [ 576, 573, 576, 576, 579, 573, 576, 579, 576, 576, 576, 576, 576, 576, 576, 576 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_custom_instr]
+desc = 'Number of committed custom instructions per warp'
+val = [ 192, 191, 192, 192, 193, 191, 192, 193, 192, 192, 192, 192, 192, 192, 192, 192 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_fence_instr]
+desc = 'Number of committed FENCE instructions per warp (subset of system instructions)'
+val = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_fp_instr]
+desc = 'Number of committed floating-point instructions per warp'
+val = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_load_instr]
+desc = 'Number of committed load instructions per warp'
+val = [ 5184, 5157, 5184, 5184, 5211, 5157, 5184, 5211, 5184, 5184, 5184, 5184, 5184, 5184, 5184, 5184 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_non_stack_load_instr]
+desc = 'Number of committed non-stack load instructions per warp'
+val = [ 4800, 4775, 4800, 4800, 4825, 4775, 4800, 4825, 4800, 4800, 4800, 4800, 4800, 4800, 4800, 4800 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_non_stack_store_instr]
+desc = 'Number of committed non-stack store instructions per warp'
+val = [ 768, 764, 768, 768, 772, 764, 768, 772, 768, 768, 768, 768, 768, 768, 768, 768 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_stack_load_instr]
+desc = 'Number of committed stack load instructions per warp'
+val = [ 384, 382, 384, 384, 386, 382, 384, 386, 384, 384, 384, 384, 384, 384, 384, 384 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_stack_store_instr]
+desc = 'Number of committed stack store instructions per warp'
+val = [ 384, 382, 384, 384, 386, 382, 384, 386, 384, 384, 384, 384, 384, 384, 384, 384 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_store_instr]
+desc = 'Number of committed store instructions per warp'
+val = [ 1152, 1146, 1152, 1152, 1158, 1146, 1152, 1158, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_system_instr]
+desc = 'Number of committed system instructions per warp'
+val = [ 4416, 4393, 4416, 4416, 4439, 4393, 4416, 4439, 4416, 4416, 4416, 4416, 4416, 4416, 4416, 4416 ]
+
+[System.PipelinedSM0.PipelinedCore.committed_uncond_jump_instr]
+desc = 'Number of committed unconditional jump instructions per warp'
+val = [ 960, 955, 960, 960, 965, 955, 960, 965, 960, 960, 960, 960, 960, 960, 960, 960 ]
+
+[System.PipelinedSM0.PipelinedCore.cond_branch_instr_ratio]
+desc = 'Ratio of committed conditional branch instructions'
+formula = '(sum(committed_cond_branch_instr) / sum(warp_instret))'
+val = 0.024
+
+[System.PipelinedSM0.PipelinedCore.cond_branch_instr_time]
+desc = 'Accumulated execution time of conditional branch instructions per warp'
+val = [
+    1457500,
+    1437500,
+    1450000,
+    1452500,
+    1482500,
+    1435000,
+    1455000,
+    1460000,
+    1450000,
+    1445000,
+    1460000,
+    1455000,
+    1457500,
+    1465000,
+    1445000,
+    1452500
+]
+
+[System.PipelinedSM0.PipelinedCore.custom_instr_ratio]
+desc = 'Ratio of committed custom instructions'
+formula = '(sum(committed_custom_instr) / sum(warp_instret))'
+val = 0.0080000000000000002
+
+[System.PipelinedSM0.PipelinedCore.custom_instr_time]
+desc = 'Accumulated execution time of custom instructions per warp'
+val = [
+    480000,
+    480000,
+    480000,
+    482500,
+    490000,
+    480000,
+    480000,
+    487500,
+    487500,
+    485000,
+    492500,
+    480000,
+    497500,
+    485000,
+    482500,
+    482500
+]
+
+[System.PipelinedSM0.PipelinedCore.fence_instr_ratio]
+desc = 'Ratio of committed FENCE instructions'
+formula = '(sum(committed_fence_instr) / sum(warp_instret))'
+val = 0.0
+
+[System.PipelinedSM0.PipelinedCore.fence_instr_time]
+desc = 'Accumulated execution time of FENCE instructions per warp (subset of system instruction time)'
+val = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+
+[System.PipelinedSM0.PipelinedCore.fetch_due_to_issuing]
+desc = 'Number of fetch requests due to warp issuing'
+val = 94443
+
+[System.PipelinedSM0.PipelinedCore.fetch_due_to_starving]
+desc = 'Number of fetch requests due to warp starving'
+val = 93248
+
+[System.PipelinedSM0.PipelinedCore.fetch_requests]
+desc = 'Number of fetch requests'
+formula = '(fetch_due_to_starving + fetch_due_to_issuing)'
+val = 187691.0
+
+[System.PipelinedSM0.PipelinedCore.flush_branch_divergence]
+desc = 'Originals invalidated by branch-divergence redirect'
+val = 0
+
+[System.PipelinedSM0.PipelinedCore.flush_duplicate_inst]
+desc = 'IWIS duplicate fetches discarded at broadcast'
+val = 8771
+
+[System.PipelinedSM0.PipelinedCore.flush_jal_backward]
+desc = 'Originals invalidated by jal backward (imm < 0) redirect'
+val = 8635
+
+[System.PipelinedSM0.PipelinedCore.flush_jal_forward]
+desc = 'Originals invalidated by jal forward (imm >= 0) redirect'
+val = 8423
+
+[System.PipelinedSM0.PipelinedCore.flush_jalr_return]
+desc = 'Originals invalidated by jalr-return (ret) redirect'
+val = 24686
+
+[System.PipelinedSM0.PipelinedCore.flush_jb_others]
+desc = 'Originals invalidated by other non-divergent jump/branch redirects (e.g. cond branch, non-return jalr)'
+val = 10439
+
+[System.PipelinedSM0.PipelinedCore.flush_misc]
+desc = 'Originals invalidated by non-control-flow, non-duplicate flushes (activate/priority/barrier/ecall/exception/...)'
+val = 13672
+
+[System.PipelinedSM0.PipelinedCore.fp_instr_ratio]
+desc = 'Ratio of committed floating-point instructions'
+formula = '(sum(committed_fp_instr) / sum(warp_instret))'
+val = 0.0
+
+[System.PipelinedSM0.PipelinedCore.fp_instr_time]
+desc = 'Accumulated execution time of floating-point instructions per warp'
+val = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+
+[System.PipelinedSM0.PipelinedCore.frontend_starvation_exposed_stall_cycles]
+desc = 'Number of scheduler cycles with no ready warp and at least one scheduler-eligible warp with an empty I-buffer'
+val = 69976
+
+[System.PipelinedSM0.PipelinedCore.frontend_starvation_exposed_stall_ratio]
+desc = 'Fraction of scheduler cycles with no ready warp and at least one scheduler-eligible warp with an empty I-buffer'
+formula = '(frontend_starvation_exposed_stall_cycles / scheduler_cycles)'
+val = 0.1324823785335229
+
+[System.PipelinedSM0.PipelinedCore.frontend_starvation_stall_cycles]
+desc = 'Number of scheduler cycles where every scheduler-eligible warp has an empty I-buffer'
+val = 209
+
+[System.PipelinedSM0.PipelinedCore.frontend_starvation_stall_ratio]
+desc = 'Fraction of scheduler cycles where every scheduler-eligible warp has an empty I-buffer'
+formula = '(frontend_starvation_stall_cycles / scheduler_cycles)'
+val = 0.00039569019540279938
+
+[System.PipelinedSM0.PipelinedCore.frontend_starved_warp_count_sum]
+desc = 'Sum of scheduler-eligible warps with an empty I-buffer over scheduler cycles'
+val = 429570
+
+[System.PipelinedSM0.PipelinedCore.ibuffer_full]
+desc = 'Number of cycles that when an instruction is to fill the I-Buffer but it is full'
+val = 39
+
+[System.PipelinedSM0.PipelinedCore.instr_control_flow_flushed]
+desc = 'Originals invalidated by control-flow redirects'
+formula = '((((flush_jb_others + flush_jal_forward) + flush_jal_backward) + flush_jalr_return) + flush_branch_divergence)'
+val = 52183
+
+[System.PipelinedSM0.PipelinedCore.instr_filled]
+desc = 'Number of instructions filled to I-Buffer'
+val = 375382
+
+[System.PipelinedSM0.PipelinedCore.instr_flushed]
+desc = 'Total invalidated originals (control-flow + duplicate + misc)'
+formula = '((((((flush_jb_others + flush_jal_forward) + flush_jal_backward) + flush_jalr_return) + flush_branch_divergence) + flush_duplicate_inst) + flush_misc)'
+val = 74626
+
+[System.PipelinedSM0.PipelinedCore.instr_flushed_ratio]
+desc = 'Ratio of invalidated originals to I-Buffer fills'
+formula = '(((((((flush_jb_others + flush_jal_forward) + flush_jal_backward) + flush_jalr_return) + flush_branch_divergence) + flush_duplicate_inst) + flush_misc) / instr_filled)'
+val = 0.19880015557485442
+
+[System.PipelinedSM0.PipelinedCore.instr_shared]
+desc = 'Number of instructions that can be shared between warps'
+val = 106452
+
+[System.PipelinedSM0.PipelinedCore.instr_sharing_opp]
+desc = 'Opportunity of an instruction being able to be shared with other warps'
+formula = '(can_share_instr / instr_filled)'
+val = 0.2383438737073168
+
+[System.PipelinedSM0.PipelinedCore.ipc]
+desc = 'Number of warp instructions per cycle'
+formula = '(sum(warp_instret) / active_cycles)'
+val = 1.4540222268501866
+
+[System.PipelinedSM0.PipelinedCore.issue_cycles]
+desc = 'Number of backend issue cycles'
+val = 384000
+
+[System.PipelinedSM0.PipelinedCore.issue_rate]
+desc = 'Backend issue cycles per scheduler cycle'
+formula = '(issue_cycles / scheduler_cycles)'
+val = 0.72700973700801419
+
+[System.PipelinedSM0.PipelinedCore.lane_instret]
+desc = 'Number of retired instruction per lane'
+val = [ 384000, 384000, 384000, 384000 ]
+
+[System.PipelinedSM0.PipelinedCore.lane_util]
+desc = 'Lane utilization'
+formula = '(sum(lane_instret) / (sum(warp_instret) * 4))'
+val = 1.0
+
+[System.PipelinedSM0.PipelinedCore.load_instr_ratio]
+desc = 'Ratio of committed load instructions'
+formula = '(sum(committed_load_instr) / sum(warp_instret))'
+val = 0.216
+
+[System.PipelinedSM0.PipelinedCore.load_instr_time]
+desc = 'Accumulated execution time of load instructions per warp'
+val = [
+    247935000,
+    247112500,
+    248047500,
+    247015000,
+    252570000,
+    246765000,
+    249992500,
+    250907500,
+    250117500,
+    247422500,
+    248417500,
+    251575000,
+    250637500,
+    245947500,
+    249885000,
+    247562500
+]
+
+[System.PipelinedSM0.PipelinedCore.no_ready_warp_stall_cycles]
+desc = 'Number of scheduler cycles with no ready warp'
+val = 141021
+
+[System.PipelinedSM0.PipelinedCore.no_ready_warp_stall_ratio]
+desc = 'Fraction of scheduler cycles with no ready warp'
+formula = '(no_ready_warp_stall_cycles / scheduler_cycles)'
+val = 0.2669886461526228
+
+[System.PipelinedSM0.PipelinedCore.non_stack_load_instr_time]
+desc = 'Accumulated execution time of non-stack load instructions per warp'
+val = [
+    233832500,
+    233052500,
+    234562500,
+    233932500,
+    238900000,
+    231850000,
+    236795000,
+    237382500,
+    237185000,
+    234190000,
+    235417500,
+    238397500,
+    237315000,
+    233030000,
+    236990000,
+    233992500
+]
+
+[System.PipelinedSM0.PipelinedCore.non_stack_store_instr_time]
+desc = 'Accumulated execution time of non-stack store instructions per warp'
+val = [
+    40762500,
+    40255000,
+    41137500,
+    37507500,
+    39640000,
+    43535000,
+    39422500,
+    37595000,
+    37867500,
+    38617500,
+    38265000,
+    39810000,
+    40530000,
+    38415000,
+    37112500,
+    39430000
+]
+
+[System.PipelinedSM0.PipelinedCore.num_fetches_filtered]
+desc = 'Number of fetch requests filtered by fetch filter'
+val = 23291
+
+[System.PipelinedSM0.PipelinedCore.ready_warp_count_sum]
+desc = 'Accumulated number of ready warps observed by schedulers'
+val = 892072
+
+[System.PipelinedSM0.PipelinedCore.scheduler_cycles]
+desc = 'Number of backend scheduler cycles'
+val = 528191
+
+[System.PipelinedSM0.PipelinedCore.scoreboard_stall_cycles]
+desc = 'Number of scheduler cycles blocked only by scoreboard'
+val = 140008
+
+[System.PipelinedSM0.PipelinedCore.scoreboard_stall_ratio]
+desc = 'Fraction of scheduler cycles blocked only by scoreboard'
+formula = '(scoreboard_stall_cycles / scheduler_cycles)'
+val = 0.2650707793203595
+
+[System.PipelinedSM0.PipelinedCore.scoreboard_stall_with_control_hazard_cycles]
+desc = 'Number of scheduler cycles blocked only by scoreboard involving control hazard'
+val = 36454
+
+[System.PipelinedSM0.PipelinedCore.scoreboard_stall_with_control_hazard_ratio]
+desc = 'Fraction of scoreboard stall cycles with control hazard'
+formula = '(scoreboard_stall_with_control_hazard_cycles / scoreboard_stall_cycles)'
+val = 0.26037083595223132
+
+[System.PipelinedSM0.PipelinedCore.scoreboard_stall_with_data_hazard_cycles]
+desc = 'Number of scheduler cycles blocked only by scoreboard involving data hazard'
+val = 139245
+
+[System.PipelinedSM0.PipelinedCore.scoreboard_stall_with_data_hazard_ratio]
+desc = 'Fraction of scoreboard stall cycles with data hazard'
+formula = '(scoreboard_stall_with_data_hazard_cycles / scoreboard_stall_cycles)'
+val = 0.99455031141077654
+
+[System.PipelinedSM0.PipelinedCore.scoreboard_stall_with_memory_limit_cycles]
+desc = 'Number of scoreboard stall cycles (no ready warp, at least one warp scoreboard-blocked) in which at least one warp is held by the in-flight memory access limit; may overlap other stall categories'
+val = 78511
+
+[System.PipelinedSM0.PipelinedCore.scoreboard_stall_with_memory_limit_ratio]
+desc = 'Fraction of scoreboard stall cycles with the in-flight memory access limit'
+formula = '(scoreboard_stall_with_memory_limit_cycles / scoreboard_stall_cycles)'
+val = 0.5607608136677904
+
+[System.PipelinedSM0.PipelinedCore.stack_load_instr_time]
+desc = 'Accumulated execution time of stack load instructions per warp'
+val = [
+    14102500,
+    14060000,
+    13485000,
+    13082500,
+    13670000,
+    14915000,
+    13197500,
+    13525000,
+    12932500,
+    13232500,
+    13000000,
+    13177500,
+    13322500,
+    12917500,
+    12895000,
+    13570000
+]
+
+[System.PipelinedSM0.PipelinedCore.stack_store_instr_time]
+desc = 'Accumulated execution time of stack store instructions per warp'
+val = [
+    23545000,
+    18335000,
+    21060000,
+    20665000,
+    20757500,
+    21972500,
+    22372500,
+    18742500,
+    20080000,
+    21450000,
+    20742500,
+    20505000,
+    21875000,
+    21455000,
+    19557500,
+    20937500
+]
+
+[System.PipelinedSM0.PipelinedCore.store_instr_ratio]
+desc = 'Ratio of committed store instructions'
+formula = '(sum(committed_store_instr) / sum(warp_instret))'
+val = 0.048000000000000001
+
+[System.PipelinedSM0.PipelinedCore.store_instr_time]
+desc = 'Accumulated execution time of store instructions per warp'
+val = [
+    64307500,
+    58590000,
+    62197500,
+    58172500,
+    60397500,
+    65507500,
+    61795000,
+    56337500,
+    57947500,
+    60067500,
+    59007500,
+    60315000,
+    62405000,
+    59870000,
+    56670000,
+    60367500
+]
+
+[System.PipelinedSM0.PipelinedCore.system_instr_ratio]
+desc = 'Ratio of committed system instructions'
+formula = '(sum(committed_system_instr) / sum(warp_instret))'
+val = 0.184
+
+[System.PipelinedSM0.PipelinedCore.system_instr_time]
+desc = 'Accumulated execution time of system instructions per warp'
+val = [
+    114800000,
+    114000000,
+    115197500,
+    114612500,
+    115052500,
+    114512500,
+    114647500,
+    115342500,
+    114660000,
+    114595000,
+    114967500,
+    115295000,
+    114895000,
+    114647500,
+    115237500,
+    114567500
+]
+
+[System.PipelinedSM0.PipelinedCore.total_amo_instr]
+desc = 'Total number of committed amo instructions'
+formula = 'sum(committed_amo_instr)'
+val = 0
+
+[System.PipelinedSM0.PipelinedCore.total_arithmetic_instr]
+desc = 'Total number of committed arithmetic instructions'
+formula = 'sum(committed_arithmetic_instr)'
+val = 184320
+
+[System.PipelinedSM0.PipelinedCore.total_cond_branch_instr]
+desc = 'Total number of committed conditional branch instructions'
+formula = 'sum(committed_cond_branch_instr)'
+val = 9216
+
+[System.PipelinedSM0.PipelinedCore.total_custom_instr]
+desc = 'Total number of committed custom instructions'
+formula = 'sum(committed_custom_instr)'
+val = 3072
+
+[System.PipelinedSM0.PipelinedCore.total_fence_instr]
+desc = 'Total number of committed FENCE instructions'
+formula = 'sum(committed_fence_instr)'
+val = 0
+
+[System.PipelinedSM0.PipelinedCore.total_fp_instr]
+desc = 'Total number of committed floating-point instructions'
+formula = 'sum(committed_fp_instr)'
+val = 0
+
+[System.PipelinedSM0.PipelinedCore.total_instret]
+desc = 'Total number of retired instructions'
+formula = 'sum(warp_instret)'
+val = 384000
+
+[System.PipelinedSM0.PipelinedCore.total_load_instr]
+desc = 'Total number of committed load instructions'
+formula = 'sum(committed_load_instr)'
+val = 82944
+
+[System.PipelinedSM0.PipelinedCore.total_non_stack_load_instr]
+desc = 'Total number of committed non-stack load instructions'
+formula = 'sum(committed_non_stack_load_instr)'
+val = 76800
+
+[System.PipelinedSM0.PipelinedCore.total_non_stack_store_instr]
+desc = 'Total number of committed non-stack store instructions'
+formula = 'sum(committed_non_stack_store_instr)'
+val = 12288
+
+[System.PipelinedSM0.PipelinedCore.total_stack_load_instr]
+desc = 'Total number of committed stack load instructions'
+formula = 'sum(committed_stack_load_instr)'
+val = 6144
+
+[System.PipelinedSM0.PipelinedCore.total_stack_store_instr]
+desc = 'Total number of committed stack store instructions'
+formula = 'sum(committed_stack_store_instr)'
+val = 6144
+
+[System.PipelinedSM0.PipelinedCore.total_store_instr]
+desc = 'Total number of committed store instructions'
+formula = 'sum(committed_store_instr)'
+val = 18432
+
+[System.PipelinedSM0.PipelinedCore.total_system_instr]
+desc = 'Total number of committed system instructions'
+formula = 'sum(committed_system_instr)'
+val = 70656
+
+[System.PipelinedSM0.PipelinedCore.total_uncond_jump_instr]
+desc = 'Total number of committed jump instructions'
+formula = 'sum(committed_uncond_jump_instr)'
+val = 15360
+
+[System.PipelinedSM0.PipelinedCore.uncond_jump_instr_ratio]
+desc = 'Ratio of committed jump instructions'
+formula = '(sum(committed_uncond_jump_instr) / sum(warp_instret))'
+val = 0.040000000000000001
+
+[System.PipelinedSM0.PipelinedCore.uncond_jump_instr_time]
+desc = 'Accumulated execution time of unconditional jump instructions per warp'
+val = [
+    25525000,
+    25632500,
+    25575000,
+    25645000,
+    25747500,
+    25407500,
+    25722500,
+    25772500,
+    25772500,
+    25475000,
+    25697500,
+    25557500,
+    25592500,
+    25662500,
+    25717500,
+    25645000
+]
+
+[System.PipelinedSM0.PipelinedCore.warp_instret]
+desc = 'Number of retired instruction per warp'
+val = [ 24000, 23875, 24000, 24000, 24125, 23875, 24000, 24125, 24000, 24000, 24000, 24000, 24000, 24000, 24000, 24000 ]
+
+[System.cp.at_fetches]
+desc = 'Instruction fetches using the AT transaction path'
+val = 0
+
+[System.cp.at_reads]
+desc = 'Data reads using the AT transaction path'
+val = 19389
+
+[System.cp.at_writes]
+desc = 'Data writes using the AT transaction path'
+val = 7027
+
+[System.cp.dmi_fetches]
+desc = 'Instruction fetches using a DMI pointer'
+val = 415219
+
+[System.cp.dmi_reads]
+desc = 'Data reads using a DMI pointer'
+val = 84851
+
+[System.cp.dmi_writes]
+desc = 'Data writes using a DMI pointer'
+val = 68168
+
+[System.cp.instructions]
+desc = 'Fetched instructions charged fixed execution cost'
+val = 415219
+
+[System.cp.synchronizations]
+desc = 'Local time settlements and delta synchronization calls'
+val = 51042

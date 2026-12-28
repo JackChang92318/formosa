@@ -1,0 +1,27 @@
+{
+  "cases": {
+    "opencl-rodinia-kmeans/simtix.pipelined_sm": {
+      "args": [
+        "-i",
+        "<input:arg/1/0:kmeans100.txt>",
+        "-n",
+        "5",
+        "-m",
+        "5",
+        "-o"
+      ],
+      "config": "large_sm",
+      "inputs": {
+        "arg/1/0:kmeans100.txt": "862caa2f70975eaab14e68a1e99871b4ad796a4933263e2d551633cbcfb57405",
+        "reference/0/0:kmeans100.txt": "862caa2f70975eaab14e68a1e99871b4ad796a4933263e2d551633cbcfb57405",
+        "source/0/kmeans.cl": "f0ad62ae2783e3c95fb2f70920975498221259c4a8ff7c764ac777226ffebf66",
+        "source/0/kmeans.h": "fbc0187bde3f9a0a6d2fe51e7ef6bd30dcac543712d7bedecfb47c4cdde43e90",
+        "source/1/timing.h": "867c300b96c79e1e8c6f00a6d1ddeeb5a01bb4d25f8fb4d67b9c5173f059da86"
+      }
+    }
+  },
+  "runner_args": [],
+  "runner_inputs": {},
+  "sm": "simtix.pipelined_sm",
+  "wall_seconds": 8.599
+}

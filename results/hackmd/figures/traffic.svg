@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="770" viewBox="0 0 1050 770" role="img">
+<title>Kernel-window DRAM traffic intensity</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#142841" font-size="14">
+<text x="26" y="36" text-anchor="start" font-size="24">Kernel-window DRAM traffic intensity</text>
+<text x="26" y="64" text-anchor="start" font-size="14">FORMOSA  •  Pipelined SM  •  CI subset  •  release</text>
+<rect x="695" y="49" width="15" height="15" fill="#8898ad"/>
+<text x="716" y="62" text-anchor="start" font-size="14">1 SM</text>
+<rect x="798" y="49" width="15" height="15" fill="#1665ab"/>
+<text x="819" y="62" text-anchor="start" font-size="14">2 SMs</text>
+<rect x="901" y="49" width="15" height="15" fill="#008568"/>
+<text x="922" y="62" text-anchor="start" font-size="14">4 SMs</text>
+<path d="M205 90 V706" stroke="#dce3e9"/>
+<text x="205" y="726" text-anchor="middle" font-size="14">0.00</text>
+<path d="M353 90 V706" stroke="#dce3e9"/>
+<text x="353" y="726" text-anchor="middle" font-size="14">1.50</text>
+<path d="M501 90 V706" stroke="#dce3e9"/>
+<text x="501" y="726" text-anchor="middle" font-size="14">3.00</text>
+<path d="M649 90 V706" stroke="#dce3e9"/>
+<text x="649" y="726" text-anchor="middle" font-size="14">4.50</text>
+<path d="M797 90 V706" stroke="#dce3e9"/>
+<text x="797" y="726" text-anchor="middle" font-size="14">6.00</text>
+<path d="M945 90 V706" stroke="#dce3e9"/>
+<text x="945" y="726" text-anchor="middle" font-size="14">7.50</text>
+<text x="192" y="129" text-anchor="end" font-size="16">parboil-histo</text>
+<rect x="205" y="100" width="403.2318260598329" height="13" fill="#8898ad"/>
+<text x="614.2318260598329" y="112" text-anchor="start" font-size="13">4.087</text>
+<rect x="205" y="117" width="596.67170033036" height="13" fill="#1665ab"/>
+<text x="807.67170033036" y="129" text-anchor="start" font-size="13">6.047</text>
+<rect x="205" y="134" width="670.2987650037396" height="13" fill="#008568"/>
+<text x="881.2987650037396" y="146" text-anchor="start" font-size="13">6.794</text>
+<text x="192" y="197" text-anchor="end" font-size="16">parboil-sgemm</text>
+<rect x="205" y="168" width="145.15201497338714" height="13" fill="#8898ad"/>
+<text x="356.15201497338717" y="180" text-anchor="start" font-size="13">1.471</text>
+<rect x="205" y="185" width="167.5554655323746" height="13" fill="#1665ab"/>
+<text x="378.55546553237457" y="197" text-anchor="start" font-size="13">1.698</text>
+<rect x="205" y="202" width="159.9731837813447" height="13" fill="#008568"/>
+<text x="370.9731837813447" y="214" text-anchor="start" font-size="13">1.621</text>
+<text x="192" y="265" text-anchor="end" font-size="16">parboil-spmv</text>
+<rect x="205" y="236" width="0.37421254893510036" height="13" fill="#8898ad"/>
+<text x="211.3742125489351" y="248" text-anchor="start" font-size="13">0.004</text>
+<rect x="205" y="253" width="0.3438952260245036" height="13" fill="#1665ab"/>
+<text x="211.3438952260245" y="265" text-anchor="start" font-size="13">0.003</text>
+<rect x="205" y="270" width="0.33069896466137255" height="13" fill="#008568"/>
+<text x="211.33069896466137" y="282" text-anchor="start" font-size="13">0.003</text>
+<text x="192" y="333" text-anchor="end" font-size="16">rodinia-bfs</text>
+<rect x="205" y="304" width="116.47265689717638" height="13" fill="#8898ad"/>
+<text x="327.47265689717636" y="316" text-anchor="start" font-size="13">1.180</text>
+<rect x="205" y="321" width="251.40277850064288" height="13" fill="#1665ab"/>
+<text x="462.40277850064285" y="333" text-anchor="start" font-size="13">2.548</text>
+<rect x="205" y="338" width="259.6008884189945" height="13" fill="#008568"/>
+<text x="470.6008884189945" y="350" text-anchor="start" font-size="13">2.631</text>
+<text x="192" y="401" text-anchor="end" font-size="16">rodinia-hotspot</text>
+<rect x="205" y="372" width="731.8184415869875" height="13" fill="#8898ad"/>
+<text x="942.8184415869875" y="384" text-anchor="start" font-size="13">7.417</text>
+<rect x="205" y="389" width="688.475633276228" height="13" fill="#1665ab"/>
+<text x="899.475633276228" y="401" text-anchor="start" font-size="13">6.978</text>
+<rect x="205" y="406" width="667.0973031972952" height="13" fill="#008568"/>
+<text x="878.0973031972952" y="418" text-anchor="start" font-size="13">6.761</text>
+<text x="192" y="469" text-anchor="end" font-size="16">rodinia-kmeans</text>
+<rect x="205" y="440" width="34.96142038522355" height="13" fill="#8898ad"/>
+<text x="245.96142038522356" y="452" text-anchor="start" font-size="13">0.354</text>
+<rect x="205" y="457" width="35.96690529689432" height="13" fill="#1665ab"/>
+<text x="246.9669052968943" y="469" text-anchor="start" font-size="13">0.365</text>
+<rect x="205" y="474" width="35.85571140548629" height="13" fill="#008568"/>
+<text x="246.8557114054863" y="486" text-anchor="start" font-size="13">0.363</text>
+<text x="192" y="537" text-anchor="end" font-size="16">shoc-fft</text>
+<rect x="205" y="508" width="25.44546632533738" height="13" fill="#8898ad"/>
+<text x="236.44546632533738" y="520" text-anchor="start" font-size="13">0.258</text>
+<rect x="205" y="525" width="46.211793779238434" height="13" fill="#1665ab"/>
+<text x="257.2117937792384" y="537" text-anchor="start" font-size="13">0.468</text>
+<rect x="205" y="542" width="56.753049185608724" height="13" fill="#008568"/>
+<text x="267.75304918560875" y="554" text-anchor="start" font-size="13">0.575</text>
+<text x="192" y="605" text-anchor="end" font-size="16">shoc-scan</text>
+<rect x="205" y="576" width="592.3277543545846" height="13" fill="#8898ad"/>
+<text x="803.3277543545846" y="588" text-anchor="start" font-size="13">6.003</text>
+<rect x="205" y="593" width="660.330154554423" height="13" fill="#1665ab"/>
+<text x="871.330154554423" y="605" text-anchor="start" font-size="13">6.693</text>
+<rect x="205" y="610" width="609.4815794818231" height="13" fill="#008568"/>
+<text x="820.4815794818231" y="622" text-anchor="start" font-size="13">6.177</text>
+<text x="192" y="673" text-anchor="end" font-size="16">shoc-sort</text>
+<rect x="205" y="644" width="27.846122404062317" height="13" fill="#8898ad"/>
+<text x="238.84612240406233" y="656" text-anchor="start" font-size="13">0.282</text>
+<rect x="205" y="661" width="30.79323797139142" height="13" fill="#1665ab"/>
+<text x="241.79323797139142" y="673" text-anchor="start" font-size="13">0.312</text>
+<rect x="205" y="678" width="30.409821829410557" height="13" fill="#008568"/>
+<text x="241.40982182941056" y="690" text-anchor="start" font-size="13">0.308</text>
+<text x="575" y="754" text-anchor="middle" font-size="16">L2 egress bytes per kernel cycle</text>
+</g></svg>

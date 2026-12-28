@@ -1,0 +1,458 @@
+diff --git a/fw/cp_defs.h b/fw/cp_defs.h
+index 17b51c27..d0398902 100644
+--- a/fw/cp_defs.h
++++ b/fw/cp_defs.h
+@@ -15,6 +15,13 @@
+ #include "command_packet.h"
+ #include "dma.h"
+ 
++// CP-private, synchronous event store (cp::LaunchLedger::Event).
++enum cp_launch_event { kLaunchStart = 1, kFirstEnqueue, kLaunchEnd, kLaunchAbort };
++
++static inline void cp_launch_event(enum cp_launch_event event) {
++  *(volatile uint64_t *)FSA_CP_LAUNCH_EVENT = event;
++}
++
+ // CP Parameters — bases from generated formosa_addr_map.h
+ #ifndef CP_BASE
+ #define CP_BASE ((uintptr_t)FSA_CP_BASE)
+diff --git a/fw/cp_kernel_dispatch.c b/fw/cp_kernel_dispatch.c
+index 3ca7e08f..baae7e0f 100644
+--- a/fw/cp_kernel_dispatch.c
++++ b/fw/cp_kernel_dispatch.c
+@@ -125,7 +125,9 @@ static bool sm_alloc(uint64_t local_mem_size, volatile struct sm_mmio **smp,
+ }
+ 
+ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
++  cp_launch_event(kLaunchStart);
+   if (!valid_kernel_dispatch_packet(packet)) {
++    cp_launch_event(kLaunchAbort);
+     signal_kernel_failure(packet, kFsaKernelCompletionBadDimension);
+     return;
+   }
+@@ -159,6 +161,7 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
+   kernel_state_buf[kid].status = (FsaKernelStatus){0};
+ 
+   if (kernel_state_buf[kid].wg_left == 0) {
++    cp_launch_event(kLaunchAbort);
+     signal_kernel_failure(packet, kFsaKernelCompletionBadDimension);
+     cp_kernel_state_buf_free(kid);
+     return;
+@@ -251,6 +254,7 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
+     sm->ENQ_INFO_PTR = (uint64_t)&wgi_buf[wbid];
+     sm->ENQ_NUM_THREADS = wginfo.num_threads;
+     asm volatile("fence w, w" ::: "memory");
++    if ((x | y | z) == 0) cp_launch_event(kFirstEnqueue);
+     sm->ENQ_VALID = 1;
+   } while (update_id(num_x, num_y, num_z, &x, &y, &z));
+ }
+diff --git a/fw/cp_retire.c b/fw/cp_retire.c
+index 8fd24426..7ea2f56f 100644
+--- a/fw/cp_retire.c
++++ b/fw/cp_retire.c
+@@ -153,6 +153,7 @@ void cp_retire_sm(void *args) {
+     }
+ 
+     if (kstate->wg_left == 0) {
++      cp_launch_event(kLaunchEnd);
+       DPRINTF("[R]KDone:%d\r\n", kid);
+ 
+       const FsaCompletionToken completion_token = kstate->completion_token;
+diff --git a/ilha/lua/addr_map.lua b/ilha/lua/addr_map.lua
+index 0eae98be..6d305b76 100644
+--- a/ilha/lua/addr_map.lua
++++ b/ilha/lua/addr_map.lua
+@@ -23,6 +23,7 @@ local AddressMap = {
+   device_dma_csr_base = 0x00002040,
+   device_dma_csr_bank = 0x40,
+   device_dma_csr_size = 0x28,
++  cp_launch_event = 0x00002080, -- CP-local write-only timing register
+ 
+   -- CLINT (SiFive layout inside 64 KiB window; on fab_agent)
+   clint_base = 0x00050000,
+diff --git a/ilha/lua/system.lua b/ilha/lua/system.lua
+index 4142fc8f..9e85437d 100644
+--- a/ilha/lua/system.lua
++++ b/ilha/lua/system.lua
+@@ -130,6 +130,7 @@ function System.new(name, config, opts)
+ 
+   -- CP subsys
+   self._cp = cp.FastISS("cp", 0, {
++    launch_event = addr.cp_launch_event,
+     instruction_cost = system.cp.instruction_cost_cycles * self._period,
+     quantum = system.cp.quantum_cycles * self._period,
+     local_regions = {
+@@ -399,11 +400,20 @@ function System.new(name, config, opts)
+   self.stats:add_sub_group(self._cp.stats)
+   for _, sm in ipairs(self._sm) do
+     self.stats:add_sub_group(sm.stats)
++    if sm.active_cycles then self._cp:watch_activity(sm.active_cycles) end
+   end
+ 
+   return self
+ end
+ 
++function System:finish_statistics(filename)
++  local launches = self._cp:finish_launches(self.stats)
++  local directory = filename:match("^(.*[/])") or ""
++  local file = assert(io.open(directory .. "launches.csv", "w"))
++  assert(file:write(launches))
++  assert(file:close())
++end
++
+ function System:_initialize()
+   self._rst_n:write(false)
+   sc.start(5 * self._period)
+diff --git a/ilha/scripts/generate_header.lua b/ilha/scripts/generate_header.lua
+index 7d1f8628..afc34652 100644
+--- a/ilha/scripts/generate_header.lua
++++ b/ilha/scripts/generate_header.lua
+@@ -42,6 +42,7 @@ function main(output_file, source_dir, module_name)
+     { "FSA_CP_CTRL_BASE", hex(get("cp_ctrl_base")) },
+     { "FSA_CP_CTRL_SIZE", hex(get("cp_ctrl_size")) },
+     { "FSA_CP_PRINTBUF_BASE", hex(get("cp_printbuf_base")) },
++    { "FSA_CP_LAUNCH_EVENT", hex(get("cp_launch_event")) },
+     { "FSA_CP_EXIT_BASE", hex(get("cp_exit_base")) },
+     { "FSA_CP_PFREADER_BASE", hex(get("cp_pfreader_base")) },
+     { "FSA_SYSTEM_INFO_BASE", hex(get("system_info_base")) },
+diff --git a/lv/src/lv/bindings/cp/command_processor.cc b/lv/src/lv/bindings/cp/command_processor.cc
+index f7a2adff..34aaa7a5 100644
+--- a/lv/src/lv/bindings/cp/command_processor.cc
++++ b/lv/src/lv/bindings/cp/command_processor.cc
+@@ -18,6 +18,14 @@
+ #include <string>
+ 
+ namespace cp {
++
++void LaunchRegister::Write(uint64_t event, const sc_clock &clock) {
++  LaunchLedger::Counts active;
++  for (const auto &counter : counters_)
++    active.push_back(static_cast<lv::stats::Integer>(counter));
++  ledger.Write(event, sc_time_stamp().value() / clock.period().value(), active);
++}
++
+ CommandProcessor::CommandProcessor(const sc_module_name &modname,
+                                    uint64_t mhart_id, const Param &param)
+     : sc_module(modname),
+diff --git a/lv/src/lv/bindings/cp/command_processor.h b/lv/src/lv/bindings/cp/command_processor.h
+index 9a72ec85..1c39ce37 100644
+--- a/lv/src/lv/bindings/cp/command_processor.h
++++ b/lv/src/lv/bindings/cp/command_processor.h
+@@ -17,12 +17,26 @@
+ #include <cstdint>
+ #include <string>
+ 
++#include <liblv/statistics.h>
++
+ #include "gdbstub.h"
++#include "launch_ledger.h"
+ #include "rv64/mem_if.h"
+ #include "rv64/rv64.h"
+ 
+ namespace cp {
+ 
++// Owned by the executing CP, after settling any local instruction time.
++class LaunchRegister {
++ public:
++  void Write(uint64_t event, const sc_clock &clock);
++  void Attach(lv::stats::Expr counter) { counters_.push_back(counter); }
++  LaunchLedger ledger;
++
++ private:
++  std::vector<lv::stats::Expr> counters_;
++};
++
+ class TLM_MemIF : public instr_memory_if,
+                   public data_memory_if,
+                   public sc_module {
+diff --git a/lv/src/lv/bindings/cp/fast_iss.cc b/lv/src/lv/bindings/cp/fast_iss.cc
+index 1be4b621..b40c832d 100644
+--- a/lv/src/lv/bindings/cp/fast_iss.cc
++++ b/lv/src/lv/bindings/cp/fast_iss.cc
+@@ -30,6 +30,7 @@ class FastISS : public sc_module {
+   struct Param {
+     sc_time instruction_cost = sc_time(2.5, SC_NS);
+     sc_time quantum = sc_time(40, SC_NS);
++    uint64_t launch_event = 0;
+     std::vector<LocalRegion> local_regions;
+     LV_SCHEMA(FastISS, Param,
+               LV_FIELD(instruction_cost,
+@@ -37,6 +38,7 @@ class FastISS : public sc_module {
+               LV_FIELD(quantum,
+                        "Local-time threshold for synchronization at "
+                        "cost-accounting points"),
++              LV_FIELD(launch_event, "Launch timing MMIO address (zero disables)"),
+               LV_FIELD(local_regions,
+                        "Regions eligible for private DMI execution"))
+   };
+@@ -53,9 +55,17 @@ class FastISS : public sc_module {
+   sc_in<bool> *sw_int() { return &sw_interrupt_; }
+   sc_in<bool> *timer_int() { return &timer_interrupt_; }
+   lv::stats::Group stats() const { return stats_; }
++  void watch_activity(lv::stats::Expr counter) { timing_.Attach(counter); }
++  std::string finish_launches(lv::stats::Group system) const {
++    auto csv = timing_.ledger.Csv();
++    lv::stats::Metric cycles(&system, "sim_cycles", "Elapsed system clock periods");
++    cycles.set(sc_time_stamp().value() / clock_->period().value());
++    return csv;
++  }
+ 
+  private:
+   class Memory;
++  LaunchRegister timing_;
+   const Param param_;
+   sc_in<bool> clk_{"clock"};
+   sc_in<bool> ext_interrupt_{"ext_interrupt"};
+@@ -67,10 +77,14 @@ class FastISS : public sc_module {
+   std::unique_ptr<Memory> memory_;
+   sc_time local_ = SC_ZERO_TIME;
+   struct Stats : lv::stats::Group {
++    Metric kernel_elapsed_cycles, kernel_launch_latency_cycles, kernel_launches;
+     Metric instructions, dmi_fetches, dmi_reads, dmi_writes;
+     Metric at_fetches, at_reads, at_writes, synchronizations;
+     explicit Stats(const char *name)
+         : Group(name),
++          LV_STAT(kernel_elapsed_cycles, "Total dispatch to final retirement cycles"),
++          LV_STAT(kernel_launch_latency_cycles, "Total cycles to first enqueue"),
++          LV_STAT(kernel_launches, "Completed non-aborted launches"),
+           LV_STAT(instructions,
+                   "Fetched instructions charged fixed execution cost"),
+           LV_STAT(dmi_fetches, "Instruction fetches using a DMI pointer"),
+@@ -244,6 +258,16 @@ class FastISS::Memory : public TLM_MemIF {
+   }
+   template <class T, class F>
+   void Store(uint64_t address, T value, F fallback) {
++    if (owner_.param_.launch_event && address == owner_.param_.launch_event) {
++      if (sizeof(T) != 8) throw std::logic_error("invalid CP event store width");
++      owner_.Synchronize();
++      owner_.timing_.Write(value, *owner_.clock_);
++      const auto &ledger = owner_.timing_.ledger;
++      owner_.stats_.kernel_elapsed_cycles.set(ledger.elapsed);
++      owner_.stats_.kernel_launch_latency_cycles.set(ledger.latency);
++      owner_.stats_.kernel_launches.set(ledger.completed);
++      return;
++    }
+     const auto *grant = Grant(address, sizeof(T), true);
+     if (grant) {
+       owner_.stats_.dmi_writes++;
+@@ -350,6 +374,10 @@ LV_BINDING(cp, FastISS)
+     .property("sw_int", &FastISS::sw_int, lv::doc("Software interrupt input"))
+     .property("timer_int", &FastISS::timer_int,
+               lv::doc("Timer interrupt input"))
++    .method("watch_activity", &FastISS::watch_activity, lv::params("counter"),
++            lv::doc("Sample a live activity counter at kernel boundaries"))
++    .method("finish_launches", &FastISS::finish_launches, lv::params("system"),
++            lv::doc("Record simulation length and return closed launch intervals"))
+     .property("stats", &FastISS::stats,
+               lv::doc("Initiator path and synchronization statistics"));
+ 
+diff --git a/lv/src/lv/bindings/cp/launch_ledger.h b/lv/src/lv/bindings/cp/launch_ledger.h
+new file mode 100644
+index 00000000..36a7aa50
+--- /dev/null
++++ b/lv/src/lv/bindings/cp/launch_ledger.h
+@@ -0,0 +1,74 @@
++// SPDX-License-Identifier: Apache-2.0
++#pragma once
++
++#include <cstdint>
++#include <optional>
++#include <sstream>
++#include <stdexcept>
++#include <vector>
++
++namespace cp {
++
++// Write-only CP register ABI shared with fw/cp_defs.h.
++class LaunchLedger {
++ public:
++  using Counts = std::vector<int64_t>;
++  enum Event : uint64_t { Start = 1, FirstEnqueue, End, Abort };
++  struct Launch {
++    uint64_t start;
++    std::optional<uint64_t> first;
++    Counts before;
++  };
++
++  bool open() const { return pending_.has_value(); }
++  uint64_t elapsed = 0, latency = 0, completed = 0;
++
++  void Write(uint64_t event, uint64_t cycle, const Counts &active) {
++    if (cycle < last_) throw std::logic_error("CP time reversed");
++    last_ = cycle;
++    if (event == Start) {
++      if (open()) throw std::logic_error("overlapping kernel starts");
++      pending_ = Launch{cycle, std::nullopt, active};
++      return;
++    }
++    if (!open()) throw std::logic_error("kernel event without start");
++    auto &launch = *pending_;
++    if (event == FirstEnqueue && !launch.first) {
++      launch.first = cycle;
++      return;
++    }
++    if (event == End && launch.first) {
++      elapsed += cycle - launch.start;
++      latency += *launch.first - launch.start;
++      ++completed;
++    } else if (event != Abort || launch.first) {
++      throw std::logic_error("invalid kernel event order");
++    }
++    rows_ << ++index_ << (event == End ? ",ok," : ",aborted,")
++          << launch.start << ',';
++    if (launch.first) rows_ << *launch.first;
++    rows_ << ',' << cycle << ',';
++    Append(launch.before);
++    rows_ << ',';
++    Append(active);
++    rows_ << '\n';
++    pending_.reset();
++  }
++
++  std::string Csv() const {
++    if (open()) throw std::logic_error("unclosed kernel interval");
++    return "launch,status,start_cycle,first_enq_cycle,end_cycle,"
++           "active_cycles_start,active_cycles_end\n" + rows_.str();
++  }
++
++ private:
++  void Append(const Counts &counts) {
++    for (size_t i = 0; i < counts.size(); ++i)
++      rows_ << (i ? ";" : "") << counts[i];
++  }
++  uint64_t last_ = 0, index_ = 0;
++  std::optional<Launch> pending_;
++  std::ostringstream rows_;
++};
++
++}  // namespace cp
+diff --git a/results/a2/ledger_test.cc b/results/a2/ledger_test.cc
+new file mode 100644
+index 00000000..eba744fa
+--- /dev/null
++++ b/results/a2/ledger_test.cc
+@@ -0,0 +1,29 @@
++#include "launch_ledger.h"
++#include <cassert>
++using cp::LaunchLedger;
++int main() {
++  LaunchLedger l;
++  auto rejects = [](auto f) {
++    try { f(); } catch (const std::logic_error &) { return true; }
++    return false;
++  };
++  assert(rejects([&] { l.Write(3, 0, {}); }));
++  l.Write(1, 2, {0,0});
++  assert(rejects([&] { l.Csv(); }));
++  assert(rejects([&] { l.Write(1, 2, {}); }));
++  assert(rejects([&] { l.Write(3, 2, {}); }));
++  l.Write(4, 3, {0,0});
++  assert(!l.open() && !l.completed && !l.elapsed && !l.latency);
++  assert(l.Csv().find("1,aborted,2,,3,0;0,0;0") != std::string::npos);
++  l.Write(1, 4, {1,2});
++  l.Write(2, 7, {});
++  assert(rejects([&] { l.Write(2, 7, {}); }));
++  assert(rejects([&] { l.Write(3, 6, {}); }));
++  l.Write(3, 14, {7,9});
++  assert(l.completed == 1 && l.elapsed == 10 && l.latency == 3);
++  l.Write(1, 14, {7,9});
++  l.Write(2, 14, {});
++  l.Write(3, 30, {8,15});
++  assert(l.completed == 2 && l.elapsed == 26 && l.latency == 3);
++  assert(l.Csv().find("3,ok,14,14,30,7;9,8;15") != std::string::npos);
++}
+diff --git a/scripts/perf/collect_opencl_stats.py b/scripts/perf/collect_opencl_stats.py
+index 84029958..dc786c75 100644
+--- a/scripts/perf/collect_opencl_stats.py
++++ b/scripts/perf/collect_opencl_stats.py
+@@ -14,6 +14,13 @@ from pathlib import Path
+ import sys
+ 
+ 
++TIMING_METRICS = {
++    "kernel_elapsed_cycles": "System.cp.kernel_elapsed_cycles",
++    "kernel_launch_latency_cycles": "System.cp.kernel_launch_latency_cycles",
++    "kernel_launches": "System.cp.kernel_launches",
++    "sim_cycles": "System.sim_cycles",
++}
++
+ METRICS = {
+     "active_cycles": "System.PipelinedSM0.PipelinedCore.active_cycles",
+     "ipc": "System.PipelinedSM0.PipelinedCore.ipc",
+@@ -150,7 +157,12 @@ def collect(input_dir, cases=None):
+         with path.open("rb") as f:
+             data = tomllib.load(f)
+         test_metrics = numeric_stats(data)
+-        for name, dotted_path in METRICS.items():
++        metadata = path.with_name("case.json")
++        if metadata.is_file():
++            case = json.loads(metadata.read_text())
++            if "sim_wall_seconds" in case:
++                test_metrics["sim_wall_seconds"] = case["sim_wall_seconds"]
++        for name, dotted_path in (METRICS | TIMING_METRICS).items():
+             if dotted_path in test_metrics:
+                 test_metrics[name] = test_metrics[dotted_path]
+         key = (
+diff --git a/scripts/perf/test_opencl_perf.py b/scripts/perf/test_opencl_perf.py
+index 16f61d91..4e4cab8a 100644
+--- a/scripts/perf/test_opencl_perf.py
++++ b/scripts/perf/test_opencl_perf.py
+@@ -171,6 +171,10 @@ if args[-2] != "no-stats":
+         assert names() == {"rodinia-kmeans", "shoc-scan"}
+         baseline = build_result(out)
+         written = json.loads((out / "result.json").read_text())
++        for name, metrics in written["metrics"].items():
++            wall = json.loads((out / name / "case.json").read_text())["sim_wall_seconds"]
++            assert wall > 0 and metrics["sim_wall_seconds"] == wall
++            assert baseline["metrics"][name]["sim_wall_seconds"] == wall
+         assert written["commit"] == "fixture"
+         assert written["branch"] == "fixture-branch"
+         run("opencl-extra/*")
+diff --git a/simtix/lua/pipelined_sm.lua b/simtix/lua/pipelined_sm.lua
+index 262ad86b..2380b94d 100644
+--- a/simtix/lua/pipelined_sm.lua
++++ b/simtix/lua/pipelined_sm.lua
+@@ -258,6 +258,7 @@ function PipelinedSM.new(name, options)
+   -- Stats
+   self.stats = stats.Group("PipelinedSM" .. id)
+   self.stats:add_sub_group(self._core.stats)
++  self.active_cycles = self._core.stats:get("active_cycles")
+   self.stats:add_sub_group(self._icache.stats)
+   self.stats:add_sub_group(self._dcache.stats)
+   self.stats:add_sub_group(self._local_mem.stats)
+diff --git a/tests/opencl/benchmark.lua b/tests/opencl/benchmark.lua
+index a0031fed..66cabcfe 100644
+--- a/tests/opencl/benchmark.lua
++++ b/tests/opencl/benchmark.lua
+@@ -56,7 +56,10 @@ function run(target, opt)
+     argv = table.join(opt.wrapper, { "--", binary }, argv)
+     binary = "python3"
+   end
+-  local passed = import("testing").run_with(binary, argv, opt)
++  local testing = import("testing")
++  local started = os.mclock()
++  local passed = testing.run_with(binary, argv, opt)
++  local sim_wall_seconds = (os.mclock() - started) / 1000
+   if perf then
+     io.writefile(path.join(output, "stdout.log"), opt.stdout or "")
+     io.writefile(path.join(output, "stderr.log"), opt.stderr or "")
+@@ -82,6 +85,7 @@ function run(target, opt)
+     json.mark_as_array(inputs)
+     json.savefile(path.join(output, "case.json"), {
+       passed = passed,
++      sim_wall_seconds = sim_wall_seconds,
+       name = opt.name,
+       args = args,
+       wrapper = wrapper,
+diff --git a/tests/opencl/run_opencl.lua b/tests/opencl/run_opencl.lua
+index 2225f5aa..f0cf2db0 100644
+--- a/tests/opencl/run_opencl.lua
++++ b/tests/opencl/run_opencl.lua
+@@ -124,6 +124,7 @@ if childpid == 0 then
+   if args.stats and system.stats and system.stats.dump_toml then
+     local ok, err = pcall(function()
+       local stat_filename = args.stats
++      system:finish_statistics(stat_filename)
+       local stat_file = assert(io.open(stat_filename, "w"), "Cannot open " .. stat_filename)
+       lv.info("Writing stats to " .. stat_filename)
+       stat_file:write(system.stats:dump_toml())

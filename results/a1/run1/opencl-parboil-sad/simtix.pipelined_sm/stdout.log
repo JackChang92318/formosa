@@ -1,0 +1,179 @@
+08:44:51.014  I  [         0 ns]  Loaded 89 modules in 3.413 ms
+[38;5;232m■ ■ [0m[38;5;22m■  [0m[1;37mDRAMSys 5.6.0, Copyright (c) 2026[0m
+[38;5;232m■ [0m[38;5;22m■ [0m[38;5;28m■  [0mRPTU Kaiserslautern-Landau,
+[38;5;22m■ [0m[38;5;28m■ [0m[38;5;82m■  [0mFraunhofer IESE
+===========================================================================
+Memory Configuration:
+
+ Memory type:           LPDDR4
+ Memory size in bytes:  2147483648
+ Channels:              1
+ Ranks per channel:     1
+ Banks per rank:        8
+ Rows per bank:         131072
+ Columns per row:       1024
+ Device width in bits:  16
+ Device size in bits:   17179869184
+ Device size in bytes:  2147483648
+ Devices per rank:      1
+
+MBB657 is mark reconv
+MBB655 is mark reconv
+MBB653 is mark reconv
+MBB651 is mark reconv
+MBB649 is mark reconv
+MBB647 is mark reconv
+MBB645 is mark reconv
+MBB643 is mark reconv
+MBB633 is mark reconv
+MBB631 is mark reconv
+MBB629 is mark reconv
+MBB627 is mark reconv
+MBB625 is mark reconv
+MBB623 is mark reconv
+MBB621 is mark reconv
+MBB348 is mark reconv
+MBB270 is mark reconv
+MBB619 is mark reconv
+MBB617 is mark reconv
+MBB615 is mark reconv
+MBB613 is mark reconv
+MBB611 is mark reconv
+MBB609 is mark reconv
+MBB607 is mark reconv
+MBB605 is mark reconv
+MBB603 is mark reconv
+MBB601 is mark reconv
+MBB597 is mark reconv
+MBB595 is mark reconv
+MBB593 is mark reconv
+MBB591 is mark reconv
+MBB589 is mark reconv
+MBB585 is mark reconv
+MBB583 is mark reconv
+MBB581 is mark reconv
+MBB176 is mark reconv
+MBB350 is mark reconv
+MBB635 is mark reconv
+MBB479 is mark reconv
+MBB659 is mark reconv
+MBB529 is mark reconv
+MBB579 is mark reconv
+MBB577 is mark reconv
+MBB575 is mark reconv
+MBB573 is mark reconv
+MBB513 is mark reconv
+MBB571 is mark reconv
+MBB511 is mark reconv
+MBB501 is mark reconv
+MBB667 is mark reconv
+MBB537 is mark reconv
+MBB497 is mark reconv
+MBB639 is mark reconv
+MBB483 is mark reconv
+MBB663 is mark reconv
+MBB533 is mark reconv
+MBB499 is mark reconv
+MBB641 is mark reconv
+MBB485 is mark reconv
+MBB665 is mark reconv
+MBB535 is mark reconv
+MBB12 is mark reconv
+MBB637 is mark reconv
+MBB481 is mark reconv
+MBB661 is mark reconv
+MBB531 is mark reconv
+MBB539 is mark reconv
+MBB509 is mark reconv
+MBB503 is mark reconv
+MBB477 is mark reconv
+MBB523 is mark reconv
+MBB559 is mark reconv
+MBB505 is mark reconv
+MBB487 is mark reconv
+MBB541 is mark reconv
+MBB507 is mark reconv
+MBB489 is mark reconv
+MBB543 is mark reconv
+MBB599 is mark reconv
+MBB98 is mark reconv
+MBB491 is mark reconv
+MBB545 is mark reconv
+MBB515 is mark reconv
+MBB551 is mark reconv
+MBB493 is mark reconv
+MBB547 is mark reconv
+MBB517 is mark reconv
+MBB553 is mark reconv
+MBB495 is mark reconv
+MBB549 is mark reconv
+MBB519 is mark reconv
+MBB555 is mark reconv
+MBB521 is mark reconv
+MBB557 is mark reconv
+MBB525 is mark reconv
+MBB561 is mark reconv
+MBB527 is mark reconv
+MBB563 is mark reconv
+MBB90 is mark reconv
+MBB565 is mark reconv
+MBB569 is mark reconv
+MBB587 is mark reconv
+MBB184 is mark reconv
+MBB567 is mark reconv
+MBB262 is mark reconv
+MBB5 is mark reconv
+MBB2 is mark reconv
+MBB3 is mark reconv
+IO        : 0.001436
+Kernel    : 12.803499
+ -OpenCL Overhead: 0.643530
+Copy      : 0.995228
+Driver    : 12.803501
+Compute   : 1.059653
+CPU/Kernel Overlap: 12.803499
+Timer Wall Time: 14.859839
+===========================================================================
+Address Mapping:
+
+ By 0000000000000000000000000000000000000000000000000000000000000001
+ Co 0000000000000000000000000000000000000000000000000000000000000010
+ Co 0000000000000000000000000000000000000000000000000000000000000100
+ Co 0000000000000000000000000000000000000000000000000000000000001000
+ Co 0000000000000000000000000000000000000000000000000000000000010000
+ Co 0000000000000000000000000000000000000000000000000000000000100000
+ Co 0000000000000000000000000000000000000000000000000000000001000000
+ Co 0000000000000000000000000000000000000000000000000000000010000000
+ Co 0000000000000000000000000000000000000000000000000000000100000000
+ Co 0000000000000000000000000000000000000000000000000000001000000000
+ Co 0000000000000000000000000000000000000000000000000000010000000000
+ Ro 0000000000000000000000000000000000000000000000000100000000000000
+ Ro 0000000000000000000000000000000000000000000000001000000000000000
+ Ro 0000000000000000000000000000000000000000000000010000000000000000
+ Ro 0000000000000000000000000000000000000000000000100000000000000000
+ Ro 0000000000000000000000000000000000000000000001000000000000000000
+ Ro 0000000000000000000000000000000000000000000010000000000000000000
+ Ro 0000000000000000000000000000000000000000000100000000000000000000
+ Ro 0000000000000000000000000000000000000000001000000000000000000000
+ Ro 0000000000000000000000000000000000000000010000000000000000000000
+ Ro 0000000000000000000000000000000000000000100000000000000000000000
+ Ro 0000000000000000000000000000000000000001000000000000000000000000
+ Ro 0000000000000000000000000000000000000010000000000000000000000000
+ Ro 0000000000000000000000000000000000000100000000000000000000000000
+ Ro 0000000000000000000000000000000000001000000000000000000000000000
+ Ro 0000000000000000000000000000000000010000000000000000000000000000
+ Ro 0000000000000000000000000000000000100000000000000000000000000000
+ Ro 0000000000000000000000000000000001000000000000000000000000000000
+ Ba 0000000000000000000000000000000000000000000000000000100000000000
+ Ba 0000000000000000000000000000000000000000000000000001000000000000
+ Ba 0000000000000000000000000000000000000000000000000010000000000000
+===========================================================================
+Starting scheduler...
+08:45:05.936  I  [   4579167 ns]  [/OSCI/SystemC] Simulation stopped by user.
+08:45:05.936  I  [   4579167 ns]  Writing stats to /workspace/results/a1/run1/opencl-parboil-sad/simtix.pipelined_sm/stats.toml
+Running OpenCL program: /workspace/build-opencl/bin/opencl-parboil-sad -o result.dat -i /workspace/build-opencl/testing-data/parboil/inputs/sad-reference.bin,/workspace/build-opencl/testing-data/parboil/inputs/sad-current.bin
+OpenCL program exited with status: 0
+IO        : 0.000209
+Compute   : 0.000272
+Timer Wall Time: 0.000496
+Parboil sad: complete output matches upstream CPU reference

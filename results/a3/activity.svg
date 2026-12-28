@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="610" viewBox="0 0 1020 610" font-family="Arial,sans-serif" fill="#142841"><rect width="100%" height="100%" fill="white"/>
+<text x="30" y="39" font-size="24">Per-SM active fraction during kernel intervals</text>
+<text x="30" y="67">Darker cells indicate a larger share of kernel cycles with at least one active warp.</text>
+<text x="271" y="108" text-anchor="middle" font-size="14">1 SM · #0</text>
+<text x="30" y="152">parboil-histo</text>
+<rect x="218" y="124" width="106" height="46" fill="rgb(13,95,124)"/>
+<text x="271" y="153" text-anchor="middle" fill="white">99.4%</text>
+<text x="30" y="204">parboil-sgemm</text>
+<rect x="218" y="176" width="106" height="46" fill="rgb(85,144,165)"/>
+<text x="271" y="205" text-anchor="middle" fill="white">67.2%</text>
+<text x="30" y="256">parboil-spmv</text>
+<rect x="218" y="228" width="106" height="46" fill="rgb(118,166,183)"/>
+<text x="271" y="257" text-anchor="middle" fill="#102738">52.6%</text>
+<text x="30" y="308">rodinia-bfs</text>
+<rect x="218" y="280" width="106" height="46" fill="rgb(50,120,145)"/>
+<text x="271" y="309" text-anchor="middle" fill="white">82.8%</text>
+<text x="30" y="360">rodinia-hotspot</text>
+<rect x="218" y="332" width="106" height="46" fill="rgb(30,107,134)"/>
+<text x="271" y="361" text-anchor="middle" fill="white">91.6%</text>
+<text x="30" y="412">rodinia-kmeans</text>
+<rect x="218" y="384" width="106" height="46" fill="rgb(19,100,128)"/>
+<text x="271" y="413" text-anchor="middle" fill="white">96.5%</text>
+<text x="30" y="464">shoc-fft</text>
+<rect x="218" y="436" width="106" height="46" fill="rgb(16,98,126)"/>
+<text x="271" y="465" text-anchor="middle" fill="white">97.9%</text>
+<text x="30" y="516">shoc-scan</text>
+<rect x="218" y="488" width="106" height="46" fill="rgb(35,110,136)"/>
+<text x="271" y="517" text-anchor="middle" fill="white">89.8%</text>
+<text x="30" y="568">shoc-sort</text>
+<rect x="218" y="540" width="106" height="46" fill="rgb(25,104,131)"/>
+<text x="271" y="569" text-anchor="middle" fill="white">94.0%</text>
+<text x="383" y="108" text-anchor="middle" font-size="14">2 SM · #0</text>
+<rect x="330" y="124" width="106" height="46" fill="rgb(19,100,128)"/>
+<text x="383" y="153" text-anchor="middle" fill="white">96.6%</text>
+<rect x="330" y="176" width="106" height="46" fill="rgb(117,165,182)"/>
+<text x="383" y="205" text-anchor="middle" fill="#102738">53.3%</text>
+<rect x="330" y="228" width="106" height="46" fill="rgb(178,206,217)"/>
+<text x="383" y="257" text-anchor="middle" fill="#102738">26.0%</text>
+<rect x="330" y="280" width="106" height="46" fill="rgb(89,146,167)"/>
+<text x="383" y="309" text-anchor="middle" fill="white">65.4%</text>
+<rect x="330" y="332" width="106" height="46" fill="rgb(40,114,140)"/>
+<text x="383" y="361" text-anchor="middle" fill="white">87.3%</text>
+<rect x="330" y="384" width="106" height="46" fill="rgb(119,166,184)"/>
+<text x="383" y="413" text-anchor="middle" fill="#102738">52.2%</text>
+<rect x="330" y="436" width="106" height="46" fill="rgb(25,103,131)"/>
+<text x="383" y="465" text-anchor="middle" fill="white">94.0%</text>
+<rect x="330" y="488" width="106" height="46" fill="rgb(43,115,141)"/>
+<text x="383" y="517" text-anchor="middle" fill="white">86.1%</text>
+<rect x="330" y="540" width="106" height="46" fill="rgb(64,129,153)"/>
+<text x="383" y="569" text-anchor="middle" fill="white">76.9%</text>
+<text x="495" y="108" text-anchor="middle" font-size="14">2 SM · #1</text>
+<rect x="442" y="124" width="106" height="46" fill="rgb(16,97,126)"/>
+<text x="495" y="153" text-anchor="middle" fill="white">98.2%</text>
+<rect x="442" y="176" width="106" height="46" fill="rgb(109,160,178)"/>
+<text x="495" y="205" text-anchor="middle" fill="#102738">56.5%</text>
+<rect x="442" y="228" width="106" height="46" fill="rgb(178,206,217)"/>
+<text x="495" y="257" text-anchor="middle" fill="#102738">25.9%</text>
+<rect x="442" y="280" width="106" height="46" fill="rgb(88,146,167)"/>
+<text x="495" y="309" text-anchor="middle" fill="white">65.8%</text>
+<rect x="442" y="332" width="106" height="46" fill="rgb(35,110,137)"/>
+<text x="495" y="361" text-anchor="middle" fill="white">89.4%</text>
+<rect x="442" y="384" width="106" height="46" fill="rgb(138,179,194)"/>
+<text x="495" y="413" text-anchor="middle" fill="#102738">43.9%</text>
+<rect x="442" y="436" width="106" height="46" fill="rgb(26,104,132)"/>
+<text x="495" y="465" text-anchor="middle" fill="white">93.5%</text>
+<rect x="442" y="488" width="106" height="46" fill="rgb(41,114,140)"/>
+<text x="495" y="517" text-anchor="middle" fill="white">86.8%</text>
+<rect x="442" y="540" width="106" height="46" fill="rgb(63,129,152)"/>
+<text x="495" y="569" text-anchor="middle" fill="white">77.2%</text>
+<text x="607" y="108" text-anchor="middle" font-size="14">4 SM · #0</text>
+<rect x="554" y="124" width="106" height="46" fill="rgb(34,109,136)"/>
+<text x="607" y="153" text-anchor="middle" fill="white">90.2%</text>
+<rect x="554" y="176" width="106" height="46" fill="rgb(115,164,182)"/>
+<text x="607" y="205" text-anchor="middle" fill="#102738">53.9%</text>
+<rect x="554" y="228" width="106" height="46" fill="rgb(207,225,233)"/>
+<text x="607" y="257" text-anchor="middle" fill="#102738">13.0%</text>
+<rect x="554" y="280" width="106" height="46" fill="rgb(137,178,194)"/>
+<text x="607" y="309" text-anchor="middle" fill="#102738">44.1%</text>
+<rect x="554" y="332" width="106" height="46" fill="rgb(109,159,178)"/>
+<text x="607" y="361" text-anchor="middle" fill="#102738">56.8%</text>
+<rect x="554" y="384" width="106" height="46" fill="rgb(218,232,239)"/>
+<text x="607" y="413" text-anchor="middle" fill="#102738">8.4%</text>
+<rect x="554" y="436" width="106" height="46" fill="rgb(100,153,173)"/>
+<text x="607" y="465" text-anchor="middle" fill="white">60.8%</text>
+<rect x="554" y="488" width="106" height="46" fill="rgb(77,138,160)"/>
+<text x="607" y="517" text-anchor="middle" fill="white">70.8%</text>
+<rect x="554" y="540" width="106" height="46" fill="rgb(150,187,201)"/>
+<text x="607" y="569" text-anchor="middle" fill="#102738">38.5%</text>
+<text x="719" y="108" text-anchor="middle" font-size="14">4 SM · #1</text>
+<rect x="666" y="124" width="106" height="46" fill="rgb(40,114,140)"/>
+<text x="719" y="153" text-anchor="middle" fill="white">87.3%</text>
+<rect x="666" y="176" width="106" height="46" fill="rgb(117,165,183)"/>
+<text x="719" y="205" text-anchor="middle" fill="#102738">53.1%</text>
+<rect x="666" y="228" width="106" height="46" fill="rgb(207,225,233)"/>
+<text x="719" y="257" text-anchor="middle" fill="#102738">12.9%</text>
+<rect x="666" y="280" width="106" height="46" fill="rgb(139,179,195)"/>
+<text x="719" y="309" text-anchor="middle" fill="#102738">43.4%</text>
+<rect x="666" y="332" width="106" height="46" fill="rgb(86,144,165)"/>
+<text x="719" y="361" text-anchor="middle" fill="white">66.7%</text>
+<rect x="666" y="384" width="106" height="46" fill="rgb(138,179,194)"/>
+<text x="719" y="413" text-anchor="middle" fill="#102738">43.7%</text>
+<rect x="666" y="436" width="106" height="46" fill="rgb(96,151,171)"/>
+<text x="719" y="465" text-anchor="middle" fill="white">62.5%</text>
+<rect x="666" y="488" width="106" height="46" fill="rgb(88,145,166)"/>
+<text x="719" y="517" text-anchor="middle" fill="white">66.2%</text>
+<rect x="666" y="540" width="106" height="46" fill="rgb(152,188,202)"/>
+<text x="719" y="569" text-anchor="middle" fill="#102738">37.7%</text>
+<text x="831" y="108" text-anchor="middle" font-size="14">4 SM · #2</text>
+<rect x="778" y="124" width="106" height="46" fill="rgb(32,108,135)"/>
+<text x="831" y="153" text-anchor="middle" fill="white">91.0%</text>
+<rect x="778" y="176" width="106" height="46" fill="rgb(237,245,250)"/>
+<text x="831" y="205" text-anchor="middle" fill="#102738">0.0%</text>
+<rect x="778" y="228" width="106" height="46" fill="rgb(210,227,234)"/>
+<text x="831" y="257" text-anchor="middle" fill="#102738">12.0%</text>
+<rect x="778" y="280" width="106" height="46" fill="rgb(134,176,192)"/>
+<text x="831" y="309" text-anchor="middle" fill="#102738">45.6%</text>
+<rect x="778" y="332" width="106" height="46" fill="rgb(66,131,154)"/>
+<text x="831" y="361" text-anchor="middle" fill="white">75.9%</text>
+<rect x="778" y="384" width="106" height="46" fill="rgb(138,179,194)"/>
+<text x="831" y="413" text-anchor="middle" fill="#102738">43.7%</text>
+<rect x="778" y="436" width="106" height="46" fill="rgb(95,150,170)"/>
+<text x="831" y="465" text-anchor="middle" fill="white">63.1%</text>
+<rect x="778" y="488" width="106" height="46" fill="rgb(98,152,172)"/>
+<text x="831" y="517" text-anchor="middle" fill="white">61.8%</text>
+<rect x="778" y="540" width="106" height="46" fill="rgb(152,188,202)"/>
+<text x="831" y="569" text-anchor="middle" fill="#102738">37.6%</text>
+<text x="943" y="108" text-anchor="middle" font-size="14">4 SM · #3</text>
+<rect x="890" y="124" width="106" height="46" fill="rgb(27,105,132)"/>
+<text x="943" y="153" text-anchor="middle" fill="white">93.3%</text>
+<rect x="890" y="176" width="106" height="46" fill="rgb(237,245,250)"/>
+<text x="943" y="205" text-anchor="middle" fill="#102738">0.0%</text>
+<rect x="890" y="228" width="106" height="46" fill="rgb(210,227,234)"/>
+<text x="943" y="257" text-anchor="middle" fill="#102738">12.0%</text>
+<rect x="890" y="280" width="106" height="46" fill="rgb(135,177,193)"/>
+<text x="943" y="309" text-anchor="middle" fill="#102738">44.9%</text>
+<rect x="890" y="332" width="106" height="46" fill="rgb(77,138,160)"/>
+<text x="943" y="361" text-anchor="middle" fill="white">71.1%</text>
+<rect x="890" y="384" width="106" height="46" fill="rgb(237,245,250)"/>
+<text x="943" y="413" text-anchor="middle" fill="#102738">0.0%</text>
+<rect x="890" y="436" width="106" height="46" fill="rgb(98,152,172)"/>
+<text x="943" y="465" text-anchor="middle" fill="white">61.4%</text>
+<rect x="890" y="488" width="106" height="46" fill="rgb(85,143,164)"/>
+<text x="943" y="517" text-anchor="middle" fill="white">67.5%</text>
+<rect x="890" y="540" width="106" height="46" fill="rgb(150,187,201)"/>
+<text x="943" y="569" text-anchor="middle" fill="#102738">38.5%</text>
+</svg>

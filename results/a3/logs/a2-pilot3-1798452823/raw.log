@@ -1,0 +1,26 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+/workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+841e0456fec47b14e60dbb2587bf50fdaceeeee4db1049743c6826991942fb8b  /workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[100%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[100%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m4.198s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m1[0m, spent [1m4.200s[0m
+Collected 1 cases: /workspace/results/a3/pilot/result.json

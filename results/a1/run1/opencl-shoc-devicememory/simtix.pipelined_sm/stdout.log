@@ -1,0 +1,179 @@
+08:49:15.477  I  [         0 ns]  Loaded 89 modules in 3.221 ms
+[38;5;232m■ ■ [0m[38;5;22m■  [0m[1;37mDRAMSys 5.6.0, Copyright (c) 2026[0m
+[38;5;232m■ [0m[38;5;22m■ [0m[38;5;28m■  [0mRPTU Kaiserslautern-Landau,
+[38;5;22m■ [0m[38;5;28m■ [0m[38;5;82m■  [0mFraunhofer IESE
+===========================================================================
+Memory Configuration:
+
+ Memory type:           LPDDR4
+ Memory size in bytes:  2147483648
+ Channels:              1
+ Ranks per channel:     1
+ Banks per rank:        8
+ Rows per bank:         131072
+ Columns per row:       1024
+ Device width in bits:  16
+ Device size in bits:   17179869184
+ Device size in bytes:  2147483648
+ Devices per rank:      1
+
+Chose device: name='Formosa Open RISC-V ML-Oriented SIMT Architecture' index=0 id=0x59fe53a8a160
+MBB5 is mark reconv
+MBB2 is mark reconv
+Test Passed
+Test Passed
+Test Passed
+MBB5 is mark reconv
+MBB2 is mark reconv
+Test Passed
+Test Passed
+Test Passed
+Test Passed
+MBB158 is mark reconv
+MBB160 is mark reconv
+MBB93 is mark reconv
+MBB162 is mark reconv
+MBB144 is mark reconv
+MBB156 is mark reconv
+MBB182 is mark reconv
+MBB172 is mark reconv
+MBB136 is mark reconv
+MBB138 is mark reconv
+MBB174 is mark reconv
+MBB164 is mark reconv
+MBB146 is mark reconv
+MBB140 is mark reconv
+MBB176 is mark reconv
+MBB166 is mark reconv
+MBB148 is mark reconv
+MBB142 is mark reconv
+MBB178 is mark reconv
+MBB168 is mark reconv
+MBB150 is mark reconv
+MBB180 is mark reconv
+MBB170 is mark reconv
+MBB96 is mark reconv
+MBB152 is mark reconv
+MBB154 is mark reconv
+MBB182 is mark reconv
+MBB174 is mark reconv
+MBB180 is mark reconv
+MBB172 is mark reconv
+MBB178 is mark reconv
+MBB170 is mark reconv
+MBB176 is mark reconv
+MBB168 is mark reconv
+MBB166 is mark reconv
+MBB164 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB93 is mark reconv
+MBB158 is mark reconv
+MBB136 is mark reconv
+MBB96 is mark reconv
+MBB146 is mark reconv
+MBB138 is mark reconv
+MBB148 is mark reconv
+MBB140 is mark reconv
+MBB150 is mark reconv
+MBB142 is mark reconv
+MBB152 is mark reconv
+MBB144 is mark reconv
+MBB154 is mark reconv
+MBB156 is mark reconv
+MBB182 is mark reconv
+MBB176 is mark reconv
+MBB166 is mark reconv
+MBB174 is mark reconv
+MBB164 is mark reconv
+MBB172 is mark reconv
+MBB162 is mark reconv
+MBB160 is mark reconv
+MBB93 is mark reconv
+MBB178 is mark reconv
+MBB168 is mark reconv
+MBB138 is mark reconv
+MBB180 is mark reconv
+MBB170 is mark reconv
+MBB140 is mark reconv
+MBB142 is mark reconv
+MBB148 is mark reconv
+MBB156 is mark reconv
+MBB152 is mark reconv
+MBB144 is mark reconv
+MBB158 is mark reconv
+MBB96 is mark reconv
+MBB136 is mark reconv
+MBB150 is mark reconv
+MBB146 is mark reconv
+MBB154 is mark reconv
+
+
+Now testing image memory.
+Benchmarking Image Memory, Test: 1 / 2
+Test Passed
+Test Passed
+Test Passed
+Benchmarking Image Memory, Test: 2 / 2
+Test Passed
+Test Passed
+Test Passed
+test	atts	units	median	mean	stddev	min	max	trial0	
+TextureRepeatedCacheHit	    16kB	GB/sec	8.37295e-05	8.37295e-05	0	8.37295e-05	8.37295e-05	8.37295e-05	
+TextureRepeatedCacheHit	    64kB	GB/sec	0.000103348	0.000103348	0	0.000103348	0.000103348	0.000103348	
+TextureRepeatedLinearAccess	    16kB	GB/sec	6.18609e-05	6.18609e-05	0	6.18609e-05	6.18609e-05	6.18609e-05	
+TextureRepeatedLinearAccess	    64kB	GB/sec	0.000110517	0.000110517	0	0.000110517	0.000110517	0.000110517	
+TextureRepeatedRandomAccess	    16kB	GB/sec	7.80601e-05	7.80601e-05	0	7.80601e-05	7.80601e-05	7.80601e-05	
+TextureRepeatedRandomAccess	    64kB	GB/sec	8.06808e-05	8.06808e-05	0	8.06808e-05	8.06808e-05	8.06808e-05	
+readConstantMemoryCoalesced	GrpSize:032	GB/s	0.000198982	0.000198982	0	0.000198982	0.000198982	0.000198982	
+readGlobalMemoryCoalesced	GrpSize:032	GB/s	0.000190964	0.000190964	0	0.000190964	0.000190964	0.000190964	
+readGlobalMemoryUnit	GrpSize:032	GB/s	0.000175756	0.000175756	0	0.000175756	0.000175756	0.000175756	
+readLocalMemory	GrpSize:032	GB/s	7.52404e-05	7.52404e-05	0	7.52404e-05	7.52404e-05	7.52404e-05	
+writeGlobalMemoryCoalesced	GrpSize:032	GB/s	0.000206856	0.000206856	0	0.000206856	0.000206856	0.000206856	
+writeGlobalMemoryUnit	GrpSize:032	GB/s	0.000157769	0.000157769	0	0.000157769	0.000157769	0.000157769	
+writeLocalMemory	GrpSize:032	GB/s	0.000198911	0.000198911	0	0.000198911	0.000198911	0.000198911	
+
+Note: Any results marked with (*) had missing values.
+      This can occur on systems with a mixture of
+      device types or architectural capabilities.
+===========================================================================
+Address Mapping:
+
+ By 0000000000000000000000000000000000000000000000000000000000000001
+ Co 0000000000000000000000000000000000000000000000000000000000000010
+ Co 0000000000000000000000000000000000000000000000000000000000000100
+ Co 0000000000000000000000000000000000000000000000000000000000001000
+ Co 0000000000000000000000000000000000000000000000000000000000010000
+ Co 0000000000000000000000000000000000000000000000000000000000100000
+ Co 0000000000000000000000000000000000000000000000000000000001000000
+ Co 0000000000000000000000000000000000000000000000000000000010000000
+ Co 0000000000000000000000000000000000000000000000000000000100000000
+ Co 0000000000000000000000000000000000000000000000000000001000000000
+ Co 0000000000000000000000000000000000000000000000000000010000000000
+ Ro 0000000000000000000000000000000000000000000000000100000000000000
+ Ro 0000000000000000000000000000000000000000000000001000000000000000
+ Ro 0000000000000000000000000000000000000000000000010000000000000000
+ Ro 0000000000000000000000000000000000000000000000100000000000000000
+ Ro 0000000000000000000000000000000000000000000001000000000000000000
+ Ro 0000000000000000000000000000000000000000000010000000000000000000
+ Ro 0000000000000000000000000000000000000000000100000000000000000000
+ Ro 0000000000000000000000000000000000000000001000000000000000000000
+ Ro 0000000000000000000000000000000000000000010000000000000000000000
+ Ro 0000000000000000000000000000000000000000100000000000000000000000
+ Ro 0000000000000000000000000000000000000001000000000000000000000000
+ Ro 0000000000000000000000000000000000000010000000000000000000000000
+ Ro 0000000000000000000000000000000000000100000000000000000000000000
+ Ro 0000000000000000000000000000000000001000000000000000000000000000
+ Ro 0000000000000000000000000000000000010000000000000000000000000000
+ Ro 0000000000000000000000000000000000100000000000000000000000000000
+ Ro 0000000000000000000000000000000001000000000000000000000000000000
+ Ba 0000000000000000000000000000000000000000000000000000100000000000
+ Ba 0000000000000000000000000000000000000000000000000001000000000000
+ Ba 0000000000000000000000000000000000000000000000000010000000000000
+===========================================================================
+Starting scheduler...
+08:49:45.689  I  [   7522937 ns]  [/OSCI/SystemC] Simulation stopped by user.
+08:49:45.689  I  [   7522937 ns]  Writing stats to /workspace/results/a1/run1/opencl-shoc-devicememory/simtix.pipelined_sm/stats.toml
+Running OpenCL program: /workspace/build-opencl/bin/opencl-shoc-devicememory --memory-kib 64 --memory-repeats 2 --memory-work-items 256 --memory-group-size 32 --passes 1 --quiet
+OpenCL program exited with status: 0
+SHOC devicememory: validation passed

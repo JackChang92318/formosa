@@ -1,0 +1,5 @@
+2026-12-28T17:20:47+08:00
+python3 results/a1/compare.py results/a1/run1 results/a1/run2
+84 paired cases, 16632 run1 numeric entries, 0 differences
+exit=0
+2026-12-28T17:20:48+08:00

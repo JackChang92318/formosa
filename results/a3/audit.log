@@ -1,0 +1,4 @@
+1 SM | verified 9 cases | geometric mean 1.0 min 1.0 max 1.0 slower 0
+2 SM | verified 9 cases | geometric mean 1.0816714497683353 min 0.7487489163253714 max 1.8809157582647853 slower 4
+4 SM | verified 9 cases | geometric mean 1.1885799431179427 min 0.8837196016072822 max 2.3782721617105236 slower 2
+Verified 27 rows, two CSV key sets, launch windows, aggregations, six SVGs and input identities.

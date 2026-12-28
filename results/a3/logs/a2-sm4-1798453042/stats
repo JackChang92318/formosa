@@ -1,0 +1,26 @@
+2026-12-28T18:17:22+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1639821312  3272044544    78434304  3794653184  6689710080
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5167988736 1020940832768   1% /
+cpu  679398 0 137964 7292272 10044 0 136913 0 0 0
+Error response from daemon: No such container: a2-sm4-1798453042
+2026-12-28T18:18:07+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1698193408  3211632640    78917632  3797671936  6631337984
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5168795648 1020940025856   1% /
+cpu  683308 0 138723 7323343 10065 0 138271 0 0 0
+CONTAINER ID   NAME                CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O    PIDS
+958ef47aebd8   a2-sm4-1798453042   102.87%   103.3MiB / 7.757GiB   1.30%     0B / 0B   0B / 176kB   16
+2026-12-28T18:18:53+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1693569024  3213225984    79007744  3800915968  6635962368
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5170221056 1020938600448   1% /
+cpu  686830 0 139761 7355156 10073 0 139741 0 0 0
+CONTAINER ID   NAME                CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O    PIDS
+958ef47aebd8   a2-sm4-1798453042   104.03%   140.2MiB / 7.757GiB   1.77%     0B / 0B   0B / 815kB   16

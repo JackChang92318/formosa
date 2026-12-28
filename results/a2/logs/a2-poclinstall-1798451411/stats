@@ -1,0 +1,35 @@
+2026-12-28T17:50:11+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1730191360  3617771520    78434304  3351007232  6599340032
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5051846656 1021056974848   1% /
+cpu  560876 0 114245 6138064 8828 0 114627 0 0 0
+Error response from daemon: No such container: a2-poclinstall-1798451411
+2026-12-28T17:50:56+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2052780032  3254521856    78544896  3392860160  6276751360
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5088169984 1021020651520   1% /
+cpu  569168 0 115189 6164894 8843 0 115305 0 0 0
+CONTAINER ID   NAME                        CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O         PIDS
+3e7f6f476b2d   a2-poclinstall-1798451411   200.05%   670.2MiB / 7.757GiB   8.44%     0B / 0B   3.51MB / 5.25MB   8
+2026-12-28T17:51:42+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2953211904  2342948864    78585856  3404140544  5376319488
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5097824256 1021010997248   1% /
+cpu  577953 0 115835 6192315 8849 0 115998 0 0 0
+CONTAINER ID   NAME                        CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O         PIDS
+3e7f6f476b2d   a2-poclinstall-1798451411   199.00%   1.394GiB / 7.757GiB   17.97%    0B / 0B   4.45MB / 39.3MB   8
+2026-12-28T17:52:28+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  2013581312  3270029312    78585856  3417395200  6315950080
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5107716096 1021001105408   1% /
+cpu  587963 0 116997 6217985 8854 0 116802 0 0 0
+CONTAINER ID   NAME                        CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O        PIDS
+3e7f6f476b2d   a2-poclinstall-1798451411   199.30%   112.9MiB / 7.757GiB   1.42%     0B / 0B   5.9MB / 50.7MB   8

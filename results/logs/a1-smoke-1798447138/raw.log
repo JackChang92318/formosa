@@ -1,0 +1,30 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+
+build cache stats:
+cache directory: build-opencl/.build_cache
+cache hit rate: 0%
+cache hit: 0
+cache hit total time: 0.000s
+cache miss: 0
+cache miss total time: 0.000s
+new cached files: 0
+remote cache hit: 0
+remote new cached files: 0
+preprocess failed: 0
+compile fallback count: 0
+compile total time: 0.000s
+
+running tests ...
+[0m[38;5;2;1m[100%]:[0m [2mrunning.test opencl-smoke-kernel_args/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[100%]:[0m [2mopencl-smoke-kernel_args/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m2.388s[0m
+stdout: build-opencl/.gens/opencl-smoke-kernel_args/tests/opencl-smoke-kernel_args/simtix.pipelined_sm.stdout.log
+stderr: build-opencl/.gens/opencl-smoke-kernel_args/tests/opencl-smoke-kernel_args/simtix.pipelined_sm.stderr.log
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m1[0m, spent [1m2.427s[0m

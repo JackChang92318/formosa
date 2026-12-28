@@ -1,0 +1,169 @@
+09:04:37.474  I  [         0 ns]  Loaded 89 modules in 3.408 ms
+[38;5;232m■ ■ [0m[38;5;22m■  [0m[1;37mDRAMSys 5.6.0, Copyright (c) 2026[0m
+[38;5;232m■ [0m[38;5;22m■ [0m[38;5;28m■  [0mRPTU Kaiserslautern-Landau,
+[38;5;22m■ [0m[38;5;28m■ [0m[38;5;82m■  [0mFraunhofer IESE
+===========================================================================
+Memory Configuration:
+
+ Memory type:           LPDDR4
+ Memory size in bytes:  2147483648
+ Channels:              1
+ Ranks per channel:     1
+ Banks per rank:        8
+ Rows per bank:         131072
+ Columns per row:       1024
+ Device width in bits:  16
+ Device size in bits:   17179869184
+ Device size in bytes:  2147483648
+ Devices per rank:      1
+
+Number of Platforms found: 1
+  Number of Devices found for Platform 0: 1
+Chose Device Type: GPU
+Number of Platforms found: 1
+  Number of Devices found for Platform 0: 1
+Chose Device Type: GPU
+MBB3 is mark reconv
+MBB4 is mark reconv
+MBB16 is mark reconv
+MBB10 is mark reconv
+MBB18 is mark reconv
+MBB12 is mark reconv
+MBB14 is mark reconv
+MBB21 is mark reconv
+MBB4 is mark reconv
+MBB23 is mark reconv
+MBB2 is mark reconv
+MBB10 is mark reconv
+MBB8 is mark reconv
+MBB4 is mark reconv
+MBB2 is mark reconv
+
+MBB20 is mark reconv
+MBB16 is mark reconv
+MBB18 is mark reconv
+MBB9 is mark reconv
+MBB11 is mark reconv
+MBB4 is mark reconv
+MBB2 is mark reconv
+MBB4 is mark reconv
+MBB4 is mark reconv
+MBB7 is mark reconv
+MBB5 is mark reconv
+MBB3 is mark reconv
+MBB16 is mark reconv
+MBB18 is mark reconv
+MBB9 is mark reconv
+MBB11 is mark reconv
+MBB4 is mark reconv
+MBB20 is mark reconv
+MBB2 is mark reconv
+MBB4 is mark reconv
+MBB4 is mark reconv
+MBB7 is mark reconv
+MBB5 is mark reconv
+MBB3 is mark reconv
+MBB20 is mark reconv
+MBB16 is mark reconv
+MBB18 is mark reconv
+MBB11 is mark reconv
+MBB4 is mark reconv
+MBB9 is mark reconv
+MBB2 is mark reconv
+MBB4 is mark reconv
+MBB4 is mark reconv
+MBB7 is mark reconv
+MBB5 is mark reconv
+MBB3 is mark reconv
+MBB16 is mark reconv
+MBB18 is mark reconv
+MBB9 is mark reconv
+MBB11 is mark reconv
+MBB4 is mark reconv
+MBB20 is mark reconv
+MBB2 is mark reconv
+MBB4 is mark reconv
+MBB4 is mark reconv
+MBB7 is mark reconv
+MBB5 is mark reconv
+MBB3 is mark reconv
+
+Reading parameters
+  Number of samples = 32
+  Total amount of GPU memory: 2147483648 bytes
+  Grid Size = 8x8x4
+  Input Matrix Size = 8x8x4
+  Recon Matrix Size = 8x8x4
+  Kernel Width = 3.000000
+  KMax = 1.00 1.00 1.00
+  Oversampling = 2.000000
+  GPU Binsize = 128
+  Use LUT = No
+Reading input data from files
+Running gold version
+Running OpenCL version
+
+IO        : 0.000440
+Kernel    : 6.781172
+Copy      : 0.065365
+Driver    : 7.263730
+Compute   : 0.000001
+CPU/Kernel Overlap: 6.781172
+Timer Wall Time: 8.393349
+===========================================================================
+Address Mapping:
+
+ By 0000000000000000000000000000000000000000000000000000000000000001
+ Co 0000000000000000000000000000000000000000000000000000000000000010
+ Co 0000000000000000000000000000000000000000000000000000000000000100
+ Co 0000000000000000000000000000000000000000000000000000000000001000
+ Co 0000000000000000000000000000000000000000000000000000000000010000
+ Co 0000000000000000000000000000000000000000000000000000000000100000
+ Co 0000000000000000000000000000000000000000000000000000000001000000
+ Co 0000000000000000000000000000000000000000000000000000000010000000
+ Co 0000000000000000000000000000000000000000000000000000000100000000
+ Co 0000000000000000000000000000000000000000000000000000001000000000
+ Co 0000000000000000000000000000000000000000000000000000010000000000
+ Ro 0000000000000000000000000000000000000000000000000100000000000000
+ Ro 0000000000000000000000000000000000000000000000001000000000000000
+ Ro 0000000000000000000000000000000000000000000000010000000000000000
+ Ro 0000000000000000000000000000000000000000000000100000000000000000
+ Ro 0000000000000000000000000000000000000000000001000000000000000000
+ Ro 0000000000000000000000000000000000000000000010000000000000000000
+ Ro 0000000000000000000000000000000000000000000100000000000000000000
+ Ro 0000000000000000000000000000000000000000001000000000000000000000
+ Ro 0000000000000000000000000000000000000000010000000000000000000000
+ Ro 0000000000000000000000000000000000000000100000000000000000000000
+ Ro 0000000000000000000000000000000000000001000000000000000000000000
+ Ro 0000000000000000000000000000000000000010000000000000000000000000
+ Ro 0000000000000000000000000000000000000100000000000000000000000000
+ Ro 0000000000000000000000000000000000001000000000000000000000000000
+ Ro 0000000000000000000000000000000000010000000000000000000000000000
+ Ro 0000000000000000000000000000000000100000000000000000000000000000
+ Ro 0000000000000000000000000000000001000000000000000000000000000000
+ Ba 0000000000000000000000000000000000000000000000000000100000000000
+ Ba 0000000000000000000000000000000000000000000000000001000000000000
+ Ba 0000000000000000000000000000000000000000000000000010000000000000
+===========================================================================
+Starting scheduler...
+09:04:45.930  I  [   3903397 ns]  [/OSCI/SystemC] Simulation stopped by user.
+09:04:45.930  I  [   3903397 ns]  Writing stats to /workspace/results/a1/run2/opencl-parboil-mri-gridding/simtix.pipelined_sm/stats.toml
+Running OpenCL program: /workspace/build-opencl/bin/opencl-parboil-mri-gridding -o result.dat -i /workspace/build-opencl/testing-data/parboil/inputs/mri-gridding.uks 128
+OpenCL program exited with status: 0
+
+Reading parameters
+  Number of samples = 32
+  Grid Size = 8x8x4
+  Input Matrix Size = 8x8x4
+  Recon Matrix Size = 8x8x4
+  Kernel Width = 3.000000
+  KMax = 1.00 1.00 1.00
+  Oversampling = 2.000000
+  GPU Binsize = 128
+  Use LUT = No
+Reading input data from files
+
+IO        : 0.000024
+Compute   : 0.000007
+Timer Wall Time: 0.000065
+Parboil mri-gridding: complete output matches upstream CPU reference

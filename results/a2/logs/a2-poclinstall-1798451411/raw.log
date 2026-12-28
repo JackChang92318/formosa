@@ -1,0 +1,1056 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+[1/774] Generating cpu_riscv -bit wrapper for formosa to /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/spir_wrapper_128bit.ll
+[2/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/abs.cl.bc
+[3/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/abs_diff.cl.bc
+[4/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/acos.cl.bc
+[5/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/acospi.cl.bc
+[6/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/add_sat.cl.bc
+[7/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/all.cl.bc
+[8/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/any.cl.bc
+[9/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/as_type.cl.bc
+[10/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/asin.cl.bc
+[11/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/asinpi.cl.bc
+[12/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/async_work_group_copy.cl.bc
+[13/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/async_work_group_strided_copy.cl.bc
+[14/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/atan.cl.bc
+[15/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/atan2.cl.bc
+[16/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/atan2pi.cl.bc
+[17/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/atanpi.cl.bc
+[18/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/atomics.cl.bc
+[19/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/barrier.cl.bc
+[20/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/bitselect.cl.bc
+[21/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/cbrt.cl.bc
+[22/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/ceil.cl.bc
+[23/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/clamp.cl.bc
+[24/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/clamp_int.cl.bc
+[25/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/clz.cl.bc
+[26/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/copysign.cl.bc
+[27/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/cos.cl.bc
+[28/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/cosh.cl.bc
+[29/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/cospi.cl.bc
+[30/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/cross.cl.bc
+[31/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/ctz.cl.bc
+[32/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/degrees.cl.bc
+[33/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/distance.cl.bc
+[34/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/convert_type.cl.bc
+[35/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/divide.cl.bc
+[36/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/dot.cl.bc
+[37/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/erfD.cl.bc
+[38/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/erfF.cl.bc
+[39/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/erfcF.cl.bc
+[40/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/erfcD.cl.bc
+[41/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/exp10.cl.bc
+[42/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/exp.cl.bc
+[43/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/expm1.cl.bc
+[44/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/exp2.cl.bc
+[45/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fabs.cl.bc
+[46/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fast_distance.cl.bc
+[47/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fast_normalize.cl.bc
+[48/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fast_length.cl.bc
+[49/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/floor.cl.bc
+[50/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fdim.cl.bc
+[51/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fma.cl.bc
+[52/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fmax.cl.bc
+[53/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fmax_common.cl.bc
+[54/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fmin.cl.bc
+[55/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fmin_common.cl.bc
+[56/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fmod.cl.bc
+[57/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/frexp.cl.bc
+[58/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/fract.cl.bc
+[59/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_global_id.cl.bc
+[60/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_global_offset.cl.bc
+[61/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_global_size.cl.bc
+[62/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_group_id.cl.bc
+[63/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_image_array_size.cl.bc
+[64/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_image_channel_data_type.cl.bc
+[65/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_image_channel_order.cl.bc
+[66/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_image_depth.cl.bc
+[67/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_image_dim.cl.bc
+[68/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_image_height.cl.bc
+[69/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_image_width.cl.bc
+[70/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_linear_id.cl.bc
+[71/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_local_id.cl.bc
+[72/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_local_size.cl.bc
+[73/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_num_groups.cl.bc
+[74/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/get_work_dim.cl.bc
+[75/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/hadd.cl.bc
+[76/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_cos.cl.bc
+[77/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_divide.cl.bc
+[78/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_exp.cl.bc
+[79/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_exp10.cl.bc
+[80/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_exp2.cl.bc
+[81/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_log.cl.bc
+[82/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_log10.cl.bc
+[83/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_log2.cl.bc
+[84/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_powr.cl.bc
+[85/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_recip.cl.bc
+[86/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_rsqrt.cl.bc
+[87/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_sin.cl.bc
+[88/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_sqrt.cl.bc
+[89/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/half_tan.cl.bc
+[90/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/hypot.cl.bc
+[91/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/ilogb.cl.bc
+[92/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isequal.cl.bc
+[93/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isfinite.cl.bc
+[94/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isgreater.cl.bc
+[95/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isgreaterequal.cl.bc
+[96/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isinf.cl.bc
+[97/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isless.cl.bc
+[98/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/islessequal.cl.bc
+[99/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/islessgreater.cl.bc
+[100/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isnan.cl.bc
+[101/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isnormal.cl.bc
+[102/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isnotequal.cl.bc
+[103/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isordered.cl.bc
+[104/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/isunordered.cl.bc
+[105/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/kernel_clock.cl.bc
+[106/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/ldexp.cl.bc
+[107/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/length.cl.bc
+[108/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/lgamma.cl.bc
+[109/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/lgamma_r.cl.bc
+[110/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/libclc.cl.bc
+In file included from /workspace/.a1-cache/pocl-source/lib/kernel/formosa/libclc.cl:84:
+/workspace/.a1-cache/pocl-source/lib/kernel/formosa/../libclc/log1p_fp64.cl:51:69: warning: operator '?:' has lower precedence than '|'; '|' will be evaluated first [-Wbitwise-conditional-parentheses]
+   51 |     f2 = (xexp <= (itype)-2) | (xexp >= (itype)(MANTLENGTH_DP64+8)) ? f2temp : f2;
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+/workspace/.a1-cache/pocl-source/lib/kernel/formosa/../libclc/log1p_fp64.cl:51:69: note: place parentheses around the '|' expression to silence this warning
+   51 |     f2 = (xexp <= (itype)-2) | (xexp >= (itype)(MANTLENGTH_DP64+8)) ? f2temp : f2;
+      |                                                                     ^
+      |          (                                                         )
+/workspace/.a1-cache/pocl-source/lib/kernel/formosa/../libclc/log1p_fp64.cl:51:69: note: place parentheses around the '?:' expression to evaluate it first
+   51 |     f2 = (xexp <= (itype)-2) | (xexp >= (itype)(MANTLENGTH_DP64+8)) ? f2temp : f2;
+      |                                                                     ^            
+      |                                (                                                 )
+/workspace/.a1-cache/pocl-source/lib/kernel/formosa/../libclc/log1p_fp64.cl:96:57: warning: operator '?:' has lower precedence than '|'; '|' will be evaluated first [-Wbitwise-conditional-parentheses]
+   96 |     result2 = (x < log1p_thresh1) | (x > log1p_thresh2) ? result1 : result2;
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+/workspace/.a1-cache/pocl-source/lib/kernel/formosa/../libclc/log1p_fp64.cl:96:57: note: place parentheses around the '|' expression to silence this warning
+   96 |     result2 = (x < log1p_thresh1) | (x > log1p_thresh2) ? result1 : result2;
+      |                                                         ^
+      |               (                                        )
+/workspace/.a1-cache/pocl-source/lib/kernel/formosa/../libclc/log1p_fp64.cl:96:57: note: place parentheses around the '?:' expression to evaluate it first
+   96 |     result2 = (x < log1p_thresh1) | (x > log1p_thresh2) ? result1 : result2;
+      |                                                         ^                  
+      |                                     (                                      )
+2 warnings generated.
+[111/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/log.cl.bc
+[112/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/log10.cl.bc
+[113/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/log2.cl.bc
+[114/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/logb.cl.bc
+[115/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/mad.cl.bc
+[116/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/mad24.cl.bc
+[117/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/mad_hi.cl.bc
+[118/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/mad_sat.cl.bc
+[119/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/max.cl.bc
+[120/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/max_i.cl.bc
+[121/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/maxmag.cl.bc
+[122/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/min.cl.bc
+[123/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/min_i.cl.bc
+[124/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/minmag.cl.bc
+[125/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/mix.cl.bc
+[126/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/modf.cl.bc
+[127/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/mul24.cl.bc
+[128/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/mul_hi.cl.bc
+[129/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/nan.cl.bc
+[130/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_cos.cl.bc
+[131/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_divide.cl.bc
+[132/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_exp.cl.bc
+[133/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_exp10.cl.bc
+[134/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_exp2.cl.bc
+[135/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_log.cl.bc
+[136/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_log10.cl.bc
+[137/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_log2.cl.bc
+[138/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_powr.cl.bc
+[139/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_recip.cl.bc
+[140/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_rsqrt.cl.bc
+[141/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_sin.cl.bc
+[142/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_sqrt.cl.bc
+[143/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/native_tan.cl.bc
+[144/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/nextafter.cl.bc
+[145/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/normalize.cl.bc
+[146/774] Building C to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/pocl_run_all_wgs.c.bc
+[147/774] Building C to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/pocl_spawn_wg.c.bc
+[148/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/popcount.cl.bc
+[149/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/pow.cl.bc
+[150/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/pown.cl.bc
+[151/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/powr.cl.bc
+[152/774] Building C to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/printf_alloc.c.bc
+[153/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/prefetch.cl.bc
+[154/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/radians.cl.bc
+[155/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/read_image.cl.bc
+[156/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/recip.cl.bc
+[157/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/remainder.cl.bc
+[158/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/remquo.cl.bc
+[159/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/rhadd.cl.bc
+[160/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/rint.cl.bc
+[161/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/rootn.cl.bc
+[162/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/rotate.cl.bc
+[163/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/round.cl.bc
+[164/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/rsqrt.cl.bc
+[165/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/select.cl.bc
+[166/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/shuffle.cl.bc
+[167/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/sign.cl.bc
+[168/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/signbit.cl.bc
+[169/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/sin.cl.bc
+[170/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/sinh.cl.bc
+[171/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/sincos.cl.bc
+[172/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/sinpi.cl.bc
+[173/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/smoothstep.cl.bc
+[174/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/sqrt.cl.bc
+[175/774] Building LL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/spir_wrapper_128bit.ll.bc
+[176/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/step.cl.bc
+[177/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/sub_sat.cl.bc
+[178/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/subgroup_function.cl.bc
+[179/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/svm_atomics.cl.bc
+[180/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/svm_atomics_impl.cl.bc
+[181/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/tan.cl.bc
+[182/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/tanh.cl.bc
+[183/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/tanpi.cl.bc
+[184/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/tgamma.cl.bc
+[185/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/trunc.cl.bc
+[186/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/upsample.cl.bc
+[187/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/vload_half.cl.bc
+[188/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/vload.cl.bc
+[189/774] Building C to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/vload_store_half_f16c.c.bc
+[190/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/vstore.cl.bc
+[191/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/vstore_half.cl.bc
+[192/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/vtables_fp32.cl.bc
+[193/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/vtables_fp64.cl.bc
+[194/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/wait_group_events.cl.bc
+[195/774] Building CL to LLVM bitcode /workspace/.a1-cache/pocl-build/lib/kernel/formosa/formosa/write_image.cl.bc
+[196/774] Linking part of builtins library
+[197/774] Linking part of builtins library
+[198/774] Linking part of builtins library
+[199/774] Linking part of builtins library
+[200/774] Linking part of builtins library
+[201/774] Linking final bitcode library: /workspace/.a1-cache/pocl-build/lib/kernel/formosa/kernel-riscv64-formosa.bc
+[202/774] Generating SHA1 of all kernel libs...
+-- Renaming /workspace/.a1-cache/pocl-build/kernellib_hash.h.new to /workspace/.a1-cache/pocl-build/kernellib_hash.h
+[203/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/AllocasToEntry.cc.o
+[204/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/AutomaticLocals.cc.o
+[205/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/BarrierTailReplication.cc.o
+[206/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/CanonicalizeBarriers.cc.o
+[207/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/EmitPrintf.cc.o
+[208/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/DebugHelpers.cc.o
+[209/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/Flatten.cc.o
+[210/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/FlattenGlobals.cc.o
+[211/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/HandleSamplerInitialization.cc.o
+[212/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/FlattenBarrierSubs.cc.o
+[213/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/ImplicitConditionalBarriers.cc.o
+[214/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/ImplicitLoopBarriers.cc.o
+[215/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/IsolateRegions.cc.o
+[216/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/InlineKernels.cc.o
+[217/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/Kernel.cc.o
+[218/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/linker.cpp.o
+[219/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/LoopBarriers.cc.o
+[220/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/LLVMUtils.cc.o
+[221/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/MinLegalVecSize.cc.o
+[222/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/OptimizeWorkItemGVars.cc.o
+[223/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/PHIsToAllocas.cc.o
+[224/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/ParallelRegion.cc.o
+[225/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/ProgramScopeVariables.cc.o
+[226/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/RemoveBarrierCalls.cc.o
+[227/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/SanitizeUBofDivRem.cc.o
+[228/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/SubCFGFormation.cc.o
+[229/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/UnreachablesToReturns.cc.o
+[230/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/VariableUniformityAnalysis.cc.o
+[231/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/WorkItemAliasAnalysis.cc.o
+[232/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/Workgroup.cc.o
+[233/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/WorkitemHandler.cc.o
+[234/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/WorkitemHandlerChooser.cc.o
+[235/774] Building C object lib/CL/CMakeFiles/pocl_cache.dir/pocl_cache.c.o
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In file included from /nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/stdio.h:970,
+                 from /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:26:
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:93:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_bc_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 11 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_bc_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:101:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 13 or more bytes (assuming 4108) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_spv_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 12 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_spv_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:110:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 14 or more bytes (assuming 4109) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_mlir_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 13 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_mlir_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:120:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 15 or more bytes (assuming 4110) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_kernel_cachedir_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing up to 4095 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+......
+  215 |                       tempstring);
+      |                       ~~~~~~~~~~                           
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_kernel_cachedir_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:214:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 8192) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_kernel_cachedir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing up to 4095 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+......
+  231 |   program_device_dir (kernel_cachedir_path, program, device_i, tempstring);
+      |                                                                ~~~~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_kernel_cachedir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:231:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 8192) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_write_header’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:403:78: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+  403 |   int bytes_written = snprintf (header_path, POCL_MAX_PATHNAME_LENGTH, "%s/%s",
+      |                                                                              ^
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_write_header’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:403:23:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_update_program_last_access’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 14 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_update_program_last_access’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:417:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 16 or more bytes (assuming 4111) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_device_cachedir_exists’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_device_cachedir_exists’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:428:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_read_buildlog’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 10 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_read_buildlog’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:466:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 12 or more bytes (assuming 4107) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_append_to_buildlog’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 10 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_append_to_buildlog’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:487:5:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 12 or more bytes (assuming 4107) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_init_topdir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:703:38: warning: ‘/_UNCACHED’ directive output may be truncated writing 10 bytes into a region of size between 1 and 4096 [-Wformat-truncation=]
+  703 |                                   "%s/_UNCACHED", cache_topdir);
+      |                                      ^~~~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_init_topdir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:702:25:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output between 11 and 4106 bytes into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_init_topdir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:697:38: warning: ‘/tempdir’ directive output may be truncated writing 8 bytes into a region of size between 1 and 4096 [-Wformat-truncation=]
+  697 |                                   "%s/tempdir", cache_topdir);
+      |                                      ^~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_init_topdir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:696:25:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output between 9 and 4104 bytes into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_cleanup_cachedir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_cleanup_cachedir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:780:7:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+[236/774] Building CXX object lib/llvmopencl/CMakeFiles/llvmpasses.dir/WorkitemLoops.cc.o
+[237/774] Building CXX object lib/CL/CMakeFiles/lib_cl_llvm.dir/pocl_llvm_metadata.cc.o
+[238/774] Building CXX object lib/CL/CMakeFiles/lib_cl_llvm.dir/pocl_llvm_utils.cc.o
+[239/774] Building CXX object lib/CL/CMakeFiles/lib_cl_llvm.dir/pocl_llvm_build.cc.o
+[240/774] Building CXX object lib/CL/CMakeFiles/lib_cl_llvm.dir/pocl_llvm_spirv.cc.o
+[241/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateContextFromType.c.o
+[242/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseContext.c.o
+[243/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainContext.c.o
+[244/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetContextInfo.c.o
+[245/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateCommandQueue.c.o
+[246/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateCommandQueueWithProperties.c.o
+[247/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseCommandQueue.c.o
+[248/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainCommandQueue.c.o
+[249/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetCommandQueueInfo.c.o
+[250/774] Building CXX object lib/CL/CMakeFiles/lib_cl_llvm.dir/pocl_llvm_wg.cc.o
+[251/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateBuffer.c.o
+[252/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateSubBuffer.c.o
+[253/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueFillImage.c.o
+[254/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueFillBuffer.c.o
+[255/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueReadBuffer.c.o
+[256/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueReadBufferRect.c.o
+[257/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMapBuffer.c.o
+[258/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueUnmapMemObject.c.o
+[259/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMarkerWithWaitList.c.o
+[260/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueBarrierWithWaitList.c.o
+[261/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseMemObject.c.o
+[262/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainMemObject.c.o
+[263/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetMemObjectDestructorCallback.c.o
+[264/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetMemObjectInfo.c.o
+[265/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateProgramWithSource.c.o
+[266/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateProgramWithIL.c.o
+[267/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateProgramWithBinary.c.o
+[268/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateProgramWithBuiltInKernels.c.o
+[269/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateProgramWithDefinedBuiltInKernels.c.o
+[270/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseProgram.c.o
+[271/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainProgram.c.o
+[272/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clBuildProgram.c.o
+[273/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCompileProgram.c.o
+[274/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clLinkProgram.c.o
+[275/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateKernel.c.o
+[276/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_build.c.o
+[277/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseKernel.c.o
+[278/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainKernel.c.o
+[279/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueNDRangeKernel.c.o
+[280/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetKernelArg.c.o
+[281/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueNativeKernel.c.o
+[282/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateKernelsInProgram.c.o
+[283/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetKernelInfo.c.o
+[284/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetKernelArgInfo.c.o
+[285/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetPlatformIDs.c.o
+[286/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetPlatformInfo.c.o
+[287/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetDeviceAndHostTimer.c.o
+[288/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetDeviceIDs.c.o
+[289/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateContext.c.o
+[290/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetProgramBuildInfo.c.o
+[291/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetDeviceInfo.c.o
+[292/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueWriteBuffer.c.o
+[293/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueCopyBuffer.c.o
+[294/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueWriteBufferRect.c.o
+[295/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueCopyBufferRect.c.o
+[296/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueCopyBufferToImage.c.o
+[297/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueCopyImageToBuffer.c.o
+[298/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMigrateMemObjects.c.o
+[299/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clFinish.c.o
+[300/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clFlush.c.o
+[301/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMarker.c.o
+[302/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueBarrier.c.o
+[303/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetKernelSubGroupInfo.c.o
+[304/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetKernelWorkGroupInfo.c.o
+[305/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetKernelSuggestedLocalWorkSize.c.o
+[306/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetProgramInfo.c.o
+[307/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetEventProfilingInfo.c.o
+[308/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clWaitForEvents.c.o
+[309/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueWaitForEvents.c.o
+[310/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseEvent.c.o
+[311/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainEvent.c.o
+[312/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetEventCallback.c.o
+[313/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetEventInfo.c.o
+[314/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateUserEvent.c.o
+[315/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetUserEventStatus.c.o
+[316/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueTask.c.o
+[317/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateImage2D.c.o
+[318/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateImage.c.o
+[319/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateImage3D.c.o
+[320/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueReadImage.c.o
+[321/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueWriteImage.c.o
+[322/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateSampler.c.o
+[323/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseSampler.c.o
+[324/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainSampler.c.o
+[325/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetSamplerInfo.c.o
+[326/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetMutableCommandInfoKHR.c.o
+[327/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueCopyImage.c.o
+[328/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetHostTimer.c.o
+[329/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMapImage.c.o
+[330/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetImageInfo.c.o
+[331/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateFromGLTexture.c.o
+[332/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateFromGLTexture2D.c.o
+[333/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateFromGLTexture3D.c.o
+[334/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueAcquireGLObjects.c.o
+[335/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueReleaseGLObjects.c.o
+[336/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetGLContextInfoKHR.c.o
+[337/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clUnloadCompiler.c.o
+[338/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetSupportedImageFormats.c.o
+[339/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetExtensionFunctionAddress.c.o
+[340/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clIcdGetPlatformIDsKHR.c.o
+[341/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetExtensionFunctionAddressForPlatform.c.o
+[342/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clIcdSetPlatformDispatchDataKHR.c.o
+[343/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clIcdGetFunctionAddressForPlatformKHR.c.o
+[344/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseDevice.c.o
+[345/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainDevice.c.o
+[346/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clUnloadPlatformCompiler.c.o
+[347/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateSubDevices.c.o
+[348/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetContentSizeBufferPoCL.c.o
+[349/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreatePipe.c.o
+[350/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetPipeInfo.c.o
+[351/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetProgramReleaseCallback.c.o
+[352/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetContextDestructorCallback.c.o
+[353/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetProgramSpecializationConstant.c.o
+[354/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCloneKernel.c.o
+[355/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueSVMMigrateMem.c.o
+[356/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clUpdateMutableCommandsKHR.c.o
+[357/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSVMAlloc.c.o
+[358/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSVMFree.c.o
+[359/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueSVMFree.c.o
+[360/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueSVMMap.c.o
+[361/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueSVMUnmap.c.o
+[362/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueSVMMemcpy.c.o
+[363/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueSVMMemFill.c.o
+[364/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetKernelArgSVMPointer.c.o
+[365/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetKernelExecInfo.c.o
+[366/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetDefaultDeviceCommandQueue.c.o
+[367/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandBarrierWithWaitListKHR.c.o
+[368/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandCopyBufferKHR.c.o
+[369/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandCopyBufferRectKHR.c.o
+[370/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandCopyBufferToImageKHR.c.o
+[371/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandCopyImageKHR.c.o
+[372/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandCopyImageToBufferKHR.c.o
+[373/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandFillBufferKHR.c.o
+[374/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandFillImageKHR.c.o
+[375/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandSVMMemcpyKHR.c.o
+[376/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandSVMMemFillKHR.c.o
+[377/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandNDRangeKernelKHR.c.o
+[378/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCreateCommandBufferKHR.c.o
+[379/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueCommandBufferKHR.c.o
+[380/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clFinalizeCommandBufferKHR.c.o
+[381/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetCommandBufferInfoKHR.c.o
+[382/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clReleaseCommandBufferKHR.c.o
+[383/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRetainCommandBufferKHR.c.o
+[384/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clRemapCommandBufferKHR.c.o
+[385/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clMemAllocINTEL.c.o
+[386/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clMemFreeINTEL.c.o
+[387/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clGetMemAllocInfoINTEL.c.o
+[388/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetKernelArgMemPointerINTEL.c.o
+[389/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMemFillINTEL.c.o
+[390/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMemcpyINTEL.c.o
+[391/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMemAdviseINTEL.c.o
+[392/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueMigrateMemINTEL.c.o
+[393/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandReadBufferPOCL.c.o
+[394/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandReadBufferRectPOCL.c.o
+[395/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandReadImagePOCL.c.o
+[396/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandSVMMemcpyPOCL.c.o
+[397/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandSVMMemcpyRectPOCL.c.o
+[398/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandSVMMemfillPOCL.c.o
+[399/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandSVMMemfillRectPOCL.c.o
+[400/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandWriteBufferPOCL.c.o
+[401/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandWriteBufferRectPOCL.c.o
+[402/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clCommandWriteImagePOCL.c.o
+[403/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueSVMMemcpyRectPOCL.c.o
+[404/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clEnqueueSVMMemfillRectPOCL.c.o
+[405/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetKernelArgDevicePointer.c.o
+[406/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_cl_half_util.c.o
+[407/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_util.c.o
+[408/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_run_command.c.o
+[409/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_builtin_kernels.c.o
+[410/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_image_util.c.o
+[411/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_fill_memobj.c.o
+[412/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_img_buf_cpy.c.o
+[413/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_tracing.c.o
+[414/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_runtime_config.c.o
+[415/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_ndrange_kernel.c.o
+[416/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_hash.c.o
+[417/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_mem_management.c.o
+[418/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_debug.c.o
+[419/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_tensor_util.c.o
+[420/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_opengl.c.o
+[421/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_cq_profiling.c.o
+[422/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_binary.c.o
+[423/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/dbk/pocl_dbk_khr_jpeg_shared.c.o
+[424/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_cmdbuf.c.o
+[425/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/dbk/pocl_dbk_khr_onnxrt_shared.c.o
+[426/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/dbk/pocl_dbk_khr_img_shared.c.o
+[427/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/dbk/pocl_dbk_khr_dnn_utils_shared.c.o
+[428/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/dbk/pocl_dbk_khr_convert_shared.c.o
+[429/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/dbk/pocl_dbk_set_rows_shared.c.o
+[430/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/clSetKernelStackRemapFORMOSA.c.o
+[431/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/devices/formosa/pocl-formosa-extensions.c.o
+[432/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_timing.c.o
+[433/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_raw_ptr_set.c.o
+[434/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_threads.c.o
+[435/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_dynlib.c.o
+[436/774] Building C object lib/CL/CMakeFiles/libpocl_unlinked_objs.dir/pocl_file_util.c.o
+[437/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/bufalloc.c.o
+[438/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/devices.c.o
+[439/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/pocl_local_size.c.o
+[440/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/common.c.o
+[441/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/common_driver.c.o
+[442/774] Building CXX object lib/CL/devices/CMakeFiles/pocl-devices.dir/spirv_queries.cc.o
+[443/774] Building CXX object lib/CL/devices/CMakeFiles/pocl-devices.dir/pocl_spirv_utils.cc.o
+[444/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/printf_base.c.o
+[445/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/printf_buffer.c.o
+[446/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/cpuinfo.c.o
+[447/774] Building CXX object lib/CL/devices/CMakeFiles/pocl-devices.dir/spirv_parser.cc.o
+[448/774] Building C object lib/CL/devices/CMakeFiles/pocl-devices.dir/signal_handlers.c.o
+[449/774] Building C object poclu/CMakeFiles/poclu.dir/bswap.c.o
+[450/774] Building C object poclu/CMakeFiles/poclu.dir/misc.c.o
+[451/774] Building C object tests/runtime/CMakeFiles/image_test_utils.dir/image_test_utils.c.o
+[452/774] Building C object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/pocl-formosa.c.o
+[453/774] Building C object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-image.c.o
+[454/774] Linking CXX shared library lib/CL/libpocl.so.2.17.0
+[455/774] Creating library symlink lib/CL/libpocl.so.2 lib/CL/libpocl.so
+[456/774] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-util.cc.o
+[457/774] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-memory.cc.o
+[458/774] Linking C static library poclu/libpoclu.a
+[459/774] Building CXX object bin/CMakeFiles/spirv_fix_atomic_compare_exchange.dir/spirv_fix_atomic_compare_exchange.cc.o
+[460/774] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-llvm-util.cc.o
+[461/774] Building C object bin/CMakeFiles/poclcc.dir/poclcc.c.o
+[462/774] Building C object tests/kernel/CMakeFiles/kernel.dir/kernel.c.o
+[463/774] Building C object tests/kernel/CMakeFiles/sampler_address_clamp.dir/sampler_address_clamp.c.o
+[464/774] Building C object tests/kernel/CMakeFiles/image_query_funcs.dir/image_query_funcs.c.o
+[465/774] Building CXX object bin/CMakeFiles/spirv_fix_atomic_compare_exchange.dir/__/lib/CL/devices/spirv_parser.cc.o
+[466/774] Building C object tests/regression/CMakeFiles/test_assign_loop_variable_to_privvar_makes_it_local.dir/test_assign_loop_variable_to_privvar_makes_it_local.c.o
+[467/774] Building C object tests/regression/CMakeFiles/test_program_from_binary_with_local_1_1_1.dir/test_program_from_binary_with_local_1_1_1.c.o
+[468/774] Building C object tests/regression/CMakeFiles/test_assign_loop_variable_to_privvar_makes_it_local_2.dir/test_assign_loop_variable_to_privvar_makes_it_local_2.c.o
+[469/774] Building C object tests/regression/CMakeFiles/test_llvm_segfault_issue_889.dir/test_llvm_segfault_issue_889.c.o
+[470/774] Building C object tests/regression/CMakeFiles/test_issue_1711.dir/test_issue_1711.c.o
+[471/774] Building C object tests/regression/CMakeFiles/test_issue_1794.dir/test_issue_1794.c.o
+[472/774] Building C object tests/regression/CMakeFiles/test_issue_1747.dir/test_issue_1747.c.o
+[473/774] Building C object tests/regression/CMakeFiles/test_issue_1958.dir/test_issue_1958.c.o
+[474/774] Building C object tests/regression/CMakeFiles/test_unreachable_kernel.dir/test_unreachable_kernel.c.o
+[475/774] Building C object tests/regression/CMakeFiles/test_spirv_float_controls2.dir/test_spirv_float_controls2.c.o
+[476/774] Building C object tests/regression/CMakeFiles/test_unreachable_in_infinite_loop.dir/test_unreachable_in_infinite_loop.c.o
+[477/774] Building C object tests/regression/CMakeFiles/test_rematerialized_alloca_load_with_outside_pr_users.dir/test_rematerialized_alloca_load_with_outside_pr_users.c.o
+[478/774] Building C object tests/regression/CMakeFiles/test_peeled_wi_global_id.dir/test_peeled_wi_global_id.c.o
+[479/774] Building C object tests/regression/CMakeFiles/test_multi_exit_barrier_region.dir/test_multi_exit_barrier_region.c.o
+[480/774] Building C object tests/regression/CMakeFiles/test_divergent_implicit_barrier_entry.dir/test_divergent_implicit_barrier_entry.c.o
+[481/774] Building C object tests/regression/CMakeFiles/test_uniform_implicit_barrier_entry.dir/test_uniform_implicit_barrier_entry.c.o
+[482/774] Building C object tests/regression/CMakeFiles/test_localmem_load_across_barrier.dir/test_localmem_load_across_barrier.c.o
+[483/774] Building CXX object tests/kernel/CMakeFiles/test_shuffle.dir/test_shuffle.cc.o
+[484/774] Building C object tests/regression/CMakeFiles/test_replicated_wi_subgroup_alloca.dir/test_replicated_wi_subgroup_alloca.c.o
+[485/774] Building C object tests/regression/CMakeFiles/test_spirv_intel_subgroups.dir/test_spirv_intel_subgroups.c.o
+[486/774] Building C object tests/regression/CMakeFiles/test_indirect_ptrs.dir/test_indirect_ptrs.c.o
+[487/774] Building C object tests/regression/CMakeFiles/test_usm_indirect_ptrs.dir/test_usm_indirect_ptrs.c.o
+[488/774] Building C object tests/regression/CMakeFiles/test_usm_free_realloc.dir/test_usm_free_realloc.c.o
+[489/774] Building C object tests/regression/CMakeFiles/test_large_private_workgroup.dir/test_large_private_workgroup.c.o
+[490/774] Building C object tests/regression/CMakeFiles/test_cr_divide_sqrt_option.dir/test_cr_divide_sqrt_option.c.o
+[491/774] Building C object tests/regression/CMakeFiles/test_sanitize_divrem.dir/test_sanitize_divrem.c.o
+[492/774] Building C object tests/regression/CMakeFiles/test_tall_grid.dir/test_tall_grid.c.o
+[493/774] Building C object tests/regression/CMakeFiles/test_signal_handlers.dir/test_signal_handlers.c.o
+[494/774] Building CXX object tests/regression/CMakeFiles/test_barrier_between_for_loops.dir/test_barrier_between_for_loops.cpp.o
+[495/774] Building CXX object tests/regression/CMakeFiles/test_early_return.dir/test_early_return.cpp.o
+[496/774] Building CXX object tests/regression/CMakeFiles/test_for_with_var_iteration_count.dir/test_for_with_var_iteration_count.cpp.o
+[497/774] Building CXX object tests/regression/CMakeFiles/test_id_dependent_computation.dir/test_id_dependent_computation.cpp.o
+[498/774] Building CXX object tests/regression/CMakeFiles/test_multi_level_loops_with_barriers.dir/test_multi_level_loops_with_barriers.cpp.o
+[499/774] Building CXX object tests/regression/CMakeFiles/test_locals.dir/test_locals.cpp.o
+[500/774] Building CXX object tests/regression/CMakeFiles/test_simple_for_with_a_barrier.dir/test_simple_for_with_a_barrier.cpp.o
+[501/774] Building CXX object tests/regression/CMakeFiles/test_structs_as_args.dir/test_structs_as_args.cpp.o
+[502/774] Building CXX object tests/regression/CMakeFiles/test_vectors_as_args.dir/test_vectors_as_args.cpp.o
+[503/774] Building CXX object tests/regression/CMakeFiles/test_barrier_before_return.dir/test_barrier_before_return.cpp.o
+[504/774] Building CXX object tests/regression/CMakeFiles/test_infinite_loop.dir/test_infinite_loop.cpp.o
+[505/774] Building CXX object tests/regression/CMakeFiles/test_infinite_loop_with_barrier.dir/test_infinite_loop_with_barrier.cpp.o
+[506/774] Building CXX object tests/regression/CMakeFiles/test_constant_array.dir/test_constant_array.cpp.o
+[507/774] Building CXX object tests/regression/CMakeFiles/test_undominated_variable.dir/test_undominated_variable.cpp.o
+[508/774] Building CXX object tests/regression/CMakeFiles/test_setargs.dir/test_setargs.cpp.o
+[509/774] Building CXX object tests/regression/CMakeFiles/test_null_arg.dir/test_null_arg.cpp.o
+[510/774] Building CXX object tests/regression/CMakeFiles/test_fors_with_var_iteration_counts.dir/test_fors_with_var_iteration_counts.cpp.o
+[511/774] Building CXX object tests/regression/CMakeFiles/test_issue_231.dir/test_issue_231.cpp.o
+[512/774] Building CXX object tests/regression/CMakeFiles/test_issue_445.dir/test_issue_445.cpp.o
+[513/774] Building CXX object tests/regression/CMakeFiles/test_autolocals_in_constexprs.dir/test_autolocals_in_constexprs.cpp.o
+[514/774] Building CXX object tests/regression/CMakeFiles/test_issue_553.dir/test_issue_553.cpp.o
+[515/774] Building CXX object tests/regression/CMakeFiles/test_issue_577.dir/test_issue_577.cpp.o
+[516/774] Building CXX object tests/regression/CMakeFiles/test_issue_757.dir/test_issue_757.cpp.o
+[517/774] Building CXX object tests/regression/CMakeFiles/test_flatten_barrier_subs.dir/test_flatten_barrier_subs.cpp.o
+[518/774] Building CXX object tests/regression/CMakeFiles/test_alignment_with_dynamic_wg2.dir/test_alignment_with_dynamic_wg2.cpp.o
+[519/774] Building CXX object tests/regression/CMakeFiles/test_alignment_with_dynamic_wg.dir/test_alignment_with_dynamic_wg.cpp.o
+[520/774] Building CXX object tests/regression/CMakeFiles/test_alignment_with_dynamic_wg3.dir/test_alignment_with_dynamic_wg3.cpp.o
+[521/774] Building CXX object tests/regression/CMakeFiles/test_issue_893.dir/test_issue_893.cpp.o
+[522/774] Building CXX object tests/regression/CMakeFiles/test_issue_1435.dir/test_issue_1435.cpp.o
+[523/774] Building CXX object tests/regression/CMakeFiles/test_builtin_args.dir/test_builtin_args.cpp.o
+[524/774] Building CXX object tests/regression/CMakeFiles/test_issue_1390.dir/test_issue_1390.cpp.o
+[525/774] Building CXX object tests/regression/CMakeFiles/test_workitem_func_outside_kernel.dir/test_workitem_func_outside_kernel.cpp.o
+[526/774] Building CXX object tests/regression/CMakeFiles/test_issue_1548.dir/test_issue_1548.cpp.o
+[527/774] Building CXX object tests/regression/CMakeFiles/test_program_scope_vars.dir/test_program_scope_vars.cpp.o
+[528/774] Building CXX object tests/regression/CMakeFiles/test_issue_1525.dir/test_issue_1525.cpp.o
+[529/774] Building CXX object tests/regression/CMakeFiles/test_issue_1608.dir/test_issue_1608.cpp.o
+[530/774] Building CXX object tests/regression/CMakeFiles/test_issue_1826.dir/test_issue_1826.cpp.o
+[531/774] Building CXX object tests/regression/CMakeFiles/test_builtin_regression.dir/test_builtin_regression.cpp.o
+[532/774] Building CXX object tests/regression/CMakeFiles/test_mem_host_ptr_issue.dir/test_mem_host_ptr_issue.cpp.o
+[533/774] Building CXX object tests/regression/CMakeFiles/test_issue_1962.dir/test_issue_1962.cpp.o
+[534/774] Building CXX object tests/regression/CMakeFiles/test_issue_2005.dir/test_issue_2005.cpp.o
+[535/774] Building CXX object tests/regression/CMakeFiles/test_global_atomics.dir/test_global_atomics.cpp.o
+[536/774] Building CXX object tests/regression/CMakeFiles/test_large_stack_frame.dir/test_large_stack_frame.cpp.o
+[537/774] Building CXX object tests/regression/CMakeFiles/test_rect_copy_null.dir/test_rect_copy_null.cpp.o
+[538/774] Building CXX object tests/regression/CMakeFiles/test_linear_filter_border.dir/test_linear_filter_border.cpp.o
+[539/774] Building CXX object tests/regression/CMakeFiles/test_issue_2174.dir/test_issue_2174.cpp.o
+[540/774] Building C object tests/runtime/CMakeFiles/test_dlopen.dir/test_dlopen.c.o
+[541/774] Linking C static library tests/runtime/libimage_test_utils.a
+[542/774] Building C object tests/runtime/CMakeFiles/test_clFinish.dir/test_clFinish.c.o
+[543/774] Building C object tests/runtime/CMakeFiles/test_clGetDeviceInfo.dir/test_clGetDeviceInfo.c.o
+[544/774] Building C object tests/runtime/CMakeFiles/test_clGetEventInfo.dir/test_clGetEventInfo.c.o
+[545/774] Building C object tests/runtime/CMakeFiles/test_clCreateProgramWithBinary.dir/test_clCreateProgramWithBinary.c.o
+[546/774] Building C object tests/runtime/CMakeFiles/test_clGetSupportedImageFormats.dir/test_clGetSupportedImageFormats.c.o
+[547/774] Building C object tests/runtime/CMakeFiles/test_clSetEventCallback.dir/test_clSetEventCallback.c.o
+[548/774] Building C object tests/runtime/CMakeFiles/test_clEnqueueNativeKernel.dir/test_clEnqueueNativeKernel.c.o
+[549/774] Building C object tests/runtime/CMakeFiles/test_clBuildProgram.dir/test_clBuildProgram.c.o
+[550/774] Building C object tests/runtime/CMakeFiles/test_clCreateKernelsInProgram.dir/test_clCreateKernelsInProgram.c.o
+[551/774] Building C object tests/runtime/CMakeFiles/test_clCreateKernel.dir/test_clCreateKernel.c.o
+[552/774] Building C object tests/runtime/CMakeFiles/test_clGetKernelArgInfo.dir/test_clGetKernelArgInfo.c.o
+[553/774] Building C object tests/runtime/CMakeFiles/test_version.dir/test_version.c.o
+[554/774] Building C object tests/runtime/CMakeFiles/test_kernel_cache_includes.dir/test_kernel_cache_includes.c.o
+[555/774] Building CXX object tests/regression/CMakeFiles/test_trig_lane_mix.dir/test_trig_lane_mix.cpp.o
+[556/774] Building C object tests/runtime/CMakeFiles/test_event_cycle.dir/test_event_cycle.c.o
+[557/774] Building C object tests/runtime/CMakeFiles/test_link_error.dir/test_link_error.c.o
+[558/774] Building C object tests/runtime/CMakeFiles/test_read-copy-write-buffer.dir/test_read-copy-write-buffer.c.o
+[559/774] Building C object tests/runtime/CMakeFiles/test_buffer-image-copy.dir/test_buffer-image-copy.c.o
+[560/774] Building C object tests/runtime/CMakeFiles/test_clCreateSubDevices.dir/test_clCreateSubDevices.c.o
+[561/774] Building C object tests/runtime/CMakeFiles/test_program_binary_subdevices.dir/test_program_binary_subdevices.c.o
+[562/774] Building C object tests/runtime/CMakeFiles/test_event_free.dir/test_event_free.c.o
+[563/774] Building C object tests/runtime/CMakeFiles/test_event_double_wait.dir/test_event_double_wait.c.o
+[564/774] Building C object tests/runtime/CMakeFiles/test_event_failed_dependency.dir/test_event_failed_dependency.c.o
+[565/774] Building C object tests/runtime/CMakeFiles/test_buffer_migration.dir/test_buffer_migration.c.o
+[566/774] Building C object tests/runtime/CMakeFiles/test_buffer_ping_pong.dir/test_buffer_ping_pong.c.o
+[567/774] Building C object tests/runtime/CMakeFiles/test_user_event.dir/test_user_event.c.o
+[568/774] Building C object tests/runtime/CMakeFiles/test_enqueue_kernel_from_binary.dir/test_enqueue_kernel_from_binary.c.o
+[569/774] Building C object tests/runtime/CMakeFiles/test_fill-buffer.dir/test_fill-buffer.c.o
+[570/774] Building C object tests/runtime/CMakeFiles/test_clSetMemObjectDestructorCallback.dir/test_clSetMemObjectDestructorCallback.c.o
+[571/774] Building C object tests/runtime/CMakeFiles/test_cl_pocl_content_size.dir/test_cl_pocl_content_size.c.o
+[572/774] Building C object tests/runtime/CMakeFiles/test_dbk_jpeg.dir/test_dbk_jpeg.c.o
+[573/774] Building C object tests/runtime/CMakeFiles/test_cl_pocl_content_size_migration.dir/test_cl_pocl_content_size_migration.c.o
+[574/774] Building C object tests/runtime/CMakeFiles/test_deviceside_enqueue.dir/test_deviceside_enqueue.c.o
+[575/774] Building C object tests/runtime/CMakeFiles/test_command_buffer_images.dir/test_command_buffer_images.c.o
+[576/774] Building C object tests/runtime/CMakeFiles/test_command_buffer.dir/test_command_buffer.c.o
+[577/774] Building C object tests/runtime/CMakeFiles/test_command_buffer_in_order.dir/test_command_buffer_in_order.c.o
+[578/774] Building C object tests/runtime/CMakeFiles/test_command_buffer_multi_device.dir/test_command_buffer_multi_device.c.o
+[579/774] Building C object tests/runtime/CMakeFiles/test_queue_creation_with_hints.dir/test_queue_creation_with_hints.c.o
+[580/774] Building C object tests/runtime/CMakeFiles/test_remote_discovery.dir/test_remote_discovery.c.o
+[581/774] Building C object tests/runtime/CMakeFiles/test_dbk_color_convert.dir/test_dbk_color_convert.c.o
+[582/774] Building C object tests/runtime/CMakeFiles/test_subgroup_queries.dir/test_subgroup_queries.c.o
+[583/774] Building C object tests/runtime/CMakeFiles/test_image_normalized_conv.dir/test_image_normalized_conv.c.o
+[584/774] Building C object tests/runtime/CMakeFiles/test_formosa_extension_discovery.dir/test_formosa_extension_discovery.c.o
+[585/774] Building C object tests/runtime/CMakeFiles/test_formosa_flush_progress.dir/test_formosa_flush_progress.c.o
+[586/774] Building CXX object tests/runtime/CMakeFiles/test_device_address.dir/test_device_address.cpp.o
+[587/774] Building CXX object tests/runtime/CMakeFiles/test_large_buf.dir/test_large_buf.cpp.o
+[588/774] Building CXX object tests/runtime/CMakeFiles/test_svm.dir/test_svm.cpp.o
+[589/774] Building CXX object tests/runtime/CMakeFiles/test_compile_n_link.dir/test_compile_n_link.cpp.o
+[590/774] Building CXX object tests/runtime/CMakeFiles/test_subbuffers.dir/test_subbuffers.cpp.o
+[591/774] Building CXX object tests/runtime/CMakeFiles/test_tensor_view.dir/test_tensor_view.cpp.o
+[592/774] Building CXX object tests/runtime/CMakeFiles/test_dbk_matmul.dir/test_dbk_matmul.cpp.o
+[593/774] Building CXX object tests/runtime/CMakeFiles/test_dbk_convert.dir/test_dbk_convert.cpp.o
+[594/774] Building C object tests/workgroup/CMakeFiles/run_kernel.dir/run_kernel.c.o
+[595/774] Building CXX object tests/spirv/CMakeFiles/spirv_printf.dir/printf.cc.o
+[596/774] Building CXX object tests/runtime/CMakeFiles/test_dbk_set_rows.dir/test_dbk_set_rows.cpp.o
+[597/774] Building CXX object tests/unit/CMakeFiles/test_fs.dir/test_fs.cc.o
+[598/774] Building CXX object tests/unit/CMakeFiles/test_runcmds.dir/test_runcmds.cc.o
+[599/774] Building C object examples/example0/CMakeFiles/example0.dir/example0.c.o
+[600/774] Building C object examples/example0/CMakeFiles/example0.dir/example0_exec.c.o
+[601/774] Building C object examples/example1/CMakeFiles/example1.dir/example1.c.o
+[602/774] Building C object examples/example1/CMakeFiles/example1.dir/example1_exec.c.o
+[603/774] Building C object examples/example2/CMakeFiles/example2.dir/example2.c.o
+[604/774] Building C object examples/example2a/CMakeFiles/example2a.dir/example2a.c.o
+[605/774] Building C object examples/matrix1/CMakeFiles/matrix1.dir/matrix1.c.o
+[606/774] Building CXX object examples/measure_overhead/CMakeFiles/measure_round_trip_overhead.dir/common.cc.o
+[607/774] Building CXX object examples/measure_overhead/CMakeFiles/measure_round_trip_overhead.dir/measure_round_trip_overhead.cc.o
+[608/774] Building CXX object examples/measure_overhead/CMakeFiles/measure_migration_overhead.dir/common.cc.o
+[609/774] Building CXX object examples/measure_overhead/CMakeFiles/measure_migration_overhead.dir/measure_migration_overhead.cc.o
+[610/774] Building CXX object examples/measure_overhead/CMakeFiles/measure_distributed_matmul.dir/common.cc.o
+[611/774] Building C object examples/scalarwave/CMakeFiles/scalarwave.dir/scalarwave.c.o
+[612/774] Building C object examples/trig/CMakeFiles/trig.dir/trig.c.o
+[613/774] Building C object examples/trig/CMakeFiles/trig.dir/trig_exec.c.o
+[614/774] Building C object examples/vecadd/CMakeFiles/vecadd.dir/vecadd.c.o
+[615/774] Building C object examples/vecadd/CMakeFiles/vecadd.dir/vecadd_exec.c.o
+[616/774] Building C object examples/matadd/CMakeFiles/matadd.dir/matadd.c.o
+[617/774] Building C object examples/matadd/CMakeFiles/matadd.dir/matadd_exec.c.o
+[618/774] Building C object examples/boxadd/CMakeFiles/boxadd.dir/boxadd.c.o
+[619/774] Building C object examples/boxadd/CMakeFiles/boxadd.dir/boxadd_exec.c.o
+[620/774] Building C object examples/EinsteinToolkit/CMakeFiles/EinsteinToolkit.dir/EinsteinToolkit.c.o
+[621/774] Linking CXX shared library lib/CL/devices/formosa/libpocl-devices-formosa.so
+[622/774] Building CXX object examples/measure_overhead/CMakeFiles/measure_distributed_matmul.dir/measure_distributed_matmul.cc.o
+[623/774] Linking CXX executable bin/spirv_fix_atomic_compare_exchange
+[624/774] Linking C executable bin/poclcc
+[625/774] Linking C executable tests/kernel/kernel
+[626/774] Linking C executable tests/kernel/sampler_address_clamp
+[627/774] Linking C executable tests/kernel/image_query_funcs
+[628/774] Linking C executable tests/regression/test_assign_loop_variable_to_privvar_makes_it_local
+[629/774] Linking CXX executable tests/kernel/test_shuffle
+[630/774] Linking C executable tests/regression/test_program_from_binary_with_local_1_1_1
+[631/774] Linking C executable tests/regression/test_assign_loop_variable_to_privvar_makes_it_local_2
+[632/774] Linking C executable tests/regression/test_issue_1711
+[633/774] Linking C executable tests/regression/test_llvm_segfault_issue_889
+[634/774] Linking C executable tests/regression/test_issue_1794
+[635/774] Linking C executable tests/regression/test_issue_1747
+[636/774] Linking C executable tests/regression/test_unreachable_kernel
+[637/774] Linking C executable tests/regression/test_issue_1958
+[638/774] Linking C executable tests/regression/test_unreachable_in_infinite_loop
+[639/774] Linking C executable tests/regression/test_spirv_float_controls2
+[640/774] Linking C executable tests/regression/test_rematerialized_alloca_load_with_outside_pr_users
+[641/774] Linking C executable tests/regression/test_peeled_wi_global_id
+[642/774] Linking C executable tests/regression/test_multi_exit_barrier_region
+[643/774] Linking C executable tests/regression/test_divergent_implicit_barrier_entry
+[644/774] Linking C executable tests/regression/test_uniform_implicit_barrier_entry
+[645/774] Linking C executable tests/regression/test_localmem_load_across_barrier
+[646/774] Linking C executable tests/regression/test_replicated_wi_subgroup_alloca
+[647/774] Linking C executable tests/regression/test_spirv_intel_subgroups
+[648/774] Linking C executable tests/regression/test_indirect_ptrs
+[649/774] Linking C executable tests/regression/test_usm_indirect_ptrs
+[650/774] Linking C executable tests/regression/test_large_private_workgroup
+[651/774] Linking C executable tests/regression/test_usm_free_realloc
+[652/774] Linking C executable tests/regression/test_sanitize_divrem
+[653/774] Linking C executable tests/regression/test_cr_divide_sqrt_option
+[654/774] Linking C executable tests/regression/test_signal_handlers
+[655/774] Linking C executable tests/regression/test_tall_grid
+[656/774] Linking CXX executable tests/regression/test_barrier_between_for_loops
+[657/774] Linking CXX executable tests/regression/test_early_return
+[658/774] Linking CXX executable tests/regression/test_id_dependent_computation
+[659/774] Linking CXX executable tests/regression/test_for_with_var_iteration_count
+[660/774] Linking CXX executable tests/regression/test_multi_level_loops_with_barriers
+[661/774] Linking CXX executable tests/regression/test_locals
+[662/774] Linking CXX executable tests/regression/test_simple_for_with_a_barrier
+[663/774] Linking CXX executable tests/regression/test_structs_as_args
+[664/774] Linking CXX executable tests/regression/test_vectors_as_args
+[665/774] Linking CXX executable tests/regression/test_barrier_before_return
+[666/774] Linking CXX executable tests/regression/test_infinite_loop_with_barrier
+[667/774] Linking CXX executable tests/regression/test_infinite_loop
+[668/774] Linking CXX executable tests/regression/test_constant_array
+[669/774] Linking CXX executable tests/regression/test_undominated_variable
+[670/774] Linking CXX executable tests/regression/test_setargs
+[671/774] Linking CXX executable tests/regression/test_null_arg
+[672/774] Linking CXX executable tests/regression/test_fors_with_var_iteration_counts
+[673/774] Linking CXX executable tests/regression/test_issue_231
+[674/774] Linking CXX executable tests/regression/test_autolocals_in_constexprs
+[675/774] Linking CXX executable tests/regression/test_issue_445
+[676/774] Linking CXX executable tests/regression/test_issue_577
+[677/774] Linking CXX executable tests/regression/test_issue_553
+[678/774] Linking CXX executable tests/regression/test_issue_757
+[679/774] Linking CXX executable tests/regression/test_flatten_barrier_subs
+[680/774] Linking CXX executable tests/regression/test_alignment_with_dynamic_wg2
+[681/774] Linking CXX executable tests/regression/test_alignment_with_dynamic_wg
+[682/774] Linking CXX executable tests/regression/test_alignment_with_dynamic_wg3
+[683/774] Linking CXX executable tests/regression/test_issue_893
+[684/774] Linking CXX executable tests/regression/test_builtin_args
+[685/774] Linking CXX executable tests/regression/test_issue_1435
+[686/774] Linking CXX executable tests/regression/test_issue_1390
+[687/774] Linking CXX executable tests/regression/test_workitem_func_outside_kernel
+[688/774] Linking CXX executable tests/regression/test_program_scope_vars
+[689/774] Linking CXX executable tests/regression/test_issue_1548
+[690/774] Linking CXX executable tests/regression/test_issue_1525
+[691/774] Linking CXX executable tests/regression/test_issue_1608
+[692/774] Linking CXX executable tests/regression/test_builtin_regression
+[693/774] Linking CXX executable tests/regression/test_issue_1826
+[694/774] Linking CXX executable tests/regression/test_mem_host_ptr_issue
+[695/774] Linking CXX executable tests/regression/test_issue_1962
+[696/774] Linking CXX executable tests/regression/test_issue_2005
+[697/774] Linking CXX executable tests/regression/test_global_atomics
+[698/774] Linking CXX executable tests/regression/test_linear_filter_border
+[699/774] Linking CXX executable tests/regression/test_large_stack_frame
+[700/774] Linking CXX executable tests/regression/test_rect_copy_null
+[701/774] Linking CXX executable tests/regression/test_trig_lane_mix
+[702/774] Linking C executable tests/runtime/test_dlopen
+[703/774] Linking CXX executable tests/regression/test_issue_2174
+[704/774] Linking C executable tests/runtime/test_clFinish
+[705/774] Linking C executable tests/runtime/test_clGetDeviceInfo
+[706/774] Linking C executable tests/runtime/test_clGetEventInfo
+[707/774] Linking C executable tests/runtime/test_clCreateProgramWithBinary
+[708/774] Linking C executable tests/runtime/test_clGetSupportedImageFormats
+[709/774] Linking C executable tests/runtime/test_clSetEventCallback
+[710/774] Linking C executable tests/runtime/test_clEnqueueNativeKernel
+[711/774] Linking C executable tests/runtime/test_clBuildProgram
+[712/774] Linking C executable tests/runtime/test_clCreateKernelsInProgram
+[713/774] Linking C executable tests/runtime/test_clCreateKernel
+[714/774] Linking C executable tests/runtime/test_clGetKernelArgInfo
+[715/774] Linking C executable tests/runtime/test_version
+[716/774] Linking C executable tests/runtime/test_kernel_cache_includes
+[717/774] Linking C executable tests/runtime/test_event_cycle
+[718/774] Linking C executable tests/runtime/test_link_error
+[719/774] Linking C executable tests/runtime/test_read-copy-write-buffer
+[720/774] Linking C executable tests/runtime/test_buffer-image-copy
+[721/774] Linking C executable tests/runtime/test_clCreateSubDevices
+[722/774] Linking C executable tests/runtime/test_program_binary_subdevices
+[723/774] Linking C executable tests/runtime/test_event_free
+[724/774] Linking C executable tests/runtime/test_event_double_wait
+[725/774] Linking C executable tests/runtime/test_event_failed_dependency
+[726/774] Linking C executable tests/runtime/test_buffer_migration
+[727/774] Linking C executable tests/runtime/test_buffer_ping_pong
+[728/774] Linking C executable tests/runtime/test_enqueue_kernel_from_binary
+[729/774] Linking C executable tests/runtime/test_user_event
+[730/774] Linking C executable tests/runtime/test_fill-buffer
+[731/774] Linking C executable tests/runtime/test_clSetMemObjectDestructorCallback
+[732/774] Linking C executable tests/runtime/test_dbk_jpeg
+[733/774] Linking C executable tests/runtime/test_cl_pocl_content_size
+[734/774] Linking C executable tests/runtime/test_cl_pocl_content_size_migration
+[735/774] Linking C executable tests/runtime/test_deviceside_enqueue
+[736/774] Linking C executable tests/runtime/test_command_buffer
+[737/774] Linking C executable tests/runtime/test_command_buffer_images
+[738/774] Linking C executable tests/runtime/test_command_buffer_in_order
+[739/774] Linking C executable tests/runtime/test_command_buffer_multi_device
+[740/774] Linking C executable tests/runtime/test_queue_creation_with_hints
+[741/774] Linking C executable tests/runtime/test_remote_discovery
+[742/774] Linking C executable tests/runtime/test_dbk_color_convert
+[743/774] Linking C executable tests/runtime/test_subgroup_queries
+[744/774] Linking C executable tests/runtime/test_image_normalized_conv
+[745/774] Linking C executable tests/runtime/test_formosa_extension_discovery
+[746/774] Linking C executable tests/runtime/test_formosa_flush_progress
+[747/774] Linking CXX executable tests/runtime/test_device_address
+[748/774] Linking CXX executable tests/runtime/test_svm
+[749/774] Linking CXX executable tests/runtime/test_large_buf
+[750/774] Linking CXX executable tests/runtime/test_subbuffers
+[751/774] Linking CXX executable tests/runtime/test_compile_n_link
+[752/774] Linking CXX executable tests/runtime/test_dbk_matmul
+[753/774] Linking CXX executable tests/runtime/test_tensor_view
+[754/774] Linking CXX executable tests/runtime/test_dbk_convert
+[755/774] Linking C executable tests/workgroup/run_kernel
+[756/774] Linking CXX executable tests/runtime/test_dbk_set_rows
+[757/774] Linking CXX executable tests/spirv/spirv_printf
+[758/774] Linking CXX executable tests/unit/test_fs
+[759/774] Linking C executable examples/example0/example0
+[760/774] Linking CXX executable tests/unit/test_runcmds
+[761/774] Linking C executable examples/example1/example1
+[762/774] Linking C executable examples/example2/example2
+[763/774] Linking C executable examples/example2a/example2a
+[764/774] Linking C executable examples/matrix1/matrix1
+[765/774] Linking CXX executable examples/measure_overhead/measure_round_trip_overhead
+[766/774] Linking CXX executable examples/measure_overhead/measure_migration_overhead
+[767/774] Linking C executable examples/scalarwave/scalarwave
+[768/774] Linking CXX executable examples/measure_overhead/measure_distributed_matmul
+[769/774] Linking C executable examples/trig/trig
+[770/774] Linking C executable examples/vecadd/vecadd
+[771/774] Linking C executable examples/boxadd/boxadd
+[772/774] Linking C executable examples/matadd/matadd
+[773/774] Linking C executable examples/EinsteinToolkit/EinsteinToolkit
+[773/774] Install the project...
+-- Install configuration: "Release"
+-- Installing: /workspace/.a1-cache/pocl-local/etc/OpenCL/vendors/pocl.icd
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/pkgconfig/pocl.pc
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_d3d10.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_d3d11.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_dx9_media_sharing.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_dx9_media_sharing_intel.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_ext.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_egl.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_exp_tensor.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_exp_defined_builtin_kernels.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_ext_intel.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_ext_pocl.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_formosa_stack_remap.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_gl.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_gl_ext.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_half.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_icd.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_platform.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_va_api_media_sharing_intel.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl_version.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/opencl.h
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/cl2.hpp
+-- Installing: /workspace/.a1-cache/pocl-local/include/CL/opencl.hpp
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/_enable_all_exts.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/_builtin_renames.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/_clang_opencl.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/opencl-c.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/opencl-c-base.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel_c.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel_constants.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_types.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_device.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_spir.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_image_types.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/kernel-riscv64-formosa.bc
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/formosa/kernel_util.cl
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/formosa/wg_info.h
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/formosa/start.S
+-- Installing: /workspace/.a1-cache/pocl-local/share/pocl/formosa/link.ld
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so
+-- Set non-toolchain portion of runtime path of "/workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so" to ""
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/libpocl.so.2
+-- Set non-toolchain portion of runtime path of "/workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0" to "/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib"
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/libpocl.so
+-- Installing: /workspace/.a1-cache/pocl-local/bin/poclcc

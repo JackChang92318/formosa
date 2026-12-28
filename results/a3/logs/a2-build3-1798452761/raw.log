@@ -1,0 +1,17 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+[0m[38;5;2;1m[ 58%]:[0m cache compiling.release lv/src/lv/bindings/cp/fast_iss.cc[0m
+[0m[38;5;2;1m[ 58%]:[0m cache compiling.release lv/src/lv/bindings/simple/block_aligner.cc[0m
+installing formosa-hal to /workspace/outputs/out ..
+installing formosa-real to /workspace/outputs/out ..
+installing falloc to /workspace/outputs/out ..
+installing libcomm to /workspace/outputs/out ..
+Installed formosa-sdk -> /workspace/outputs/out
+[0m[38;5;2;1m[ 78%]:[0m [38;5;5;1mlinking.release lv[0m
+[0m[38;5;2;1m[100%]:[0m [38;5;2;1mbuild ok, spent 15.342s[0m
+build-opencl 713ca0fa8a14be6d66d9aacc3b0c1a18cc2ad9b305c9d58999a3fdfedb938a05 embedded True
+build-opencl-trace e5d4da9a0c8b6c7f95eeb41463cb2d2c5f29b9783f9b9ad2aa59fa07670abcf2 embedded False

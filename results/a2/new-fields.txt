@@ -1,0 +1,4 @@
+System.cp.kernel_elapsed_cycles
+System.cp.kernel_launch_latency_cycles
+System.cp.kernel_launches
+System.sim_cycles

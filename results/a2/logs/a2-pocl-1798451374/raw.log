@@ -1,0 +1,325 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+20.1.8
+/nix/store/xy8yhxhvg4zlg1rqx1vzxvjnry08g2jj-SPIRV-LLVM-Translator-20.1.5/bin/llvm-spirv
+/nix/store/nl25vv2m917xmzavxdkz19iiw38jm1xq-formosa-clang-cross/bin/formosa-clang
+/nix/store/miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8/bin/llvm-config
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0067 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /nix/store/x45d95acx6rybkb5cidrxxffval9k2pg-gcc-wrapper-14.3.0/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /nix/store/x45d95acx6rybkb5cidrxxffval9k2pg-gcc-wrapper-14.3.0/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- CMAKE_SYSTEM_NAME: Linux
+-- CMAKE_SYSTEM_PROCESSOR: x86_64
+-- CMAKE_LIBRARY_ARCHITECTURE: 
+-- Performing Test HAVE_WARN_INCOMPATIBLE_POINTER_TYPES
+-- Performing Test HAVE_WARN_INCOMPATIBLE_POINTER_TYPES - Success
+-- Performing Test HAVE_C_WERROR_RETURN_TYPE
+-- Performing Test HAVE_C_WERROR_RETURN_TYPE - Success
+-- Performing Test HAVE_CXX_WERROR_RETURN_TYPE
+-- Performing Test HAVE_CXX_WERROR_RETURN_TYPE - Success
+-- Performing Test HAVE_C_WERROR_VLA
+-- Performing Test HAVE_C_WERROR_VLA - Success
+-- Performing Test HAVE_CXX_WERROR_VLA
+-- Performing Test HAVE_CXX_WERROR_VLA - Success
+-- Pocl source Git commit: 5d5b8b9e6184938bfe1a5817a48d3e6d8c5fb415
+-- Pocl source Git branch: * (HEAD detached at FETCH_HEAD)
+-- Pocl source Git describe: 5d5b8b9
+-- Host CPU cores: 8
+-- Found PkgConfig: /nix/store/2ck3pz4nrnavkkhy17237dqad91310xk-pkg-config-wrapper-0.29.2/bin/pkg-config (found version "0.29.2")
+-- Checking for module 'hwloc>=1.0'
+--   No package 'hwloc' found
+-- Using hwloc (cached): 0
+-- L1D Cacheline size detected: 64
+-- Compiler supports IPO: YES
+-- Enable Link-Time Optimization (IPO) while building pocl runtime : 1
+-- Using llvm-config: /nix/store/miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8/bin/llvm-config
+-- LLVM binaries suffix : 
+-- llvm-config's LLVM_VERSION_FULL is: 20.1.8
+-- llvm-config's LLVM_VERSION_FULL: 20.1.8
+-- Setting up LLVM using llvm-config 
+-- Using llvm-config: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-config
+-- llvm-config's LLVM_PREFIX is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8
+-- llvm-config's LLVM_CFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include  -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_CXXFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include -std=c++17   -fno-exceptions -funwind-tables -fno-rtti -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_CPPFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_LDFLAGS is: -L/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- llvm-config's LLVM_BINDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin
+-- llvm-config's LLVM_LIBDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- llvm-config's LLVM_INCLUDE_DIRS is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include
+-- llvm-config's LLVM_CMAKEDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/cmake/llvm
+-- llvm-config's LLVM_ALL_TARGETS is: X86 RISCV NVPTX
+-- llvm-config's LLVM_HOST_TARGET is: x86_64-pc-linux-gnu
+-- llvm-config's LLVM_BUILD_MODE is: Release
+-- llvm-config's LLVM_ASSERTS_BUILD is: OFF
+-- llvm-config's LLVM_SYSLIBS is: 
+-- llvm-config's LLVM_LIBS is: -lLLVMWindowsManifest -lLLVMXRay -lLLVMLibDriver -lLLVMDlltoolDriver -lLLVMTelemetry -lLLVMTextAPIBinaryReader -lLLVMCoverage -lLLVMLineEditor -lLLVMNVPTXCodeGen -lLLVMNVPTXDesc -lLLVMNVPTXInfo -lLLVMRISCVTargetMCA -lLLVMRISCVDisassembler -lLLVMRISCVAsmParser -lLLVMRISCVCodeGen -lLLVMRISCVDesc -lLLVMRISCVInfo -lLLVMX86TargetMCA -lLLVMX86Disassembler -lLLVMX86AsmParser -lLLVMX86CodeGen -lLLVMX86Desc -lLLVMX86Info -lLLVMOrcDebugging -lLLVMOrcJIT -lLLVMWindowsDriver -lLLVMMCJIT -lLLVMJITLink -lLLVMInterpreter -lLLVMExecutionEngine -lLLVMRuntimeDyld -lLLVMOrcTargetProcess -lLLVMOrcShared -lLLVMDWP -lLLVMDebugInfoLogicalView -lLLVMDebugInfoGSYM -lLLVMOption -lLLVMObjectYAML -lLLVMObjCopy -lLLVMMCA -lLLVMMCDisassembler -lLLVMLTO -lLLVMPasses -lLLVMReconv -lLLVMHipStdPar -lLLVMCFGuard -lLLVMCoroutines -lLLVMipo -lLLVMVectorize -lLLVMSandboxIR -lLLVMLinker -lLLVMInstrumentation -lLLVMFrontendOpenMP -lLLVMFrontendOffloading -lLLVMFrontendOpenACC -lLLVMFrontendHLSL -lLLVMFrontendDriver -lLLVMFrontendAtomic -lLLVMExtensions -lLLVMDWARFLinkerParallel -lLLVMDWARFLinkerClassic -lLLVMDWARFLinker -lLLVMGlobalISel -lLLVMMIRParser -lLLVMAsmPrinter -lLLVMSelectionDAG -lLLVMCodeGen -lLLVMTarget -lLLVMObjCARCOpts -lLLVMCodeGenTypes -lLLVMCGData -lLLVMIRPrinter -lLLVMInterfaceStub -lLLVMFileCheck -lLLVMFuzzMutate -lLLVMScalarOpts -lLLVMInstCombine -lLLVMAggressiveInstCombine -lLLVMTransformUtils -lLLVMBitWriter -lLLVMAnalysis -lLLVMProfileData -lLLVMSymbolize -lLLVMDebugInfoBTF -lLLVMDebugInfoPDB -lLLVMDebugInfoMSF -lLLVMDebugInfoCodeView -lLLVMDebugInfoDWARF -lLLVMObject -lLLVMTextAPI -lLLVMMCParser -lLLVMIRReader -lLLVMAsmParser -lLLVMMC -lLLVMBitReader -lLLVMFuzzerCLI -lLLVMCore -lLLVMRemarks -lLLVMBitstreamReader -lLLVMBinaryFormat -lLLVMTargetParser -lLLVMTableGen -lLLVMSupport -lLLVMDemangle
+-- Searching for Host LLVM binaries in /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin
+-- Found clang: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/clang
+-- Found clang++: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/clang++
+-- Found opt: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/opt
+-- Found llc: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llc
+-- Found llvm-as: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-as
+-- Found llvm-dis: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-dis
+-- Found llvm-link: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-link
+-- Found llvm-spirv: /nix/store/xy8yhxhvg4zlg1rqx1vzxvjnry08g2jj-SPIRV-LLVM-Translator-20.1.5/bin/llvm-spirv
+-- LLVM IR checks not enabled, FileCheck not found.
+-- Using Target llvm-spirv: /nix/store/xy8yhxhvg4zlg1rqx1vzxvjnry08g2jj-SPIRV-LLVM-Translator-20.1.5/bin/llvm-spirv
+-- Did NOT find spirv-link!
+-- LLVMSPIRV library NOT found: LLVM_SPIRV_INCLUDEDIR-NOTFOUND | LLVM_SPIRV_LIB-NOTFOUND
+-- LLVM link test OK
+-- Running Clang link test
+-- Clang link test OK
+-- Looking for fork
+-- Looking for fork - found
+-- Looking for fsync
+-- Looking for fsync - found
+-- Looking for sleep
+-- Looking for sleep - found
+-- Looking for getrlimit
+-- Looking for getrlimit - found
+-- Looking for utime
+-- Looking for utime - found
+-- Looking for ANNOTATE_HAPPENS_BEFORE
+-- Looking for ANNOTATE_HAPPENS_BEFORE - not found
+-- Looking for futimens
+-- Looking for futimens - found
+-- Looking for posix_memalign
+-- Looking for posix_memalign - found
+-- Looking for clock_gettime
+-- Looking for clock_gettime - found
+-- Looking for fdatasync
+-- Looking for fdatasync - found
+-- Looking for mkdtemp
+-- Looking for mkdtemp - found
+-- Looking for mkstemps
+-- Looking for mkstemps - found
+-- Looking for vfork
+-- Looking for vfork - found
+-- Looking for mkostemps
+-- Looking for mkostemps - found
+-- Looking for dladdr
+-- Looking for dladdr - found
+-- Performing Test HOST_COMPILER_SUPPORTS_FLOAT16
+-- Performing Test HOST_COMPILER_SUPPORTS_FLOAT16 - Success
+-- Host side compiler support for _Float16: 1
+-- Performing Test HAVE_64BIT_ATOMICS_WITHOUT_LIB
+-- Performing Test HAVE_64BIT_ATOMICS_WITHOUT_LIB - Success
+-- Private Datadir Relative path: share/pocl
+-- LibSVML and LibIRC not found
+-- Looking for _ZGVdN8v_tanf
+-- Looking for _ZGVdN8v_tanf - found
+-- libmvec found at /nix/store/vr7ds8vwbl2fz7pr221d5y0f8n9a5wda-glibc-2.40-218/lib/libmvec.so, and seems to provide required functions
+-- Found Python3: /nix/store/qq01m56bk9qqdfi1bz4y9rfi5vzz6ma5-python3-3.13.11-env/bin/python3.13 (found suitable version "3.13.11", minimum required is "3.8") found components: Interpreter
+-- libdl found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- libxsmm or libblas not found, XSMM disabled
+-- NOTE: If you meant to use a git build of libxsmm you may have to manually bump the version in its version.txt before building.
+-- Checking for module 'ocl-icd>=1.3'
+--   Found ocl-icd, version 2.3.4
+-- Using an ICD loader (cached): 1
+-- Run tests with ICD: 1
+-- Using PoCL's OpenCL 3.1 headers
+-- CPU device support for cl_khr_fp16 disabled
+-- HOST_CPU_ENABLE_CL_KHR_KERNEL_CLOCK: 0
+-- Failed to find tcecc or openasip-config, disabling TCE
+-- TCE support (cached): 0
+-- Building the following device drivers:  formosa
+-- FORMOSA Kernel BC: /workspace/.a1-cache/pocl-build/lib/kernel/formosa/kernel-riscv64-formosa.bc
+-- Building Formosa device driver
+-- CPACK_DEBIAN_ICD_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_ICD_PACKAGE_NAME
+-- CPACK_DEBIAN_ICD_PACKAGE_PROVIDES
+-- CPACK_DEBIAN_ICD_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_BREAKS
+-- CPACK_DEBIAN_LIB_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_NAME
+-- CPACK_DEBIAN_LIB_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_REPLACES
+-- OPENCL_LIBS: Threads::Threads;/nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib/libOpenCL.so
+-- OPENCL_CFLAGS: 
+-- OPENCL_LIBDIR: /nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib
+-- OPENCL_LIBNAME: libOpenCL.so
+-- POCLU LINK OPTS: poclu;Threads::Threads;/nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib/libOpenCL.so;-lm
+-- CPACK_DEBIAN_ICD_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_ICD_PACKAGE_NAME
+-- CPACK_DEBIAN_ICD_PACKAGE_PROVIDES
+-- CPACK_DEBIAN_ICD_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_BREAKS
+-- CPACK_DEBIAN_LIB_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_NAME
+-- CPACK_DEBIAN_LIB_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_REPLACES
+-- CPACK_DEBIAN_POCLCC_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_POCLCC_PACKAGE_NAME
+--  
+-- *********************** SUMMARY ***************************
+--  
+-- ******* Directories:
+--  
+-- CMAKE_INSTALL_PREFIX: /workspace/.a1-cache/pocl-local
+-- POCL_INSTALL_CMAKE_CONFIG_DIR: /workspace/.a1-cache/pocl-local/lib64/pocl/cmake
+-- POCL_INSTALL_ICD_VENDORDIR: /workspace/.a1-cache/pocl-local/etc/OpenCL/vendors
+-- POCL_INSTALL_OPENCL_HEADER_DIR: /workspace/.a1-cache/pocl-local/include/CL
+-- POCL_INSTALL_PKGCONFIG_DIR: /workspace/.a1-cache/pocl-local/lib64/pkgconfig
+-- POCL_INSTALL_PRIVATE_DATADIR: /workspace/.a1-cache/pocl-local/share/pocl
+-- POCL_INSTALL_PRIVATE_HEADER_DIR: /workspace/.a1-cache/pocl-local/share/pocl/include
+-- POCL_INSTALL_PRIVATE_LIBDIR: /workspace/.a1-cache/pocl-local/lib64/pocl
+-- POCL_INSTALL_PUBLIC_BINDIR: /workspace/.a1-cache/pocl-local/bin
+-- POCL_INSTALL_PUBLIC_HEADER_DIR: /workspace/.a1-cache/pocl-local/include
+-- POCL_INSTALL_PUBLIC_LIBDIR: /workspace/.a1-cache/pocl-local/lib64
+--  
+--  
+-- ******* Host LLVM Programs:
+--  
+-- LLVM_OPT: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/opt
+-- LLVM_LLC: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llc
+-- LLVM_AS: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-as
+-- LLVM_LINK: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-link
+-- LLVM_FILECHECK: HOST_LLVM_FILECHECK-NOTFOUND
+-- WITH_LLVM_CONFIG (User preferred llvm-config): /nix/store/miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8/bin/llvm-config
+-- LLVM_CONFIG_BIN: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-config
+--  
+-- ******* Various Flags:
+--  
+-- HAVE_CLOCK_GETTIME: 1
+-- HAVE_GLEW: 
+-- HAVE_LIBXSMM: 0
+-- HAVE_LIBJPEG_TURBO: 
+-- HAVE_ONNXRT: 
+-- HAVE_OPENCV: 
+-- HOST_AS_FLAGS:  
+-- HOST_CLANG_FLAGS: --target=x86_64-unknown-linux-gnu 
+-- HOST_LD_FLAGS: -shared -nostartfiles 
+-- HOST_LLC_FLAGS: -relocation-model=pic -mtriple=x86_64-unknown-linux-gnu 
+-- 
+-- LIB_API_VERSION: 2
+-- LIB_BUILD_VERSION: 2.17.0
+-- ICD_LD_FLAGS: -Wl,-Bsymbolic
+-- EXTRA_KERNEL_FLAGS: 
+-- EXTRA_KERNEL_CXX_FLAGS: 
+-- EXTRA_KERNEL_CL_FLAGS: 
+-- EXTRA_KERNEL_C_FLAGS: 
+-- final KERNEL_CXX_FLAGS: -xc++ -std=c++11 -fno-stack-protector -fPIC -fno-jump-tables 
+-- final KERNEL_CL_FLAGS: -xcl -fno-stack-protector -fPIC -fno-jump-tables 
+-- final KERNEL_C_FLAGS: -xc -std=c11 -D__CBUILD__ -fno-math-errno -fno-stack-protector -fPIC -fno-jump-tables 
+-- 
+-- LLVM_VERSION: 20.1
+-- LLVM_HAS_RTTI: 
+-- LLVM_ASSERTS_BUILD: OFF
+-- LLVM_BUILD_MODE: Release
+-- LLVM_LIBDIR: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- LLVM_INCLUDE_DIRS: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include
+-- LLVM_ALL_TARGETS: X86 RISCV NVPTX
+-- LLVM_HOST_TARGET: x86_64-pc-linux-gnu
+-- HAVE_LLVM_SPIRV: 1
+-- HAVE_LLVM_SPIRV_LIB: 
+-- HAVE_LLVM_SPIRV_LIB_ERROR_HANDLING: 0
+-- USE_LLVM_SPIRV_TARGET: 
+-- 
+-- MAX_EXTENDED_ALIGNMENT: 
+-- OCL_KERNEL_TARGET: 
+-- OCL_KERNEL_TARGET_CPU: 
+-- HOST_DEVICE_ADDRESS_BITS: 64
+-- HOST_CPU_ENABLE_CL_KHR_FP16: 0
+-- HOST_CPU_ENABLE_CL_KHR_FP64: 0
+-- HOST_CPU_ENABLE_SPIRV: OFF
+-- 
+-- ----------- -------------------------------- --------
+-- libpocl will be linked to these llvm libs:
+-- /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMWindowsManifest.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMXRay.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLibDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDlltoolDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTelemetry.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTextAPIBinaryReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCoverage.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLineEditor.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXDesc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXInfo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVTargetMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVDisassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVAsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVDesc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVInfo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86TargetMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Disassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86AsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86CodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Desc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Info.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcDebugging.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcJIT.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMWindowsDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCJIT.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMJITLink.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInterpreter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMExecutionEngine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRuntimeDyld.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcTargetProcess.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcShared.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWP.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoLogicalView.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoGSYM.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOption.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjectYAML.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjCopy.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCDisassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLTO.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMPasses.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMReconv.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMHipStdPar.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCFGuard.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCoroutines.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMipo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMVectorize.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSandboxIR.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLinker.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInstrumentation.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOpenMP.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOffloading.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOpenACC.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendHLSL.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendAtomic.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMExtensions.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinkerParallel.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinkerClassic.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinker.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMGlobalISel.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMIRParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAsmPrinter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSelectionDAG.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTarget.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjCARCOpts.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCodeGenTypes.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCGData.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMIRPrinter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInterfaceStub.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFileCheck.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFuzzMutate.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMScalarOpts.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInstCombine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAggressiveInstCombine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTransformUtils.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitWriter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAnalysis.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMProfileData.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSymbolize.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoBTF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoPDB.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoMSF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoCodeView.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoDWARF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObject.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTextAPI.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMIRReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMC.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFuzzerCLI.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCore.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRemarks.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitstreamReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBinaryFormat.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTargetParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTableGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSupport.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDemangle.so
+-- ----------- -------------------------------- --------
+-- libpocl will be linked to these clang libs:
+-- /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libclang-cpp.so
+-- ----------- -------------------------------- --------
+-- system libs libpocl will be linked to (LLVM_SYSLIBS):
+-- 
+-- ----------- -------------------------------- --------
+-- ******* Enabled features:
+--  
+-- DEVELOPER_MODE: OFF
+-- ENABLE_CONFORMANCE: OFF
+-- ENABLE_HWLOC: OFF
+-- RENAME_POCL: OFF
+-- ENABLE_IPO: YES
+-- ENABLE_ICD: ON
+-- ENABLE_TCE: OFF
+-- ENABLE_TCEMC: 0
+-- ENABLE_HSA: OFF
+-- ENABLE_ALMAIF_DEVICE: OFF
+-- ENABLE_CUDA: OFF
+-- ENABLE_FORMOSA: ON
+-- ENABLE_CUDNN: OFF
+-- ENABLE_HOST_CPU_DEVICES: OFF
+-- ENABLE_PRINTF_IMMEDIATE_FLUSH: ON
+-- ENABLE_VULKAN: OFF
+-- ENABLE_ASAN (address sanitizer): OFF
+-- ENABLE_LSAN (leak sanitizer): OFF
+-- ENABLE_TSAN (thread sanitizer): OFF
+-- ENABLE_UBSAN (UB sanitizer): OFF
+-- ENABLE_LTTNG: OFF
+-- ENABLE_POCL_BUILDING: ON
+-- ENABLE_RELOCATION: ON
+-- ENABLE_PROXY_DEVICE: OFF
+-- ENABLE_PROXY_DEVICE_INTEROP: OFF
+-- ENABLE_REMOTE_SERVER: OFF
+-- ENABLE_REMOTE_CLIENT: OFF
+-- ENABLE_D2D_MIG: 
+-- ENABLE_RDMA: OFF
+-- ENABLE_CL_GET_GL_CONTEXT: 
+-- ENABLE_OPENGL_INTEROP: 
+-- ENABLE_EGL_INTEROP: 
+-- ENABLE_SIGUSR2_HANDLER: ON
+-- ENABLE_SLEEF: ON
+-- ENABLE_SPIRV: ON
+-- ENABLE_VALGRIND: OFF
+-- INSTALL_OPENCL_HEADERS (Install our headers): ON
+-- OCL_DRIVERS (Drivers built):  formosa
+-- OCL_TARGETS (Targets built):  formosa
+-- ENABLE_LLVM: ON
+-- ENABLE_CLANGIR: OFF
+-- POCL_ICD_ABSOLUTE_PATH: ON
+-- POCL_ASSERTS_BUILD: 0
+-- TESTS_USE_ICD: 1
+-- Available testsuites: AMDSDK3.0;ASL;arrayfire;clBLAS;CLBlast;clFFT;chipStar;conformance;CloverLeaf;Glow;Halide;IntelSVM;intel-compute-samples;oneapi-samples;simple-sycl-samples;dpcpp-book-samples;opencl-book-samples;OpenCV;OpenVX_CTS;Parboil;piglit;polybenchGPU;PyOpenCL;Rodinia;shoc;sycl-bench;SYCL_CTS;VexCL;ViennaCL;UnitCL
+-- Enabled testsuites: 
+-- Disabled testsuites: AMDSDK3.0;ASL;arrayfire;clBLAS;CLBlast;clFFT;chipStar;conformance;CloverLeaf;Glow;Halide;IntelSVM;intel-compute-samples;oneapi-samples;simple-sycl-samples;dpcpp-book-samples;opencl-book-samples;OpenCV;OpenVX_CTS;Parboil;piglit;polybenchGPU;PyOpenCL;Rodinia;shoc;sycl-bench;SYCL_CTS;VexCL;ViennaCL;UnitCL
+-- Testsuites are built from git master: OFF
+-- Enable internal doxygen documentation: OFF
+-- Kernel caching: ON
+-- Kernel library CPU variants: native
+-- Kernel library distro build: 0
+-- Use pocl custom memory allocator: OFF
+-- L1d cacheline size: 64
+-- Configuring done (15.2s)
+-- Generating done (0.2s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    ENABLE_LIBLLVMOPENCL
+
+
+-- Build files have been written to: /workspace/.a1-cache/pocl-build

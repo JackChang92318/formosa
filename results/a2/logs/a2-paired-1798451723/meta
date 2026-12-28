@@ -1,0 +1,22 @@
+68a0388d9a43e587f8cccbedd1904b6aaa5ec708
+wsl.exe -d Ubuntu -u wsl-user --exec docker run --name a2-paired-1798451723 --rm --pull=never --network=none --user 1000:1000 -e HOME=/tmp -e TMP=/tmp -e TEMP=/tmp -e TEMPDIR=/tmp -e TMPDIR=/tmp -e NIX_BUILD_TOP=/tmp --tmpfs /tmp:rw\,exec\,mode=1777 -v /path/to/formosa:/workspace -w /workspace ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573 bash -c set\ -eo\ pipefail\;\ rc=\(/nix/store/\*-nix-shell-rc\)\;\ test\ \"\$\{#rc\[@\]\}\"\ =\ 1\;\ source\ \"\$\{rc\[0\]\}\"\;\ ln\ -s\ /workspace/.a1-cache\ /tmp/.xmake\;\ eval\ \"\$1\" bash xmake\ f\ -m\ release\ --workflow=opencl\ -o\ build-opencl-trace\ --fw-enable-trace=y\ --lv-enable-perfetto=y\ \&\&\ xmake\ -j2\ \&\&\ cmake\ --build\ .a1-cache/pocl-build\ -j2\ --target\ install\ \&\&\ source\ results/a2/env.sh\ \&\&\ test\ \!\ -e\ results/a2/paired\ \&\&\ xmake\ perf\ -j1\ -o\ results/a2/paired\ \"opencl-rodinia-kmeans/\*\"\ \&\&\ xmake\ f\ -m\ release\ --workflow=opencl\ -o\ build-opencl\ --fw-enable-trace=n\ --lv-enable-perfetto=n\ \&\&\ xmake\ -j2\ \&\&\ cmake\ --build\ .a1-cache/pocl-build\ -j2\ --target\ install 
+2026-12-28T17:55:23+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1732243456  3303559168    78434304  3668115456  6597287936
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5138944000 1020969877504   1% /
+cpu  605661 0 119910 6336070 9270 0 118857 0 0 0
+exit=0 seconds=80
+2026-12-28T17:56:43+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1791066112  3228925952    78536704  3684302848  6538465280
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5144887296 1020963934208   1% /
+cpu  618236 0 121318 6385650 9621 0 119895 0 0 0
+264M	build
+268M	build-opencl
+268M	build-opencl-trace
+1.7M	outputs
+353M	.a1-cache

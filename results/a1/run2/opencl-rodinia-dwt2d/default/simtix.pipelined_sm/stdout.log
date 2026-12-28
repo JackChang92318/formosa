@@ -1,0 +1,151 @@
+09:06:41.518  I  [         0 ns]  Loaded 89 modules in 3.721 ms
+[38;5;232m■ ■ [0m[38;5;22m■  [0m[1;37mDRAMSys 5.6.0, Copyright (c) 2026[0m
+[38;5;232m■ [0m[38;5;22m■ [0m[38;5;28m■  [0mRPTU Kaiserslautern-Landau,
+[38;5;22m■ [0m[38;5;28m■ [0m[38;5;82m■  [0mFraunhofer IESE
+===========================================================================
+Memory Configuration:
+
+ Memory type:           LPDDR4
+ Memory size in bytes:  2147483648
+ Channels:              1
+ Ranks per channel:     1
+ Banks per rank:        8
+ Rows per bank:         131072
+ Columns per row:       1024
+ Device width in bits:  16
+ Device size in bits:   17179869184
+ Device size in bytes:  2147483648
+ Devices per rank:      1
+
+MBB2 is mark reconv
+MBB2 is mark reconv
+MBB212 is mark reconv
+MBB188 is mark reconv
+MBB175 is mark reconv
+MBB174 is mark reconv
+MBB168 is mark reconv
+MBB159 is mark reconv
+MBB184 is mark reconv
+MBB158 is mark reconv
+MBB217 is mark reconv
+MBB153 is mark reconv
+MBB162 is mark reconv
+MBB147 is mark reconv
+MBB142 is mark reconv
+MBB222 is mark reconv
+MBB137 is mark reconv
+MBB114 is mark reconv
+MBB32 is mark reconv
+MBB26 is mark reconv
+MBB100 is mark reconv
+MBB183 is mark reconv
+MBB23 is mark reconv
+MBB10 is mark reconv
+MBB182 is mark reconv
+MBB22 is mark reconv
+MBB93 is mark reconv
+MBB9 is mark reconv
+MBB189 is mark reconv
+MBB15 is mark reconv
+MBB83 is mark reconv
+MBB103 is mark reconv
+MBB31 is mark reconv
+MBB87 is mark reconv
+MBB6 is mark reconv
+MBB38 is mark reconv
+MBB71 is mark reconv
+MBB27 is mark reconv
+MBB14 is mark reconv
+MBB5 is mark reconv
+MBB166 is mark reconv
+MBB113 is mark reconv
+MBB108 is mark reconv
+MBB61 is mark reconv
+MBB84 is mark reconv
+MBB107 is mark reconv
+MBB99 is mark reconv
+MBB37 is mark reconv
+MBB167 is mark reconv
+MBB66 is mark reconv
+MBB109 is mark reconv
+MBB178 is mark reconv
+MBB77 is mark reconv
+MBB33 is mark reconv
+MBB91 is mark reconv
+MBB92 is mark reconv
+
+Source file:		./input.rgb
+ Dimensions:		32x32
+ Components count:	3
+ Bit depth:		8
+ DWT levels:		1
+ Forward transform:	1
+ 9/7 transform:		0
+Loading ipnput: ./input.rgb
+precteno 3072, inputsize 3072
+
+*** 1 stages of 2D forward DWT:
+sliding steps = 1 , gx = 1 , gy = 4 
+kl_fdwt53Kernel in launchFDW53Kernel has finished
+
+*** 1 stages of 2D forward DWT:
+sliding steps = 1 , gx = 1 , gy = 4 
+kl_fdwt53Kernel in launchFDW53Kernel has finished
+
+*** 1 stages of 2D forward DWT:
+sliding steps = 1 , gx = 1 , gy = 4 
+kl_fdwt53Kernel in launchFDW53Kernel has finished
+
+Writing to input.rgb.dwt.r (32 x 32)
+
+Writing to input.rgb.dwt.g (32 x 32)
+
+Writing to input.rgb.dwt.b (32 x 32)
+Init: 1747.994995
+MemAlloc: 0.012000
+HtoD: 0.000000
+Exec: 260.402802
+DtoH: 167.076004
+Close: 0.024000
+Total: 3561.982910
+===========================================================================
+Address Mapping:
+
+ By 0000000000000000000000000000000000000000000000000000000000000001
+ Co 0000000000000000000000000000000000000000000000000000000000000010
+ Co 0000000000000000000000000000000000000000000000000000000000000100
+ Co 0000000000000000000000000000000000000000000000000000000000001000
+ Co 0000000000000000000000000000000000000000000000000000000000010000
+ Co 0000000000000000000000000000000000000000000000000000000000100000
+ Co 0000000000000000000000000000000000000000000000000000000001000000
+ Co 0000000000000000000000000000000000000000000000000000000010000000
+ Co 0000000000000000000000000000000000000000000000000000000100000000
+ Co 0000000000000000000000000000000000000000000000000000001000000000
+ Co 0000000000000000000000000000000000000000000000000000010000000000
+ Ro 0000000000000000000000000000000000000000000000000100000000000000
+ Ro 0000000000000000000000000000000000000000000000001000000000000000
+ Ro 0000000000000000000000000000000000000000000000010000000000000000
+ Ro 0000000000000000000000000000000000000000000000100000000000000000
+ Ro 0000000000000000000000000000000000000000000001000000000000000000
+ Ro 0000000000000000000000000000000000000000000010000000000000000000
+ Ro 0000000000000000000000000000000000000000000100000000000000000000
+ Ro 0000000000000000000000000000000000000000001000000000000000000000
+ Ro 0000000000000000000000000000000000000000010000000000000000000000
+ Ro 0000000000000000000000000000000000000000100000000000000000000000
+ Ro 0000000000000000000000000000000000000001000000000000000000000000
+ Ro 0000000000000000000000000000000000000010000000000000000000000000
+ Ro 0000000000000000000000000000000000000100000000000000000000000000
+ Ro 0000000000000000000000000000000000001000000000000000000000000000
+ Ro 0000000000000000000000000000000000010000000000000000000000000000
+ Ro 0000000000000000000000000000000000100000000000000000000000000000
+ Ro 0000000000000000000000000000000001000000000000000000000000000000
+ Ba 0000000000000000000000000000000000000000000000000000100000000000
+ Ba 0000000000000000000000000000000000000000000000000001000000000000
+ Ba 0000000000000000000000000000000000000000000000000010000000000000
+===========================================================================
+Starting scheduler...
+09:06:45.143  I  [   1374397 ns]  [/OSCI/SystemC] Simulation stopped by user.
+09:06:45.143  I  [   1374397 ns]  Writing stats to /workspace/results/a1/run2/opencl-rodinia-dwt2d/default/simtix.pipelined_sm/stats.toml
+Running OpenCL program: /usr/bin/env LD_PRELOAD=/workspace/build-opencl/lib/libopencl.rodinia-readback.so FORMOSA_BENCHMARK_READBACK=/tmp/formosa-readbacks-9u0jxsi7 /workspace/build-opencl/bin/opencl-rodinia-dwt2d -D 32x32 -l 1 -5 input.rgb
+OpenCL program exited with status: 0
+Rodinia dwt2d: validation passed

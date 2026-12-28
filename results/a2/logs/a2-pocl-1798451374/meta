@@ -1,0 +1,22 @@
+8cfb9d9788acb808349ea19f29c368241af3bbe4
+wsl.exe -d Ubuntu -u wsl-user --exec docker run --name a2-pocl-1798451374 --rm --pull=never --network=none --user 1000:1000 -e HOME=/tmp -e TMP=/tmp -e TEMP=/tmp -e TEMPDIR=/tmp -e TMPDIR=/tmp -e NIX_BUILD_TOP=/tmp --tmpfs /tmp:rw\,exec\,mode=1777 -v /path/to/formosa:/workspace -w /workspace ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573 bash -c set\ -eo\ pipefail\;\ rc=\(/nix/store/\*-nix-shell-rc\)\;\ test\ \"\$\{#rc\[@\]\}\"\ =\ 1\;\ source\ \"\$\{rc\[0\]\}\"\;\ ln\ -s\ /workspace/.a1-cache\ /tmp/.xmake\;\ eval\ \"\$1\" bash llvm-config\ --version\;\ for\ name\ in\ llvm-spirv\ formosa-clang\ llvm-config\;\ do\ command\ -v\ \"\$name\"\ \|\|\ :\;\ done\;\ cmake\ -S\ .a1-cache/pocl-source\ -B\ .a1-cache/pocl-build\ -G\ Ninja\ -DCMAKE_BUILD_TYPE=Release\ -DWITH_LLVM_CONFIG=\$\(command\ -v\ llvm-config\)\ -DENABLE_SPIRV=ON\ -DLLVM_SPIRV=\$\(command\ -v\ llvm-spirv\)\ -DFORMOSA_CLANG_PATH=\$\(command\ -v\ formosa-clang\)\ -DLLC_TRIPLE=x86_64-unknown-linux-gnu\ -DENABLE_ICD=ON\ -DENABLE_FORMOSA=ON\ -DENABLE_CUDA=OFF\ -DENABLE_TCE=OFF\ -DENABLE_HSA=OFF\ -DENABLE_VULKAN=OFF\ -DENABLE_LEVEL0=OFF\ -DENABLE_LATEST_CXX_STD=ON\ -DENABLE_LIBLLVMOPENCL=ON\ -DENABLE_HOST_CPU_DEVICES=OFF\ -DINSTALL_OPENCL_HEADERS=ON\ -DFormosa_DIR=/workspace/outputs/out/lib/cmake/Formosa\ -DCMAKE_INSTALL_PREFIX=/workspace/.a1-cache/pocl-local 
+2026-12-28T17:49:34+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1778700288  3664723968    78434304  3253878784  6550831104
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5039001600 1021069819904   1% /
+cpu  559451 0 113703 6111131 8800 0 114375 0 0 0
+exit=0 seconds=17
+2026-12-28T17:49:51+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1786966016  3561160704    78536704  3350990848  6542565376
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5051691008 1021057130496   1% /
+cpu  560770 0 114181 6122743 8825 0 114580 0 0 0
+264M	build
+264M	build-opencl
+263M	build-opencl-trace
+1.7M	outputs
+277M	.a1-cache

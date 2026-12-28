@@ -1,0 +1,1 @@
+{"name":"opencl-montecarlo\/seeded\/simtix.pipelined_sm","rundir":"\/workspace","args":["4099","4294967295"],"sm":"simtix.pipelined_sm","wrapper":[],"input_dirs":["\/workspace\/tests\/opencl\/formosa\/montecarlo"],"config":"","outputs":{},"passed":true,"build_dir":"\/workspace\/build-opencl","source_dir":"\/workspace"}

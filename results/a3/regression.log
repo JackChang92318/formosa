@@ -1,0 +1,22 @@
+SM 1
+opencl-parboil-histo/simtix.pipelined_sm 563 original TOML leaves preserved
+opencl-parboil-sgemm/simtix.pipelined_sm 563 original TOML leaves preserved
+opencl-parboil-spmv/simtix.pipelined_sm 563 original TOML leaves preserved
+opencl-rodinia-bfs/4k/simtix.pipelined_sm 563 original TOML leaves preserved
+opencl-rodinia-hotspot/simtix.pipelined_sm 563 original TOML leaves preserved
+opencl-rodinia-kmeans/simtix.pipelined_sm 563 original TOML leaves preserved
+opencl-shoc-fft/simtix.pipelined_sm 563 original TOML leaves preserved
+opencl-shoc-scan/simtix.pipelined_sm 563 original TOML leaves preserved
+opencl-shoc-sort/simtix.pipelined_sm 563 original TOML leaves preserved
+SM 2
+opencl-parboil-histo/simtix.pipelined_sm 1102 original TOML leaves preserved
+opencl-parboil-sgemm/simtix.pipelined_sm 1102 original TOML leaves preserved
+opencl-parboil-spmv/simtix.pipelined_sm 1102 original TOML leaves preserved
+opencl-rodinia-bfs/4k/simtix.pipelined_sm 1102 original TOML leaves preserved
+opencl-rodinia-hotspot/simtix.pipelined_sm 1102 original TOML leaves preserved
+opencl-rodinia-kmeans/simtix.pipelined_sm 1102 original TOML leaves preserved
+opencl-shoc-fft/simtix.pipelined_sm 1102 original TOML leaves preserved
+opencl-shoc-scan/simtix.pipelined_sm 1102 original TOML leaves preserved
+opencl-shoc-sort/simtix.pipelined_sm 1102 original TOML leaves preserved
+PASS: all A1 differences exactly reconciled with A2, no new drift.
+exit=0

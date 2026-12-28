@@ -1,0 +1,5 @@
+28d03dc9f9cef0594c7566ed941e4b46b17d21a945b72d1848f49bd76a4a7b80  build-opencl/bin/lv
+83a90cde661a2e49c75c6e628b97f234b8d0dd723852a773af46ad4e0643cebe  build-opencl/bin/gpufw.elf
+c45fe409209a79c739e199ff0723087bcc3872a5398e4286d447dc4a1322c3f8  build-opencl/bin/fwrom.elf
+9a212452e84f9af72e105dbac6fa82bc2f8cce969cf2cdf6e6400c5e1c74783d  .a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+841e0456fec47b14e60dbb2587bf50fdaceeeee4db1049743c6826991942fb8b  .a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so

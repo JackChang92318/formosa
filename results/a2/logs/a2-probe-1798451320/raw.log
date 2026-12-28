@@ -1,0 +1,24 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl/etc/OpenCL/vendors
+libpocl.so
+libpocl.so.2
+libpocl.so.2.17.0
+pkgconfig
+pocl
+/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl
+/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl/lib/pocl/libpocl-devices-formosa.so
+/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl/include/CL/cl_formosa_stack_remap.h
+/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl/share/pocl/formosa
+/nix/store/nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl/share/pocl/kernel-riscv64-formosa.bc
+/nix/store/wkw1m51jngyw0jrimgymm9zbb14pq931-busybox-1.36.1/bin/taskset
+/nix/store/miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8/bin/llvm-config
+0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8
+969w54bkcz5h8sy7v3bhnclpkzn7jk33-llvm-21.1.7-lib
+fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4
+miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8
+nyymz1j5i8ya8qfa3ibrh7rr87akzqkh-formosa-pocl

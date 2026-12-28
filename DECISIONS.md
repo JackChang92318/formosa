@@ -1,0 +1,11 @@
+# Decisions
+- Preserve tracked AGENTS.md by appending only the local instructions. No simulator source edits.
+- Follow .github/workflows/formosa-regression.yml lines 184–208. CI has temporary HOME and no persistent Xmake mount. Link /tmp/.xmake to the workspace cache across disposable containers. Allow bridge for verified downloads after the recorded DNS failure. Snapshot floating repository HEADs.
+- The workflow build alone does not enforce course Environment step 7. Use the separate measurement configuration and serial perf commands. Keep two compilation jobs for memory headroom.
+- The offline perf build resolved Xmake but lacked per-build SpMV archives. Copied only the two matching .tar.gz files with cp -n from build/.gens/opencl.spmv-data/ to build-opencl/.gens/opencl.spmv-data/. The upstream target verifies their SHA-256 before extraction. Resume xmake -j2 without changing the configuration.
+- A1 retains every numeric field. Official numeric_stats is imported without aliases. A second validation compared raw bytes and both baseline columns against both runs. No exclusions were needed (logs under results).
+- Follow A2 steps 1–4 over the general tracing constraint only for the dedicated diagnostic build. The firmware trace macros require both switches. Preserve the original A1 comparator and manifest by using an isolated replay tree for step 10.
+- Ilha instantiates cp.FastISS, not the legacy cp.CommandProcessor. Implement the CP register semantics in command_processor.cc and wire FastISS after local time settlement. Use the generated address map. Avoid changing the generic runner's CLI.
+PoCL device code pocl-formosa.c:63 calls fsa_cmd_start_kernel. hal/src/hal/hal.cc:942–944 uploads linked gpufw_elf. Rebuild the pinned PoCL against each SDK per hal/README.md:98 and select its ICD only for that process. Never overwrite the original trace evidence.
+- A3 counts timed requests before BlockAligner padding. A live CP gate separates launch-window bytes. Bank-level counts never contribute twice. Compare original fields against A2, then reconcile every A1 difference via deltas.csv.
+- Use the calculated per-case kernel ratio, with one-SM A2 timing semantics maintained at every SM count. Infer no bandwidth ceiling from payload intensity alone. Keep the measured execution commit distinct from any documentation commit.

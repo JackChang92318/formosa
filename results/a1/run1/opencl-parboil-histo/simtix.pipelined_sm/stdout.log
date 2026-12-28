@@ -1,0 +1,165 @@
+08:44:06.606  I  [         0 ns]  Loaded 89 modules in 4.098 ms
+[38;5;232m■ ■ [0m[38;5;22m■  [0m[1;37mDRAMSys 5.6.0, Copyright (c) 2026[0m
+[38;5;232m■ [0m[38;5;22m■ [0m[38;5;28m■  [0mRPTU Kaiserslautern-Landau,
+[38;5;22m■ [0m[38;5;28m■ [0m[38;5;82m■  [0mFraunhofer IESE
+===========================================================================
+Memory Configuration:
+
+ Memory type:           LPDDR4
+ Memory size in bytes:  2147483648
+ Channels:              1
+ Ranks per channel:     1
+ Banks per rank:        8
+ Rows per bank:         131072
+ Columns per row:       1024
+ Device width in bits:  16
+ Device size in bits:   17179869184
+ Device size in bytes:  2147483648
+ Devices per rank:      1
+
+MBB20 is mark reconv
+MBB13 is mark reconv
+MBB11 is mark reconv
+MBB9 is mark reconv
+MBB6 is mark reconv
+MBB4 is mark reconv
+MBB7 is mark reconv
+MBB32 is mark reconv
+MBB30 is mark reconv
+MBB28 is mark reconv
+MBB2 is mark reconv
+MBB4 is mark reconv
+MBB6 is mark reconv
+MBB10 is mark reconv
+MBB8 is mark reconv
+MBB12 is mark reconv
+MBB24 is mark reconv
+MBB14 is mark reconv
+MBB26 is mark reconv
+MBB16 is mark reconv
+MBB18 is mark reconv
+MBB20 is mark reconv
+MBB22 is mark reconv
+MBB92 is mark reconv
+MBB80 is mark reconv
+MBB77 is mark reconv
+MBB83 is mark reconv
+MBB78 is mark reconv
+MBB74 is mark reconv
+MBB68 is mark reconv
+MBB71 is mark reconv
+MBB66 is mark reconv
+MBB62 is mark reconv
+MBB59 is mark reconv
+MBB26 is mark reconv
+MBB56 is mark reconv
+MBB17 is mark reconv
+MBB86 is mark reconv
+MBB2 is mark reconv
+MBB11 is mark reconv
+MBB23 is mark reconv
+MBB32 is mark reconv
+MBB12 is mark reconv
+MBB24 is mark reconv
+MBB8 is mark reconv
+MBB89 is mark reconv
+MBB5 is mark reconv
+MBB20 is mark reconv
+MBB95 is mark reconv
+MBB90 is mark reconv
+MBB6 is mark reconv
+MBB18 is mark reconv
+MBB60 is mark reconv
+MBB29 is mark reconv
+MBB38 is mark reconv
+MBB36 is mark reconv
+MBB14 is mark reconv
+MBB30 is mark reconv
+MBB35 is mark reconv
+MBB65 is mark reconv
+MBB44 is mark reconv
+MBB47 is mark reconv
+MBB42 is mark reconv
+MBB72 is mark reconv
+MBB41 is mark reconv
+MBB50 is mark reconv
+MBB48 is mark reconv
+MBB54 is mark reconv
+MBB84 is mark reconv
+MBB53 is mark reconv
+MBB32 is mark reconv
+MBB24 is mark reconv
+MBB17 is mark reconv
+MBB28 is mark reconv
+MBB14 is mark reconv
+MBB26 is mark reconv
+MBB12 is mark reconv
+MBB16 is mark reconv
+MBB29 is mark reconv
+MBB19 is mark reconv
+MBB3 is mark reconv
+MBB9 is mark reconv
+MBB5 is mark reconv
+MBB2 is mark reconv
+
+IO        : 1.222122
+Kernel    : 18.381351
+ -OCL Overhead       : 1.630297
+ -PreScanKernel      : 0.280521
+ -PostPreMems        : 0.889106
+ -IntermediatesKernel: 0.436532
+ -MainKernel         : 10.060422
+ -FinalKernel        : 5.071738
+Copy      : 1.237539
+Driver    : 18.381360
+CPU/Kernel Overlap: 18.381351
+Timer Wall Time: 20.841055
+===========================================================================
+Address Mapping:
+
+ By 0000000000000000000000000000000000000000000000000000000000000001
+ Co 0000000000000000000000000000000000000000000000000000000000000010
+ Co 0000000000000000000000000000000000000000000000000000000000000100
+ Co 0000000000000000000000000000000000000000000000000000000000001000
+ Co 0000000000000000000000000000000000000000000000000000000000010000
+ Co 0000000000000000000000000000000000000000000000000000000000100000
+ Co 0000000000000000000000000000000000000000000000000000000001000000
+ Co 0000000000000000000000000000000000000000000000000000000010000000
+ Co 0000000000000000000000000000000000000000000000000000000100000000
+ Co 0000000000000000000000000000000000000000000000000000001000000000
+ Co 0000000000000000000000000000000000000000000000000000010000000000
+ Ro 0000000000000000000000000000000000000000000000000100000000000000
+ Ro 0000000000000000000000000000000000000000000000001000000000000000
+ Ro 0000000000000000000000000000000000000000000000010000000000000000
+ Ro 0000000000000000000000000000000000000000000000100000000000000000
+ Ro 0000000000000000000000000000000000000000000001000000000000000000
+ Ro 0000000000000000000000000000000000000000000010000000000000000000
+ Ro 0000000000000000000000000000000000000000000100000000000000000000
+ Ro 0000000000000000000000000000000000000000001000000000000000000000
+ Ro 0000000000000000000000000000000000000000010000000000000000000000
+ Ro 0000000000000000000000000000000000000000100000000000000000000000
+ Ro 0000000000000000000000000000000000000001000000000000000000000000
+ Ro 0000000000000000000000000000000000000010000000000000000000000000
+ Ro 0000000000000000000000000000000000000100000000000000000000000000
+ Ro 0000000000000000000000000000000000001000000000000000000000000000
+ Ro 0000000000000000000000000000000000010000000000000000000000000000
+ Ro 0000000000000000000000000000000000100000000000000000000000000000
+ Ro 0000000000000000000000000000000001000000000000000000000000000000
+ Ba 0000000000000000000000000000000000000000000000000000100000000000
+ Ba 0000000000000000000000000000000000000000000000000001000000000000
+ Ba 0000000000000000000000000000000000000000000000000010000000000000
+===========================================================================
+Starting scheduler...
+08:44:27.509  I  [   9333622 ns]  [/OSCI/SystemC] Simulation stopped by user.
+08:44:27.509  I  [   9333622 ns]  Writing stats to /workspace/results/a1/run1/opencl-parboil-histo/simtix.pipelined_sm/stats.toml
+Running OpenCL program: /workspace/build-opencl/bin/opencl-parboil-histo -o result.dat -i /workspace/build-opencl/testing-data/parboil/inputs/histo.bin 2
+OpenCL program exited with status: 0
+Base implementation of histogramming.
+Maintained by Nady Obeid <[contact removed]>
+
+IO        : 0.000049
+ -Input     : 0.000031
+ -Output    : 0.000018
+Compute   : 0.000006
+Timer Wall Time: 0.000059
+Parboil histo: complete output matches upstream CPU reference

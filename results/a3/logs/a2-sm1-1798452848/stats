@@ -1,0 +1,17 @@
+2026-12-28T18:14:08+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1692471296  3239657472    78434304  3774070784  6637060096
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5163618304 1020945203200   1% /
+cpu  666914 0 133546 7156755 9968 0 131434 0 0 0
+Error response from daemon: No such container: a2-sm1-1798452848
+2026-12-28T18:14:54+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1672232960  3257794560    78983168  3777183744  6657298432
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5164593152 1020944228352   1% /
+cpu  670155 0 134636 7188072 9991 0 132860 0 0 0
+CONTAINER ID   NAME                CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O    PIDS
+2c02977157a9   a2-sm1-1798452848   50.77%    101.1MiB / 7.757GiB   1.27%     0B / 0B   0B / 291kB   16

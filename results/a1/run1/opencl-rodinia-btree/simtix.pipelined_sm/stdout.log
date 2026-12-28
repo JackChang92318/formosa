@@ -1,0 +1,140 @@
+08:46:34.039  I  [         0 ns]  Loaded 89 modules in 3.297 ms
+[38;5;232m■ ■ [0m[38;5;22m■  [0m[1;37mDRAMSys 5.6.0, Copyright (c) 2026[0m
+[38;5;232m■ [0m[38;5;22m■ [0m[38;5;28m■  [0mRPTU Kaiserslautern-Landau,
+[38;5;22m■ [0m[38;5;28m■ [0m[38;5;82m■  [0mFraunhofer IESE
+===========================================================================
+Memory Configuration:
+
+ Memory type:           LPDDR4
+ Memory size in bytes:  2147483648
+ Channels:              1
+ Ranks per channel:     1
+ Banks per rank:        8
+ Rows per bank:         131072
+ Columns per row:       1024
+ Device width in bits:  16
+ Device size in bits:   17179869184
+ Device size in bytes:  2147483648
+ Devices per rank:      1
+
+MBB12 is mark reconv
+MBB9 is mark reconv
+MBB7 is mark reconv
+MBB18 is mark reconv
+MBB13 is mark reconv
+MBB11 is mark reconv
+MBB16 is mark reconv
+MBB7 is mark reconv
+WG size of kernel 1 = 256 WG size of kernel 2 = 256 
+Input File: /workspace/build-opencl/testing-data/rodinia/inputs/btree.txt 
+Command File: /workspace/build-opencl/testing-data/rodinia/inputs/btree-commands.txt 
+Command Buffer: 
+k8 
+j4 4 
+Getting input from file file...
+Transforming data to a GPU suitable structure...
+Tree transformation took 0.000011
+Waiting for command
+> 
+ ******command: k count=8 
+records_elem=256, records_unit_mem=4, records_mem=1024
+knodes_elem=3, knodes_unit_mem=2068, knodes_mem=6204
+Platform: The pocl project
+Device num: 1
+Creating GPU Context
+Device: Formosa Open RISC-V ML-Oriented SIMT Architecture
+-----OpenCL Compiler Output-----
+--------------------------------
+# of blocks = 8, # of threads/block = 256 (ensure that device can handle)
+Time spent in different stages of GPU_CUDA KERNEL:
+Init: 1478.803955
+MemAlloc: 0.004000
+HtoD: 174.157181
+Exec: 256.155334
+DtoH: 9.492150
+Close: 7.968000
+Total: 1926.714966
+> > > 
+******command: j count=4, rSize=4 
+knodes_elem=3, knodes_unit_mem=2068, knodes_mem=6204
+Platform: The pocl project
+Device num: 1
+Creating GPU Context
+Device: Formosa Open RISC-V ML-Oriented SIMT Architecture
+-----OpenCL Compiler Output-----
+--------------------------------
+# of blocks = 4, # of threads/block = 256 (ensure that device can handle)
+Time spent in different stages of GPU_CUDA KERNEL:
+Init: 387.747986
+MemAlloc: 0.006000
+HtoD: 191.741882
+Exec: 245.742783
+DtoH: 19.569511
+Close: 5.732000
+Total: 850.697998
+> > > > > 
+===========================================================================
+Address Mapping:
+
+ By 0000000000000000000000000000000000000000000000000000000000000001
+ Co 0000000000000000000000000000000000000000000000000000000000000010
+ Co 0000000000000000000000000000000000000000000000000000000000000100
+ Co 0000000000000000000000000000000000000000000000000000000000001000
+ Co 0000000000000000000000000000000000000000000000000000000000010000
+ Co 0000000000000000000000000000000000000000000000000000000000100000
+ Co 0000000000000000000000000000000000000000000000000000000001000000
+ Co 0000000000000000000000000000000000000000000000000000000010000000
+ Co 0000000000000000000000000000000000000000000000000000000100000000
+ Co 0000000000000000000000000000000000000000000000000000001000000000
+ Co 0000000000000000000000000000000000000000000000000000010000000000
+ Ro 0000000000000000000000000000000000000000000000000100000000000000
+ Ro 0000000000000000000000000000000000000000000000001000000000000000
+ Ro 0000000000000000000000000000000000000000000000010000000000000000
+ Ro 0000000000000000000000000000000000000000000000100000000000000000
+ Ro 0000000000000000000000000000000000000000000001000000000000000000
+ Ro 0000000000000000000000000000000000000000000010000000000000000000
+ Ro 0000000000000000000000000000000000000000000100000000000000000000
+ Ro 0000000000000000000000000000000000000000001000000000000000000000
+ Ro 0000000000000000000000000000000000000000010000000000000000000000
+ Ro 0000000000000000000000000000000000000000100000000000000000000000
+ Ro 0000000000000000000000000000000000000001000000000000000000000000
+ Ro 0000000000000000000000000000000000000010000000000000000000000000
+ Ro 0000000000000000000000000000000000000100000000000000000000000000
+ Ro 0000000000000000000000000000000000001000000000000000000000000000
+ Ro 0000000000000000000000000000000000010000000000000000000000000000
+ Ro 0000000000000000000000000000000000100000000000000000000000000000
+ Ro 0000000000000000000000000000000001000000000000000000000000000000
+ Ba 0000000000000000000000000000000000000000000000000000100000000000
+ Ba 0000000000000000000000000000000000000000000000000001000000000000
+ Ba 0000000000000000000000000000000000000000000000000010000000000000
+===========================================================================
+Starting scheduler...
+08:46:36.879  I  [   1068942 ns]  [/OSCI/SystemC] Simulation stopped by user.
+08:46:36.879  I  [   1068942 ns]  Writing stats to /workspace/results/a1/run1/opencl-rodinia-btree/simtix.pipelined_sm/stats.toml
+Running OpenCL program: /workspace/build-opencl/bin/opencl-rodinia-btree file /workspace/build-opencl/testing-data/rodinia/inputs/btree.txt command /workspace/build-opencl/testing-data/rodinia/inputs/btree-commands.txt
+OpenCL program exited with status: 0
+Input File: /workspace/build-opencl/testing-data/rodinia/inputs/btree.txt 
+Command File: /workspace/build-opencl/testing-data/rodinia/inputs/btree-commands.txt 
+Command Buffer: 
+k8 
+j4 4 
+Getting input from file file...
+Transforming data to a GPU suitable structure...
+Tree transformation took 0.000011
+Waiting for command
+> 
+ ******command: k count=8 
+Time spent in different stages of CPU/MCPU KERNEL:
+ 0.000018000001 s, 42.857143402100 % : MCPU: SET DEVICE
+ 0.000024000001 s, 57.142860412598 % : CPU/MCPU: KERNEL
+Total time:
+0.000042000000 s
+> > > 
+******command: j count=4, rSize=4 
+Time spent in different stages of CPU/MCPU KERNEL:
+ 0.000000000000 s,  0.000000000000 % : MCPU: SET DEVICE
+ 0.000002000000 s, 100.000000000000 % : CPU/MCPU: KERNEL
+Total time:
+0.000002000000 s
+> > > > > 
+Rodinia btree: validation passed

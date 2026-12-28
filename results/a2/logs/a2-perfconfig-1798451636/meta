@@ -1,0 +1,22 @@
+8cfb9d9788acb808349ea19f29c368241af3bbe4
+wsl.exe -d Ubuntu -u wsl-user --exec docker run --name a2-perfconfig-1798451636 --rm --pull=never --network=none --user 1000:1000 -e HOME=/tmp -e TMP=/tmp -e TEMP=/tmp -e TEMPDIR=/tmp -e TMPDIR=/tmp -e NIX_BUILD_TOP=/tmp --tmpfs /tmp:rw\,exec\,mode=1777 -v /path/to/formosa:/workspace -w /workspace ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573 bash -c set\ -eo\ pipefail\;\ rc=\(/nix/store/\*-nix-shell-rc\)\;\ test\ \"\$\{#rc\[@\]\}\"\ =\ 1\;\ source\ \"\$\{rc\[0\]\}\"\;\ ln\ -s\ /workspace/.a1-cache\ /tmp/.xmake\;\ eval\ \"\$1\" bash xmake\ f\ -m\ release\ --workflow=opencl\ -o\ build-opencl\ --fw-enable-trace=n\ --lv-enable-perfetto=n 
+2026-12-28T17:53:56+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1740328960  3514134528    78434304  3446968320  6589202432
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5132722176 1020976099328   1% /
+cpu  595882 0 118323 6278674 8976 0 117884 0 0 0
+exit=0 seconds=5
+2026-12-28T17:54:01+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1753329664  3500744704    78708736  3447726080  6576201728
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 5132718080 1020976103424   1% /
+cpu  596214 0 118420 6282378 8993 0 117959 0 0 0
+264M	build
+264M	build-opencl
+263M	build-opencl-trace
+1.7M	outputs
+353M	.a1-cache

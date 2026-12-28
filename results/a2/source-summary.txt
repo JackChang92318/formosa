@@ -1,0 +1,18 @@
+68a0388d Measure firmware launch intervals, SM activity and simulator wall time
+ fw/cp_defs.h                               |  7 +++
+ fw/cp_kernel_dispatch.c                    |  4 ++
+ fw/cp_retire.c                             |  1 +
+ ilha/lua/addr_map.lua                      |  1 +
+ ilha/lua/system.lua                        | 10 ++++
+ ilha/scripts/generate_header.lua           |  1 +
+ lv/src/lv/bindings/cp/command_processor.cc |  8 ++++
+ lv/src/lv/bindings/cp/command_processor.h  | 14 ++++++
+ lv/src/lv/bindings/cp/fast_iss.cc          | 28 +++++++++++
+ lv/src/lv/bindings/cp/launch_ledger.h      | 74 ++++++++++++++++++++++++++++++
+ results/a2/ledger_test.cc                  | 29 ++++++++++++
+ scripts/perf/collect_opencl_stats.py       | 14 +++++-
+ scripts/perf/test_opencl_perf.py           |  4 ++
+ simtix/lua/pipelined_sm.lua                |  1 +
+ tests/opencl/benchmark.lua                 |  6 ++-
+ tests/opencl/run_opencl.lua                |  1 +
+ 16 files changed, 201 insertions(+), 2 deletions(-)

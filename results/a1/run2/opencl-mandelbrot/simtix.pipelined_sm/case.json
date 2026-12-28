@@ -1,0 +1,1 @@
+{"name":"opencl-mandelbrot\/simtix.pipelined_sm","rundir":"\/workspace","args":["256"],"sm":"simtix.pipelined_sm","wrapper":[],"input_dirs":["\/workspace\/tests\/opencl\/formosa\/mandelbrot"],"config":"","outputs":{},"passed":true,"build_dir":"\/workspace\/build-opencl","source_dir":"\/workspace"}

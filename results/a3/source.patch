@@ -1,0 +1,271 @@
+diff --git a/ilha/lua/system.lua b/ilha/lua/system.lua
+index 9e85437d..5252be5e 100644
+--- a/ilha/lua/system.lua
++++ b/ilha/lua/system.lua
+@@ -398,6 +398,16 @@ function System.new(name, config, opts)
+ 
+   self.stats = stats.Group("System")
+   self.stats:add_sub_group(self._cp.stats)
++  self.stats:add_sub_group(self._l2cache.stats)
++  self._aligner:set_gate(self._cp.launch_open)
++  for _, op in ipairs({ "read_bytes", "write_bytes" }) do
++    self.stats:add_integer_formula(
++      "dram_" .. op, "L2 egress payload bytes", self._aligner.stats:get(op)
++    )
++    self.stats:add_integer_formula(
++      "dram_kernel_" .. op, "L2 egress while dispatch is open", self._aligner.stats:get("gated_" .. op)
++    )
++  end
+   for _, sm in ipairs(self._sm) do
+     self.stats:add_sub_group(sm.stats)
+     if sm.active_cycles then self._cp:watch_activity(sm.active_cycles) end
+diff --git a/lv/src/lv/bindings/cp/fast_iss.cc b/lv/src/lv/bindings/cp/fast_iss.cc
+index b40c832d..6483bc7a 100644
+--- a/lv/src/lv/bindings/cp/fast_iss.cc
++++ b/lv/src/lv/bindings/cp/fast_iss.cc
+@@ -55,6 +55,7 @@ class FastISS : public sc_module {
+   sc_in<bool> *sw_int() { return &sw_interrupt_; }
+   sc_in<bool> *timer_int() { return &timer_interrupt_; }
+   lv::stats::Group stats() const { return stats_; }
++  lv::stats::Expr launch_open() const { return open_; }
+   void watch_activity(lv::stats::Expr counter) { timing_.Attach(counter); }
+   std::string finish_launches(lv::stats::Group system) const {
+     auto csv = timing_.ledger.Csv();
+@@ -66,6 +67,9 @@ class FastISS : public sc_module {
+  private:
+   class Memory;
+   LaunchRegister timing_;
++  // Live gate for downstream observers, not an accumulated statistic.
++  lv::stats::Group signals_{"signals"};
++  lv::stats::Metric open_{&signals_, "open", "CP dispatch interval in progress"};
+   const Param param_;
+   sc_in<bool> clk_{"clock"};
+   sc_in<bool> ext_interrupt_{"ext_interrupt"};
+@@ -263,6 +267,7 @@ class FastISS::Memory : public TLM_MemIF {
+       owner_.Synchronize();
+       owner_.timing_.Write(value, *owner_.clock_);
+       const auto &ledger = owner_.timing_.ledger;
++      owner_.open_.set(ledger.open());
+       owner_.stats_.kernel_elapsed_cycles.set(ledger.elapsed);
+       owner_.stats_.kernel_launch_latency_cycles.set(ledger.latency);
+       owner_.stats_.kernel_launches.set(ledger.completed);
+@@ -374,6 +379,8 @@ LV_BINDING(cp, FastISS)
+     .property("sw_int", &FastISS::sw_int, lv::doc("Software interrupt input"))
+     .property("timer_int", &FastISS::timer_int,
+               lv::doc("Timer interrupt input"))
++    .property("launch_open", &FastISS::launch_open,
++              lv::doc("Live dispatch interval indicator"))
+     .method("watch_activity", &FastISS::watch_activity, lv::params("counter"),
+             lv::doc("Sample a live activity counter at kernel boundaries"))
+     .method("finish_launches", &FastISS::finish_launches, lv::params("system"),
+diff --git a/lv/src/lv/bindings/simple/block_aligner.cc b/lv/src/lv/bindings/simple/block_aligner.cc
+index ea029b71..040a49d5 100644
+--- a/lv/src/lv/bindings/simple/block_aligner.cc
++++ b/lv/src/lv/bindings/simple/block_aligner.cc
+@@ -6,6 +6,8 @@
+ #include <liblv/common/tlm_sink.h>
+ #include <liblv/common/tlm_source.h>
+ #include <liblv/mm/pool.h>
++#include <liblv/statistics.h>
++#include <optional>
+ #include <sysc/kernel/sc_module.h>
+ #include <sysc/kernel/sc_thread_process.h>
+ #include <sysc/utils/sc_report.h>
+@@ -51,6 +53,8 @@ class BlockAligner : public sc_module {
+       tlm_utils::simple_initiator_socket<BlockAligner>::base_target_socket_type;
+   using Source = const tlm_utils::simple_target_socket<lv::TlmSink>;
+ 
++  lv::stats::Group stats() const { return stats_; }
++  void set_gate(lv::stats::Expr gate) { gate_ = gate; }
+   Source *from_port() const;
+   void set_to_target(Target *t);
+   Target *to_target() const;
+@@ -63,6 +67,12 @@ class BlockAligner : public sc_module {
+     std::unique_ptr<unsigned char[]> byte_enable_ptr;
+   };
+ 
++  std::optional<lv::stats::Expr> gate_;
++  lv::stats::Group stats_{"Ingress"};
++  lv::stats::Metric reads_{&stats_, "read_bytes", "Read payload bytes"};
++  lv::stats::Metric writes_{&stats_, "write_bytes", "Write payload bytes"};
++  lv::stats::Metric gated_reads_{&stats_, "gated_read_bytes", "Gated read bytes"};
++  lv::stats::Metric gated_writes_{&stats_, "gated_write_bytes", "Gated write bytes"};
+   lv::TlmSink from_;
+   lv::TlmSource to_;
+   Target *to_target_;
+@@ -128,6 +138,12 @@ void BlockAligner::handle_raw_to_align_fw() {
+     check_raw_trans(*raw_trans);
+ 
+     bool is_write = raw_trans->is_write();
++    // Count ingress once, before alignment expands a partial request.
++    if (is_write || raw_trans->is_read()) {
++      (is_write ? writes_ : reads_) += raw_data_len;
++      if (gate_ && static_cast<lv::stats::Integer>(*gate_))
++        (is_write ? gated_writes_ : gated_reads_) += raw_data_len;
++    }
+     uint32_t offset = raw_addr - aligned_addr;
+     std::unique_ptr<unsigned char[]> aligned_strb_(
+         new unsigned char[align_size_]);
+@@ -211,6 +227,9 @@ LV_BINDING(simple, BlockAligner)
+           return std::make_shared<BlockAligner>(name, align_size);
+         },
+         lv::params("name", "align_size"), lv::doc("Create a TLM block aligner"))
++    .property("stats", &BlockAligner::stats, lv::doc("Timed ingress byte counts"))
++    .method("set_gate", &BlockAligner::set_gate, lv::params("gate"),
++            lv::doc("Sample a live predicate for gated byte counts"))
+     .property("from", &BlockAligner::from_port,
+               lv::doc("Unaligned request port"))
+     .property("to", &BlockAligner::to_target, &BlockAligner::set_to_target,
+diff --git a/scripts/perf/collect_opencl_stats.py b/scripts/perf/collect_opencl_stats.py
+index dc786c75..a293fd30 100644
+--- a/scripts/perf/collect_opencl_stats.py
++++ b/scripts/perf/collect_opencl_stats.py
+@@ -9,6 +9,7 @@ import hashlib
+ import json
+ import math
+ import os
++import re
+ import tomllib
+ from pathlib import Path
+ import sys
+@@ -136,6 +137,53 @@ def numeric_stats(data, prefix=""):
+     return result
+ 
+ 
++def aggregate(metrics):
++    """Keep legacy SM0 aliases. Add sums only over peer modules."""
++    def count(key):
++        value = metrics.get(key)
++        if type(value) is not int or value < 0:
++            raise ValueError(f"Missing or invalid counter: {key}")
++        return value
++
++    def cache(prefix, paths):
++        keys = [path + ".total_hits" for path in paths]
++        misses = [path + ".total_misses" for path in paths]
++        if not any(k in metrics for k in keys + misses):
++            return  # Older core-only fixtures have no cache module.
++        h, m = sum(map(count, keys)), sum(map(count, misses))
++        metrics[prefix + "_total_hits"] = h
++        metrics[prefix + "_total_misses"] = m
++        metrics[prefix + "_hit_rate"] = 100 * h / (h + m) if h + m else "unavailable"
++
++    ids = {int(m[1]) for k in metrics if (m := re.match(r"System\.PipelinedSM(\d+)\.", k))}
++    if not ids:
++        return
++    if ids != set(range(len(ids))):
++        raise ValueError("Non-contiguous SM identifiers")
++    sms = [f"System.PipelinedSM{i}" for i in sorted(ids)]
++    metrics["num_sm"] = len(sms)
++    counters = {"total_instret"}
++    for key in metrics:
++        match = re.fullmatch(r"System\.PipelinedSM\d+\.PipelinedCore\.((?:total|committed)_\w+_instr)", key)
++        if match:
++            counters.add(match[1])
++    for key in sorted(counters):
++        metrics["all_sm_" + key] = sum(count(sm + ".PipelinedCore." + key) for sm in sms)
++    for name in ("ICache", "DCache"):
++        cache("all_sm_" + name.lower(), [sm + "." + name for sm in sms])
++    cache("l2", ["System.L2Cache"])
++    if any(k.startswith("System.dram_") for k in metrics):
++        for op in ("read_bytes", "write_bytes"):
++            total, gated = "dram_" + op, "dram_kernel_" + op
++            metrics[total] = count("System." + total)
++            metrics[gated] = count("System." + gated)
++            if metrics[gated] > metrics[total]:
++                raise ValueError(f"{gated} exceeds total")
++        cycles = count("kernel_elapsed_cycles")
++        payload = metrics["dram_kernel_read_bytes"] + metrics["dram_kernel_write_bytes"]
++        metrics["dram_bytes_per_cycle"] = payload / cycles if cycles else "unavailable"
++
++
+ def collect(input_dir, cases=None):
+     metrics = {}
+     if cases is None:
+@@ -165,6 +213,7 @@ def collect(input_dir, cases=None):
+         for name, dotted_path in (METRICS | TIMING_METRICS).items():
+             if dotted_path in test_metrics:
+                 test_metrics[name] = test_metrics[dotted_path]
++        aggregate(test_metrics)
+         key = (
+             path.parent.relative_to(input_dir).as_posix()
+             if path.name == "stats.toml"
+diff --git a/scripts/perf/test_opencl_perf.py b/scripts/perf/test_opencl_perf.py
+index 4e4cab8a..96ff21c8 100644
+--- a/scripts/perf/test_opencl_perf.py
++++ b/scripts/perf/test_opencl_perf.py
+@@ -17,7 +17,74 @@ from collect_opencl_stats import build_result, collect
+ from compare_opencl_perf import comparable_deltas, markdown_table
+ 
+ 
++def test_scaling():
++    with tempfile.TemporaryDirectory() as directory:
++        path = Path(directory) / "example.toml"
++
++        def sm(i, hits, misses, active):
++            return f"""
++[System.PipelinedSM{i}.PipelinedCore]
++active_cycles = {active}
++total_instret = {active * 2}
++ipc = 2.0
++[System.PipelinedSM{i}.DCache]
++total_hits = {hits}
++total_misses = {misses}
++hit_rate = {10.0 * hits}
++[System.PipelinedSM{i}.DCache.bank0]
++total_hits = {hits}
++total_misses = {misses}
++[System.PipelinedSM{i}.ICache]
++total_hits = 0
++total_misses = 0
++hit_rate = nan
++"""
++
++        first = sm(0, 9, 1, 4)
++        path.write_text(first)
++        one = collect(path.parent)["example"]
++        aliases = dict(total_instret=8, active_cycles=4, ipc=2.0, dcache_hit_rate=90.0,
++                       dcache_total_misses=1, icache_hit_rate=None, icache_total_misses=0)
++        assert all(one[k] == v for k, v in aliases.items())
++        # Unequal activity windows, with no summed active time used as elapsed.
++        second = sm(1, 1, 9, 7)
++        shared = """
++[System]
++dram_read_bytes = 64
++dram_write_bytes = 32
++dram_kernel_read_bytes = 32
++dram_kernel_write_bytes = 8
++[System.cp]
++kernel_elapsed_cycles = 10
++[System.L2Cache]
++total_hits = 3
++total_misses = 1
++"""
++        path.write_text(first + second + shared)
++        two = collect(path.parent)["example"]
++        assert all(two[k] == v for k, v in aliases.items())
++        assert two["all_sm_total_instret"] == 22
++        assert two["System.PipelinedSM1.PipelinedCore.active_cycles"] == 7
++        assert two["all_sm_dcache_total_hits"] == two["all_sm_dcache_total_misses"] == 10
++        assert two["all_sm_dcache_hit_rate"] == 50
++        assert two["all_sm_icache_hit_rate"] == "unavailable"
++        assert two["l2_hit_rate"] == 75 and two["dram_bytes_per_cycle"] == 4
++        path.write_text(first + shared.replace("cycles = 10", "cycles = 0"))
++        assert collect(path.parent)["example"]["dram_bytes_per_cycle"] == "unavailable"
++        path.write_text(first + second.replace("total_hits = 1", "total_hits = 11"))
++        assert collect(path.parent)["example"]["all_sm_dcache_hit_rate"] == 100 * 20 / 30
++        for broken in [second.replace("total_hits = 1", ""), sm(1, -1, 9, 7),
++                       sm(2, 1, 9, 7), shared.replace("read_bytes = 64", "read_bytes = 1")]:
++            path.write_text(first + broken)
++            try:
++                collect(path.parent)
++            except ValueError:
++                continue
++            raise AssertionError("Invalid counter set accepted")
++
++
+ def main():
++    test_scaling()
+     repo = Path(__file__).resolve().parents[2]
+     with tempfile.TemporaryDirectory(prefix="perf fixture ") as tmp:
+         root = Path(tmp)

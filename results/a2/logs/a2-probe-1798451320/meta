@@ -1,0 +1,22 @@
+8cfb9d9788acb808349ea19f29c368241af3bbe4
+wsl.exe -d Ubuntu -u wsl-user --exec docker run --name a2-probe-1798451320 --rm --pull=never --network=none --user 1000:1000 -e HOME=/tmp -e TMP=/tmp -e TEMP=/tmp -e TEMPDIR=/tmp -e TMPDIR=/tmp -e NIX_BUILD_TOP=/tmp --tmpfs /tmp:rw\,exec\,mode=1777 -v /path/to/formosa:/workspace -w /workspace ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573 bash -c set\ -eo\ pipefail\;\ rc=\(/nix/store/\*-nix-shell-rc\)\;\ test\ \"\$\{#rc\[@\]\}\"\ =\ 1\;\ source\ \"\$\{rc\[0\]\}\"\;\ ln\ -s\ /workspace/.a1-cache\ /tmp/.xmake\;\ eval\ \"\$1\" bash echo\ \"\$OCL_ICD_VENDORS\"\;\ p=\$\{OCL_ICD_VENDORS%/etc/\*\}\;\ ls\ \"\$p/lib\"\;\ find\ \"\$p\"\ -iname\ \'\*formosa\*\'\ \|\ head\;\ nm\ -D\ \"\$p\"/lib/libpocl.so\ \|\ grep\ -E\ \'gpufw\|fsa_\'\ \|\ head\;\ find\ /nix/store\ -name\ taskset\ \|\ head\;\ command\ -v\ llvm-config\ \|\|\ :\;\ ls\ /nix/store\ \|\ grep\ -E\ \'pocl\|hwloc\|llvm-unwrapped\|llvm-\[0-9\]\|ocl-icd\|spirv-llvm\'\ \|\ head\ -45 
+2026-12-28T17:48:40+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1791373312  3861872640    78434304  3021418496  6538158080
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4968534016 1021140287488   1% /
+cpu  558869 0 113370 6068660 8621 0 114178 0 0 0
+exit=0 seconds=3
+2026-12-28T17:48:43+08:00
+               total        used        free      shared  buff/cache   available
+Mem:      8329531392  1799036928  3729981440    78462976  3165081600  6530494464
+Swap:     8589934592           0  8589934592
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/sdd       1081101176832 4968554496 1021140267008   1% /
+cpu  558992 0 113476 6070934 8778 0 114241 0 0 0
+264M	build
+264M	build-opencl
+263M	build-opencl-trace
+1.7M	outputs
+198M	.a1-cache

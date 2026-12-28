@@ -1,0 +1,1229 @@
+bash: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash: no job control in this shell
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+Sourcing pytest-check-hook
+Using pytestCheckPhase
+[0mchecking for platform ... [38;5;2;1mlinux[0m
+[0mchecking for architecture ... [38;5;2;1mx86_64[0m
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+Configuration: opencl
+  Mode: release
+  Build directory: /workspace/build-opencl-trace
+  compile-commands: y
+  dlprim-tests: n
+  fw-enable-log: n (auto)
+  fw-enable-trace: y (explicit)
+  lv-enable-docgen: y (auto)
+  lv-enable-perfetto: y (explicit)
+  opencl-qemu-all-tests: n
+  vulkan-tests: n (auto)
+  Install on build: formosa-sdk -> outputs/out
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release hal/src/real/config.cc[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release hal/src/real/lv/lv-driver.cc[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release hal/src/real/pci/pci-driver.cc[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release third-party/FreeRTOS-Kernel/croutine.c[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release third-party/FreeRTOS-Kernel/list.c[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release third-party/FreeRTOS-Kernel/queue.c[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release third-party/FreeRTOS-Kernel/stream_buffer.c[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release third-party/FreeRTOS-Kernel/tasks.c[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release third-party/FreeRTOS-Kernel/timers.c[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release third-party/FreeRTOS-Kernel/portable/MemMang/heap_4.c[0m
+[0m[38;5;2;1m[ 44%]:[0m cache compiling.release fw/freertos/portable/port.c[0m
+[0m[38;5;2;1m[ 45%]:[0m cache compiling.release fw/nanolibc/formosa/formosa.c[0m
+[0m[38;5;2;1m[ 45%]:[0m cache compiling.release fw/main.c[0m
+[0m[38;5;2;1m[ 45%]:[0m cache compiling.release fw/cp_context.c[0m
+[0m[38;5;2;1m[ 45%]:[0m cache compiling.release fw/cp_status.c[0m
+[0m[38;5;2;1m[ 45%]:[0m cache compiling.release fw/cp_reboot.c[0m
+[0m[38;5;2;1m[ 45%]:[0m cache compiling.release fw/cp_memory_copy.c[0m
+[0m[38;5;2;1m[ 45%]:[0m cache compiling.release third-party/FreeRTOS-Kernel/event_groups.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_hwinfo.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_lmem_allocator.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_cache.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_retire.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_dispatch.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_kernel_dispatch.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_wgi_buffer.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_stack_remap.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_trace.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_moving_average.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release fw/cp_panic.c[0m
+[0m[38;5;2;1m[ 46%]:[0m cache compiling.release hal/tests/lv/mmio_server.cc[0m
+[0m[38;5;2;1m[ 46%]:[0m compiling.release fw/rom/rom.S[0m
+[0m[38;5;2;1m[ 57%]:[0m [38;5;5;1mlinking.release libformosa-real.a[0m
+[0m[38;5;2;1m[ 57%]:[0m [38;5;5;1mlinking.release libgpufw.freertos.a[0m
+[0m[38;5;2;1m[ 58%]:[0m cache compiling.release lv/src/lv/bindings/cp/command_processor.cc[0m
+[0m[38;5;2;1m[ 58%]:[0m [38;5;5;1mlinking.release fwrom.elf[0m
+[0m[38;5;2;1m[ 58%]:[0m cache compiling.release lv/src/lv/bindings/cp/fast_iss.cc[0m
+[0m[38;5;2;1m[ 71%]:[0m [38;5;5;1mlinking.release libnnlc.a[0m
+[0m[38;5;2;1m[ 71%]:[0m [38;5;5;1mlinking.release hal-mmio-server[0m
+[0m[38;5;2;1m[ 76%]:[0m [38;5;5;1mlinking.release gpufw.elf[0m
+[0m[38;5;2;1m[ 76%]:[0m cache compiling.release build-opencl-trace/.gens/gpufw-embedded/src/gpufw.elf.c[0m
+[0m[38;5;2;1m[ 77%]:[0m cache compiling.release hal/src/hal/hal.cc[0m
+[0m[38;5;2;1m[ 77%]:[0m cache compiling.release hal/tests/lv/formosa_hal_test.cc[0m
+[0m[38;5;2;1m[ 77%]:[0m [38;5;5;1mlinking.release libformosa-hal.a[0m
+installing formosa-hal to /workspace/outputs/out ..
+installing formosa-real to /workspace/outputs/out ..
+installing falloc to /workspace/outputs/out ..
+installing libcomm to /workspace/outputs/out ..
+Installed formosa-sdk -> /workspace/outputs/out
+[0m[38;5;2;1m[ 77%]:[0m [38;5;5;1mlinking.release hal-selftest[0m
+[0m[38;5;2;1m[ 77%]:[0m [38;5;5;1mlinking.release hal-race-test[0m
+[0m[38;5;2;1m[ 78%]:[0m [38;5;5;1mlinking.release lv[0m
+[0m[38;5;2;1m[ 78%]:[0m [38;5;5;1mlinking.release opencl-attention[0m
+[0m[38;5;2;1m[ 78%]:[0m [38;5;5;1mlinking.release opencl-bias_relu[0m
+[0m[38;5;2;1m[ 78%]:[0m [38;5;5;1mlinking.release opencl-conv2d[0m
+[0m[38;5;2;1m[ 78%]:[0m [38;5;5;1mlinking.release opencl-embedding[0m
+[0m[38;5;2;1m[ 78%]:[0m [38;5;5;1mlinking.release opencl-gemm[0m
+[0m[38;5;2;1m[ 78%]:[0m [38;5;5;1mlinking.release opencl-gru[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-gustavson_gemm[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-image_blur[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-layernorm[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-lmem_bank_parallel[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-mandelbrot[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-montecarlo[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-parboil-cutcp[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-parboil-histo[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-parboil-lbm[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-parboil-mri-gridding[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-parboil-sad[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-parboil-spmv[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-parboil-tpacf[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-pooling[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-prefix_sum[0m
+[0m[38;5;2;1m[ 79%]:[0m [38;5;5;1mlinking.release opencl-residual_mlp[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rmsnorm[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-backprop[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-bfs[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-btree[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-cfd[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-dwt2d[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-gaussian[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-hotspot3d[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-lavamd[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-myocyte[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-nn[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-nw[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-particlefilter[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-particlefilter_double[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-particlefilter_naive[0m
+[0m[38;5;2;1m[ 80%]:[0m [38;5;5;1mlinking.release opencl-rodinia-pathfinder[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-rodinia-srad[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-rodinia-streamcluster[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-bfs[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-devicememory[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-fft[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-gemm[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-kernelcompile[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-maxflops[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-md[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-md5hash[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-queuedelay[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-s3d[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-sort[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-spmv[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-stencil2d[0m
+[0m[38;5;2;1m[ 81%]:[0m [38;5;5;1mlinking.release opencl-shoc-triad[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-softmax[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-spmv[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-swiglu[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-transformer_block[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-transpose[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-vecmul[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-activation[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-batched_gemm[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-parboil-mri-q[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-parboil-sgemm[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-parboil-stencil[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-rodinia-hotspot[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-rodinia-kmeans[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-rodinia-lud[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-shoc-busspeeddownload[0m
+[0m[38;5;2;1m[ 82%]:[0m [38;5;5;1mlinking.release opencl-shoc-busspeedreadback[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-shoc-reduction[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-shoc-scan[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-atomic_ops[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-copy_buffer[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-divergence[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-inactive_lanes[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-kernel_args[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-kernel_clock[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-kernel_trap[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-lmem_allocate[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-lmem_layout[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-lmem_size[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-memory_ops[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-oclprintf[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-spirv_smoke[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-subgroup_info[0m
+[0m[38;5;2;1m[ 83%]:[0m [38;5;5;1mlinking.release opencl-smoke-workitem_ids[0m
+[0m[38;5;2;1m[ 84%]:[0m [38;5;5;1mlinking.release opencl-vecadd[0m
+[0m[38;5;2;1mcreate ok![0m
+compile_commands.json updated!
+[0m[38;5;2;1m[100%]:[0m [38;5;2;1mbuild ok, spent 27.482s[0m
+[0/1] Re-running CMake...
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0067 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+-- CMAKE_SYSTEM_NAME: Linux
+-- CMAKE_SYSTEM_PROCESSOR: x86_64
+-- CMAKE_LIBRARY_ARCHITECTURE: 
+-- Pocl source Git commit: 5d5b8b9e6184938bfe1a5817a48d3e6d8c5fb415
+-- Pocl source Git branch: * (HEAD detached at FETCH_HEAD)
+-- Pocl source Git describe: 5d5b8b9
+-- Host CPU cores: 8
+-- Checking for module 'hwloc>=1.0'
+--   No package 'hwloc' found
+-- Using hwloc (cached): 0
+-- Enable Link-Time Optimization (IPO) while building pocl runtime : 1
+-- Using llvm-config: /nix/store/miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8/bin/llvm-config
+-- LLVM binaries suffix : 
+-- llvm-config's LLVM_VERSION_FULL is: 20.1.8
+-- llvm-config's LLVM_VERSION_FULL: 20.1.8
+-- Setting up LLVM using llvm-config 
+-- Using llvm-config: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-config
+-- llvm-config's LLVM_PREFIX is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8
+-- llvm-config's LLVM_CFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include  -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_CXXFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include -std=c++17   -fno-exceptions -funwind-tables -fno-rtti -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_CPPFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_LDFLAGS is: -L/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- llvm-config's LLVM_BINDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin
+-- llvm-config's LLVM_LIBDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- llvm-config's LLVM_INCLUDE_DIRS is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include
+-- llvm-config's LLVM_CMAKEDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/cmake/llvm
+-- llvm-config's LLVM_ALL_TARGETS is: X86 RISCV NVPTX
+-- llvm-config's LLVM_BUILD_MODE is: Release
+-- llvm-config's LLVM_ASSERTS_BUILD is: OFF
+-- llvm-config's LLVM_SYSLIBS is: 
+-- llvm-config's LLVM_LIBS is: -lLLVMWindowsManifest -lLLVMXRay -lLLVMLibDriver -lLLVMDlltoolDriver -lLLVMTelemetry -lLLVMTextAPIBinaryReader -lLLVMCoverage -lLLVMLineEditor -lLLVMNVPTXCodeGen -lLLVMNVPTXDesc -lLLVMNVPTXInfo -lLLVMRISCVTargetMCA -lLLVMRISCVDisassembler -lLLVMRISCVAsmParser -lLLVMRISCVCodeGen -lLLVMRISCVDesc -lLLVMRISCVInfo -lLLVMX86TargetMCA -lLLVMX86Disassembler -lLLVMX86AsmParser -lLLVMX86CodeGen -lLLVMX86Desc -lLLVMX86Info -lLLVMOrcDebugging -lLLVMOrcJIT -lLLVMWindowsDriver -lLLVMMCJIT -lLLVMJITLink -lLLVMInterpreter -lLLVMExecutionEngine -lLLVMRuntimeDyld -lLLVMOrcTargetProcess -lLLVMOrcShared -lLLVMDWP -lLLVMDebugInfoLogicalView -lLLVMDebugInfoGSYM -lLLVMOption -lLLVMObjectYAML -lLLVMObjCopy -lLLVMMCA -lLLVMMCDisassembler -lLLVMLTO -lLLVMPasses -lLLVMReconv -lLLVMHipStdPar -lLLVMCFGuard -lLLVMCoroutines -lLLVMipo -lLLVMVectorize -lLLVMSandboxIR -lLLVMLinker -lLLVMInstrumentation -lLLVMFrontendOpenMP -lLLVMFrontendOffloading -lLLVMFrontendOpenACC -lLLVMFrontendHLSL -lLLVMFrontendDriver -lLLVMFrontendAtomic -lLLVMExtensions -lLLVMDWARFLinkerParallel -lLLVMDWARFLinkerClassic -lLLVMDWARFLinker -lLLVMGlobalISel -lLLVMMIRParser -lLLVMAsmPrinter -lLLVMSelectionDAG -lLLVMCodeGen -lLLVMTarget -lLLVMObjCARCOpts -lLLVMCodeGenTypes -lLLVMCGData -lLLVMIRPrinter -lLLVMInterfaceStub -lLLVMFileCheck -lLLVMFuzzMutate -lLLVMScalarOpts -lLLVMInstCombine -lLLVMAggressiveInstCombine -lLLVMTransformUtils -lLLVMBitWriter -lLLVMAnalysis -lLLVMProfileData -lLLVMSymbolize -lLLVMDebugInfoBTF -lLLVMDebugInfoPDB -lLLVMDebugInfoMSF -lLLVMDebugInfoCodeView -lLLVMDebugInfoDWARF -lLLVMObject -lLLVMTextAPI -lLLVMMCParser -lLLVMIRReader -lLLVMAsmParser -lLLVMMC -lLLVMBitReader -lLLVMFuzzerCLI -lLLVMCore -lLLVMRemarks -lLLVMBitstreamReader -lLLVMBinaryFormat -lLLVMTargetParser -lLLVMTableGen -lLLVMSupport -lLLVMDemangle
+-- Searching for Host LLVM binaries in /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin
+-- Found clang: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/clang
+-- Found clang++: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/clang++
+-- Found opt: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/opt
+-- Found llc: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llc
+-- Found llvm-as: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-as
+-- Found llvm-dis: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-dis
+-- Found llvm-link: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-link
+-- Found llvm-spirv: /nix/store/xy8yhxhvg4zlg1rqx1vzxvjnry08g2jj-SPIRV-LLVM-Translator-20.1.5/bin/llvm-spirv
+-- LLVM IR checks not enabled, FileCheck not found.
+-- Using Target llvm-spirv: /nix/store/xy8yhxhvg4zlg1rqx1vzxvjnry08g2jj-SPIRV-LLVM-Translator-20.1.5/bin/llvm-spirv
+-- Did NOT find spirv-link!
+-- LLVMSPIRV library NOT found: LLVM_SPIRV_INCLUDEDIR-NOTFOUND | LLVM_SPIRV_LIB-NOTFOUND
+-- Host side compiler support for _Float16: 1
+-- Private Datadir Relative path: share/pocl
+-- LibSVML and LibIRC not found
+-- libmvec found at /nix/store/vr7ds8vwbl2fz7pr221d5y0f8n9a5wda-glibc-2.40-218/lib/libmvec.so, and seems to provide required functions
+-- libdl found
+-- libxsmm or libblas not found, XSMM disabled
+-- NOTE: If you meant to use a git build of libxsmm you may have to manually bump the version in its version.txt before building.
+-- Using an ICD loader (cached): 1
+-- Run tests with ICD: 1
+-- Using PoCL's OpenCL 3.1 headers
+-- CPU device support for cl_khr_fp16 disabled
+-- HOST_CPU_ENABLE_CL_KHR_KERNEL_CLOCK: 0
+-- TCE support (cached): 0
+-- Building the following device drivers:  formosa
+-- FORMOSA Kernel BC: /workspace/.a1-cache/pocl-build/lib/kernel/formosa/kernel-riscv64-formosa.bc
+-- Building Formosa device driver
+-- CPACK_DEBIAN_ICD_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_ICD_PACKAGE_NAME
+-- CPACK_DEBIAN_ICD_PACKAGE_PROVIDES
+-- CPACK_DEBIAN_ICD_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_BREAKS
+-- CPACK_DEBIAN_LIB_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_NAME
+-- CPACK_DEBIAN_LIB_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_REPLACES
+-- OPENCL_LIBS: Threads::Threads;/nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib/libOpenCL.so
+-- OPENCL_CFLAGS: 
+-- OPENCL_LIBDIR: /nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib
+-- OPENCL_LIBNAME: libOpenCL.so
+-- POCLU LINK OPTS: poclu;Threads::Threads;/nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib/libOpenCL.so;-lm
+-- CPACK_DEBIAN_ICD_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_ICD_PACKAGE_NAME
+-- CPACK_DEBIAN_ICD_PACKAGE_PROVIDES
+-- CPACK_DEBIAN_ICD_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_BREAKS
+-- CPACK_DEBIAN_LIB_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_NAME
+-- CPACK_DEBIAN_LIB_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_REPLACES
+-- CPACK_DEBIAN_POCLCC_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_POCLCC_PACKAGE_NAME
+--  
+-- *********************** SUMMARY ***************************
+--  
+-- ******* Directories:
+--  
+-- CMAKE_INSTALL_PREFIX: /workspace/.a1-cache/pocl-local
+-- POCL_INSTALL_CMAKE_CONFIG_DIR: /workspace/.a1-cache/pocl-local/lib64/pocl/cmake
+-- POCL_INSTALL_ICD_VENDORDIR: /workspace/.a1-cache/pocl-local/etc/OpenCL/vendors
+-- POCL_INSTALL_OPENCL_HEADER_DIR: /workspace/.a1-cache/pocl-local/include/CL
+-- POCL_INSTALL_PKGCONFIG_DIR: /workspace/.a1-cache/pocl-local/lib64/pkgconfig
+-- POCL_INSTALL_PRIVATE_DATADIR: /workspace/.a1-cache/pocl-local/share/pocl
+-- POCL_INSTALL_PRIVATE_HEADER_DIR: /workspace/.a1-cache/pocl-local/share/pocl/include
+-- POCL_INSTALL_PRIVATE_LIBDIR: /workspace/.a1-cache/pocl-local/lib64/pocl
+-- POCL_INSTALL_PUBLIC_BINDIR: /workspace/.a1-cache/pocl-local/bin
+-- POCL_INSTALL_PUBLIC_HEADER_DIR: /workspace/.a1-cache/pocl-local/include
+-- POCL_INSTALL_PUBLIC_LIBDIR: /workspace/.a1-cache/pocl-local/lib64
+--  
+--  
+-- ******* Host LLVM Programs:
+--  
+-- LLVM_OPT: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/opt
+-- LLVM_LLC: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llc
+-- LLVM_AS: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-as
+-- LLVM_LINK: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-link
+-- LLVM_FILECHECK: HOST_LLVM_FILECHECK-NOTFOUND
+-- WITH_LLVM_CONFIG (User preferred llvm-config): /nix/store/miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8/bin/llvm-config
+-- LLVM_CONFIG_BIN: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-config
+--  
+-- ******* Various Flags:
+--  
+-- HAVE_CLOCK_GETTIME: 1
+-- HAVE_GLEW: 
+-- HAVE_LIBXSMM: 0
+-- HAVE_LIBJPEG_TURBO: 
+-- HAVE_ONNXRT: 
+-- HAVE_OPENCV: 
+-- HOST_AS_FLAGS:  
+-- HOST_CLANG_FLAGS: --target=x86_64-unknown-linux-gnu 
+-- HOST_LD_FLAGS: -shared -nostartfiles 
+-- HOST_LLC_FLAGS: -relocation-model=pic -mtriple=x86_64-unknown-linux-gnu 
+-- 
+-- LIB_API_VERSION: 2
+-- LIB_BUILD_VERSION: 2.17.0
+-- ICD_LD_FLAGS: -Wl,-Bsymbolic
+-- EXTRA_KERNEL_FLAGS: 
+-- EXTRA_KERNEL_CXX_FLAGS: 
+-- EXTRA_KERNEL_CL_FLAGS: 
+-- EXTRA_KERNEL_C_FLAGS: 
+-- final KERNEL_CXX_FLAGS: -xc++ -std=c++11 -fno-stack-protector -fPIC -fno-jump-tables 
+-- final KERNEL_CL_FLAGS: -xcl -fno-stack-protector -fPIC -fno-jump-tables 
+-- final KERNEL_C_FLAGS: -xc -std=c11 -D__CBUILD__ -fno-math-errno -fno-stack-protector -fPIC -fno-jump-tables 
+-- 
+-- LLVM_VERSION: 20.1
+-- LLVM_HAS_RTTI: 
+-- LLVM_ASSERTS_BUILD: OFF
+-- LLVM_BUILD_MODE: Release
+-- LLVM_LIBDIR: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- LLVM_INCLUDE_DIRS: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include
+-- LLVM_ALL_TARGETS: X86 RISCV NVPTX
+-- LLVM_HOST_TARGET: x86_64-pc-linux-gnu
+-- HAVE_LLVM_SPIRV: 1
+-- HAVE_LLVM_SPIRV_LIB: 
+-- HAVE_LLVM_SPIRV_LIB_ERROR_HANDLING: 0
+-- USE_LLVM_SPIRV_TARGET: 
+-- 
+-- MAX_EXTENDED_ALIGNMENT: 
+-- OCL_KERNEL_TARGET: 
+-- OCL_KERNEL_TARGET_CPU: 
+-- HOST_DEVICE_ADDRESS_BITS: 64
+-- HOST_CPU_ENABLE_CL_KHR_FP16: 0
+-- HOST_CPU_ENABLE_CL_KHR_FP64: 0
+-- HOST_CPU_ENABLE_SPIRV: OFF
+-- 
+-- ----------- -------------------------------- --------
+-- libpocl will be linked to these llvm libs:
+-- /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMWindowsManifest.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMXRay.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLibDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDlltoolDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTelemetry.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTextAPIBinaryReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCoverage.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLineEditor.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXDesc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXInfo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVTargetMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVDisassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVAsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVDesc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVInfo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86TargetMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Disassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86AsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86CodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Desc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Info.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcDebugging.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcJIT.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMWindowsDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCJIT.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMJITLink.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInterpreter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMExecutionEngine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRuntimeDyld.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcTargetProcess.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcShared.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWP.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoLogicalView.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoGSYM.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOption.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjectYAML.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjCopy.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCDisassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLTO.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMPasses.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMReconv.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMHipStdPar.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCFGuard.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCoroutines.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMipo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMVectorize.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSandboxIR.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLinker.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInstrumentation.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOpenMP.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOffloading.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOpenACC.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendHLSL.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendAtomic.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMExtensions.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinkerParallel.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinkerClassic.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinker.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMGlobalISel.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMIRParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAsmPrinter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSelectionDAG.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTarget.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjCARCOpts.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCodeGenTypes.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCGData.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMIRPrinter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInterfaceStub.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFileCheck.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFuzzMutate.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMScalarOpts.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInstCombine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAggressiveInstCombine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTransformUtils.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitWriter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAnalysis.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMProfileData.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSymbolize.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoBTF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoPDB.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoMSF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoCodeView.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoDWARF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObject.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTextAPI.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMIRReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMC.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFuzzerCLI.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCore.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRemarks.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitstreamReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBinaryFormat.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTargetParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTableGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSupport.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDemangle.so
+-- ----------- -------------------------------- --------
+-- libpocl will be linked to these clang libs:
+-- /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libclang-cpp.so
+-- ----------- -------------------------------- --------
+-- system libs libpocl will be linked to (LLVM_SYSLIBS):
+-- 
+-- ----------- -------------------------------- --------
+-- ******* Enabled features:
+--  
+-- DEVELOPER_MODE: OFF
+-- ENABLE_CONFORMANCE: OFF
+-- ENABLE_HWLOC: OFF
+-- RENAME_POCL: OFF
+-- ENABLE_IPO: YES
+-- ENABLE_ICD: ON
+-- ENABLE_TCE: OFF
+-- ENABLE_TCEMC: 0
+-- ENABLE_HSA: OFF
+-- ENABLE_ALMAIF_DEVICE: OFF
+-- ENABLE_CUDA: OFF
+-- ENABLE_FORMOSA: ON
+-- ENABLE_CUDNN: OFF
+-- ENABLE_HOST_CPU_DEVICES: OFF
+-- ENABLE_PRINTF_IMMEDIATE_FLUSH: ON
+-- ENABLE_VULKAN: OFF
+-- ENABLE_ASAN (address sanitizer): OFF
+-- ENABLE_LSAN (leak sanitizer): OFF
+-- ENABLE_TSAN (thread sanitizer): OFF
+-- ENABLE_UBSAN (UB sanitizer): OFF
+-- ENABLE_LTTNG: OFF
+-- ENABLE_POCL_BUILDING: ON
+-- ENABLE_RELOCATION: ON
+-- ENABLE_PROXY_DEVICE: OFF
+-- ENABLE_PROXY_DEVICE_INTEROP: OFF
+-- ENABLE_REMOTE_SERVER: OFF
+-- ENABLE_REMOTE_CLIENT: OFF
+-- ENABLE_D2D_MIG: 
+-- ENABLE_RDMA: OFF
+-- ENABLE_CL_GET_GL_CONTEXT: 
+-- ENABLE_OPENGL_INTEROP: 
+-- ENABLE_EGL_INTEROP: 
+-- ENABLE_SIGUSR2_HANDLER: ON
+-- ENABLE_SLEEF: ON
+-- ENABLE_SPIRV: ON
+-- ENABLE_VALGRIND: OFF
+-- INSTALL_OPENCL_HEADERS (Install our headers): ON
+-- OCL_DRIVERS (Drivers built):  formosa
+-- OCL_TARGETS (Targets built):  formosa
+-- ENABLE_LLVM: ON
+-- ENABLE_CLANGIR: OFF
+-- POCL_ICD_ABSOLUTE_PATH: ON
+-- POCL_ASSERTS_BUILD: 0
+-- TESTS_USE_ICD: 1
+-- Available testsuites: AMDSDK3.0;ASL;arrayfire;clBLAS;CLBlast;clFFT;chipStar;conformance;CloverLeaf;Glow;Halide;IntelSVM;intel-compute-samples;oneapi-samples;simple-sycl-samples;dpcpp-book-samples;opencl-book-samples;OpenCV;OpenVX_CTS;Parboil;piglit;polybenchGPU;PyOpenCL;Rodinia;shoc;sycl-bench;SYCL_CTS;VexCL;ViennaCL;UnitCL
+-- Enabled testsuites: 
+-- Disabled testsuites: AMDSDK3.0;ASL;arrayfire;clBLAS;CLBlast;clFFT;chipStar;conformance;CloverLeaf;Glow;Halide;IntelSVM;intel-compute-samples;oneapi-samples;simple-sycl-samples;dpcpp-book-samples;opencl-book-samples;OpenCV;OpenVX_CTS;Parboil;piglit;polybenchGPU;PyOpenCL;Rodinia;shoc;sycl-bench;SYCL_CTS;VexCL;ViennaCL;UnitCL
+-- Testsuites are built from git master: OFF
+-- Enable internal doxygen documentation: OFF
+-- Kernel caching: ON
+-- Kernel library CPU variants: native
+-- Kernel library distro build: 0
+-- Use pocl custom memory allocator: OFF
+-- L1d cacheline size: 64
+-- Configuring done (0.3s)
+-- Generating done (0.2s)
+-- Build files have been written to: /workspace/.a1-cache/pocl-build
+[1/13] Building C object lib/CL/CMakeFiles/pocl_cache.dir/pocl_cache.c.o
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In file included from /nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/stdio.h:970,
+                 from /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:26:
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:93:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_bc_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 11 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_bc_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:101:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 13 or more bytes (assuming 4108) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_spv_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 12 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_spv_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:110:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 14 or more bytes (assuming 4109) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_mlir_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 13 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_mlir_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:120:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 15 or more bytes (assuming 4110) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_kernel_cachedir_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing up to 4095 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+......
+  215 |                       tempstring);
+      |                       ~~~~~~~~~~                           
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_kernel_cachedir_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:214:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 8192) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_kernel_cachedir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing up to 4095 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+......
+  231 |   program_device_dir (kernel_cachedir_path, program, device_i, tempstring);
+      |                                                                ~~~~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_kernel_cachedir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:231:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 8192) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_write_header’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:403:78: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+  403 |   int bytes_written = snprintf (header_path, POCL_MAX_PATHNAME_LENGTH, "%s/%s",
+      |                                                                              ^
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_write_header’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:403:23:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_update_program_last_access’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 14 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_update_program_last_access’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:417:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 16 or more bytes (assuming 4111) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_device_cachedir_exists’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_device_cachedir_exists’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:428:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_read_buildlog’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 10 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_read_buildlog’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:466:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 12 or more bytes (assuming 4107) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_append_to_buildlog’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 10 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_append_to_buildlog’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:487:5:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 12 or more bytes (assuming 4107) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_init_topdir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:703:38: warning: ‘/_UNCACHED’ directive output may be truncated writing 10 bytes into a region of size between 1 and 4096 [-Wformat-truncation=]
+  703 |                                   "%s/_UNCACHED", cache_topdir);
+      |                                      ^~~~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_init_topdir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:702:25:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output between 11 and 4106 bytes into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_init_topdir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:697:38: warning: ‘/tempdir’ directive output may be truncated writing 8 bytes into a region of size between 1 and 4096 [-Wformat-truncation=]
+  697 |                                   "%s/tempdir", cache_topdir);
+      |                                      ^~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_init_topdir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:696:25:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output between 9 and 4104 bytes into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_cleanup_cachedir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_cleanup_cachedir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:780:7:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+[2/13] Building C object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/pocl-formosa.c.o
+[3/13] Building C object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-image.c.o
+[4/13] Linking CXX shared library lib/CL/libpocl.so.2.17.0
+[5/13] Creating library symlink lib/CL/libpocl.so.2 lib/CL/libpocl.so
+[6/13] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-util.cc.o
+[7/13] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-memory.cc.o
+[8/13] Linking CXX executable tests/unit/test_fs
+[9/13] Linking CXX executable tests/unit/test_runcmds
+[10/13] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-llvm-util.cc.o
+[11/13] Linking CXX shared library lib/CL/devices/formosa/libpocl-devices-formosa.so
+[11/13] Install the project...
+-- Install configuration: "Release"
+-- Up-to-date: /workspace/.a1-cache/pocl-local/etc/OpenCL/vendors/pocl.icd
+-- Up-to-date: /workspace/.a1-cache/pocl-local/lib64/pkgconfig/pocl.pc
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_d3d10.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_d3d11.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_dx9_media_sharing.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_dx9_media_sharing_intel.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_ext.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_egl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_exp_tensor.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_exp_defined_builtin_kernels.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_ext_intel.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_ext_pocl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_formosa_stack_remap.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_gl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_gl_ext.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_half.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_icd.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_platform.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_va_api_media_sharing_intel.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_version.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/opencl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl2.hpp
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/opencl.hpp
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_enable_all_exts.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_builtin_renames.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_clang_opencl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/opencl-c.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/opencl-c-base.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel_c.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel_constants.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_types.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_device.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_spir.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_image_types.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/kernel-riscv64-formosa.bc
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/formosa/kernel_util.cl
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/formosa/wg_info.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/formosa/start.S
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/formosa/link.ld
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so
+-- Set non-toolchain portion of runtime path of "/workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so" to ""
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+-- Up-to-date: /workspace/.a1-cache/pocl-local/lib64/libpocl.so.2
+-- Set non-toolchain portion of runtime path of "/workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0" to "/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib"
+-- Up-to-date: /workspace/.a1-cache/pocl-local/lib64/libpocl.so
+-- Installing: /workspace/.a1-cache/pocl-local/bin/poclcc
+/workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+f3275bb55b01488fc968d8cba9281d7cf46a65c6bbdea32fe7eb5b8f48341283  /workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+running tests ...
+[0m[38;5;2;1m[100%]:[0m running.test opencl-rodinia-kmeans/simtix.pipelined_sm[0m
+
+report of tests:
+[0m[38;5;2;1m[100%]:[0m opencl-rodinia-kmeans/simtix.pipelined_sm  [38;5;2;1mpassed[0m [1m4.752s[0m
+[0m
+[38;5;2;1m100%[0m tests passed, [38;5;1;1m0[0m test(s) failed out of [1m1[0m, spent [1m4.754s[0m
+Collected 1 cases: /workspace/results/a2/paired/result.json
+[0mchecking for platform ... [38;5;2;1mlinux[0m
+[0mchecking for architecture ... [38;5;2;1mx86_64[0m
+[0mchecking for HAVE_GETTIMEOFDAY ... [38;5;2;1mok[0m
+[0mchecking for HAVE_STDINT_H ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_GETTIME ... [38;5;2;1mok[0m
+[0mchecking for HAVE_CLOCK_PROCESS_CPUTIME_ID ... [38;5;2;1mok[0m
+[0m[2mchecking for verilator ... [38;5;2;1mverilator[0m
+[0mgenerating tests/plic/platform.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/opencl/shoc/config.h.in ... [38;5;2;1mok[0m
+[0mgenerating tests/cp/runtime/linker.ld.in ... [38;5;2;1mok[0m
+[0mgenerating tests/plic/linker.ld.in ... [38;5;2;1mok[0m
+Configuration: opencl
+  Mode: release
+  Build directory: /workspace/build-opencl
+  compile-commands: y
+  dlprim-tests: n
+  fw-enable-log: n (auto)
+  fw-enable-trace: n (explicit)
+  lv-enable-docgen: y (auto)
+  lv-enable-perfetto: n (explicit)
+  opencl-qemu-all-tests: n
+  vulkan-tests: n (auto)
+  Install on build: formosa-sdk -> outputs/out
+[0m[38;5;2;1m[ 58%]:[0m cache compiling.release lv/src/lv/bindings/cp/command_processor.cc[0m
+[0m[38;5;2;1m[ 58%]:[0m cache compiling.release lv/src/lv/bindings/cp/fast_iss.cc[0m
+[0m[38;5;2;1m[ 75%]:[0m [38;5;5;1mlinking.release lv[0m
+installing formosa-hal to /workspace/outputs/out ..
+installing formosa-real to /workspace/outputs/out ..
+installing falloc to /workspace/outputs/out ..
+installing libcomm to /workspace/outputs/out ..
+Installed formosa-sdk -> /workspace/outputs/out
+[0m[38;5;2;1mcreate ok![0m
+compile_commands.json updated!
+[0m[38;5;2;1m[100%]:[0m [38;5;2;1mbuild ok, spent 13.103s[0m
+[0/1] Re-running CMake...
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0067 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+-- CMAKE_SYSTEM_NAME: Linux
+-- CMAKE_SYSTEM_PROCESSOR: x86_64
+-- CMAKE_LIBRARY_ARCHITECTURE: 
+-- Pocl source Git commit: 5d5b8b9e6184938bfe1a5817a48d3e6d8c5fb415
+-- Pocl source Git branch: * (HEAD detached at FETCH_HEAD)
+-- Pocl source Git describe: 5d5b8b9
+-- Host CPU cores: 8
+-- Checking for module 'hwloc>=1.0'
+--   No package 'hwloc' found
+-- Using hwloc (cached): 0
+-- Enable Link-Time Optimization (IPO) while building pocl runtime : 1
+-- Using llvm-config: /nix/store/miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8/bin/llvm-config
+-- LLVM binaries suffix : 
+-- llvm-config's LLVM_VERSION_FULL is: 20.1.8
+-- llvm-config's LLVM_VERSION_FULL: 20.1.8
+-- Setting up LLVM using llvm-config 
+-- Using llvm-config: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-config
+-- llvm-config's LLVM_PREFIX is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8
+-- llvm-config's LLVM_CFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include  -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_CXXFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include -std=c++17   -fno-exceptions -funwind-tables -fno-rtti -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_CPPFLAGS is: -I/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+-- llvm-config's LLVM_LDFLAGS is: -L/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- llvm-config's LLVM_BINDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin
+-- llvm-config's LLVM_LIBDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- llvm-config's LLVM_INCLUDE_DIRS is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include
+-- llvm-config's LLVM_CMAKEDIR is: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/cmake/llvm
+-- llvm-config's LLVM_ALL_TARGETS is: X86 RISCV NVPTX
+-- llvm-config's LLVM_BUILD_MODE is: Release
+-- llvm-config's LLVM_ASSERTS_BUILD is: OFF
+-- llvm-config's LLVM_SYSLIBS is: 
+-- llvm-config's LLVM_LIBS is: -lLLVMWindowsManifest -lLLVMXRay -lLLVMLibDriver -lLLVMDlltoolDriver -lLLVMTelemetry -lLLVMTextAPIBinaryReader -lLLVMCoverage -lLLVMLineEditor -lLLVMNVPTXCodeGen -lLLVMNVPTXDesc -lLLVMNVPTXInfo -lLLVMRISCVTargetMCA -lLLVMRISCVDisassembler -lLLVMRISCVAsmParser -lLLVMRISCVCodeGen -lLLVMRISCVDesc -lLLVMRISCVInfo -lLLVMX86TargetMCA -lLLVMX86Disassembler -lLLVMX86AsmParser -lLLVMX86CodeGen -lLLVMX86Desc -lLLVMX86Info -lLLVMOrcDebugging -lLLVMOrcJIT -lLLVMWindowsDriver -lLLVMMCJIT -lLLVMJITLink -lLLVMInterpreter -lLLVMExecutionEngine -lLLVMRuntimeDyld -lLLVMOrcTargetProcess -lLLVMOrcShared -lLLVMDWP -lLLVMDebugInfoLogicalView -lLLVMDebugInfoGSYM -lLLVMOption -lLLVMObjectYAML -lLLVMObjCopy -lLLVMMCA -lLLVMMCDisassembler -lLLVMLTO -lLLVMPasses -lLLVMReconv -lLLVMHipStdPar -lLLVMCFGuard -lLLVMCoroutines -lLLVMipo -lLLVMVectorize -lLLVMSandboxIR -lLLVMLinker -lLLVMInstrumentation -lLLVMFrontendOpenMP -lLLVMFrontendOffloading -lLLVMFrontendOpenACC -lLLVMFrontendHLSL -lLLVMFrontendDriver -lLLVMFrontendAtomic -lLLVMExtensions -lLLVMDWARFLinkerParallel -lLLVMDWARFLinkerClassic -lLLVMDWARFLinker -lLLVMGlobalISel -lLLVMMIRParser -lLLVMAsmPrinter -lLLVMSelectionDAG -lLLVMCodeGen -lLLVMTarget -lLLVMObjCARCOpts -lLLVMCodeGenTypes -lLLVMCGData -lLLVMIRPrinter -lLLVMInterfaceStub -lLLVMFileCheck -lLLVMFuzzMutate -lLLVMScalarOpts -lLLVMInstCombine -lLLVMAggressiveInstCombine -lLLVMTransformUtils -lLLVMBitWriter -lLLVMAnalysis -lLLVMProfileData -lLLVMSymbolize -lLLVMDebugInfoBTF -lLLVMDebugInfoPDB -lLLVMDebugInfoMSF -lLLVMDebugInfoCodeView -lLLVMDebugInfoDWARF -lLLVMObject -lLLVMTextAPI -lLLVMMCParser -lLLVMIRReader -lLLVMAsmParser -lLLVMMC -lLLVMBitReader -lLLVMFuzzerCLI -lLLVMCore -lLLVMRemarks -lLLVMBitstreamReader -lLLVMBinaryFormat -lLLVMTargetParser -lLLVMTableGen -lLLVMSupport -lLLVMDemangle
+-- Searching for Host LLVM binaries in /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin
+-- Found clang: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/clang
+-- Found clang++: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/clang++
+-- Found opt: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/opt
+-- Found llc: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llc
+-- Found llvm-as: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-as
+-- Found llvm-dis: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-dis
+-- Found llvm-link: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-link
+-- Found llvm-spirv: /nix/store/xy8yhxhvg4zlg1rqx1vzxvjnry08g2jj-SPIRV-LLVM-Translator-20.1.5/bin/llvm-spirv
+-- LLVM IR checks not enabled, FileCheck not found.
+-- Using Target llvm-spirv: /nix/store/xy8yhxhvg4zlg1rqx1vzxvjnry08g2jj-SPIRV-LLVM-Translator-20.1.5/bin/llvm-spirv
+-- Did NOT find spirv-link!
+-- LLVMSPIRV library NOT found: LLVM_SPIRV_INCLUDEDIR-NOTFOUND | LLVM_SPIRV_LIB-NOTFOUND
+-- Host side compiler support for _Float16: 1
+-- Private Datadir Relative path: share/pocl
+-- LibSVML and LibIRC not found
+-- libmvec found at /nix/store/vr7ds8vwbl2fz7pr221d5y0f8n9a5wda-glibc-2.40-218/lib/libmvec.so, and seems to provide required functions
+-- libdl found
+-- libxsmm or libblas not found, XSMM disabled
+-- NOTE: If you meant to use a git build of libxsmm you may have to manually bump the version in its version.txt before building.
+-- Using an ICD loader (cached): 1
+-- Run tests with ICD: 1
+-- Using PoCL's OpenCL 3.1 headers
+-- CPU device support for cl_khr_fp16 disabled
+-- HOST_CPU_ENABLE_CL_KHR_KERNEL_CLOCK: 0
+-- TCE support (cached): 0
+-- Building the following device drivers:  formosa
+-- FORMOSA Kernel BC: /workspace/.a1-cache/pocl-build/lib/kernel/formosa/kernel-riscv64-formosa.bc
+-- Building Formosa device driver
+-- CPACK_DEBIAN_ICD_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_ICD_PACKAGE_NAME
+-- CPACK_DEBIAN_ICD_PACKAGE_PROVIDES
+-- CPACK_DEBIAN_ICD_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_BREAKS
+-- CPACK_DEBIAN_LIB_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_NAME
+-- CPACK_DEBIAN_LIB_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_REPLACES
+-- OPENCL_LIBS: Threads::Threads;/nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib/libOpenCL.so
+-- OPENCL_CFLAGS: 
+-- OPENCL_LIBDIR: /nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib
+-- OPENCL_LIBNAME: libOpenCL.so
+-- POCLU LINK OPTS: poclu;Threads::Threads;/nix/store/fhd517qjkdsi205rpcf8kxm4lgilhiwy-ocl-icd-2.3.4/lib/libOpenCL.so;-lm
+-- CPACK_DEBIAN_ICD_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_ICD_PACKAGE_NAME
+-- CPACK_DEBIAN_ICD_PACKAGE_PROVIDES
+-- CPACK_DEBIAN_ICD_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_BREAKS
+-- CPACK_DEBIAN_LIB_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_NAME
+-- CPACK_DEBIAN_LIB_PACKAGE_RECOMMENDS
+-- CPACK_DEBIAN_LIB_PACKAGE_REPLACES
+-- CPACK_DEBIAN_POCLCC_PACKAGE_DEPENDS
+-- CPACK_DEBIAN_POCLCC_PACKAGE_NAME
+--  
+-- *********************** SUMMARY ***************************
+--  
+-- ******* Directories:
+--  
+-- CMAKE_INSTALL_PREFIX: /workspace/.a1-cache/pocl-local
+-- POCL_INSTALL_CMAKE_CONFIG_DIR: /workspace/.a1-cache/pocl-local/lib64/pocl/cmake
+-- POCL_INSTALL_ICD_VENDORDIR: /workspace/.a1-cache/pocl-local/etc/OpenCL/vendors
+-- POCL_INSTALL_OPENCL_HEADER_DIR: /workspace/.a1-cache/pocl-local/include/CL
+-- POCL_INSTALL_PKGCONFIG_DIR: /workspace/.a1-cache/pocl-local/lib64/pkgconfig
+-- POCL_INSTALL_PRIVATE_DATADIR: /workspace/.a1-cache/pocl-local/share/pocl
+-- POCL_INSTALL_PRIVATE_HEADER_DIR: /workspace/.a1-cache/pocl-local/share/pocl/include
+-- POCL_INSTALL_PRIVATE_LIBDIR: /workspace/.a1-cache/pocl-local/lib64/pocl
+-- POCL_INSTALL_PUBLIC_BINDIR: /workspace/.a1-cache/pocl-local/bin
+-- POCL_INSTALL_PUBLIC_HEADER_DIR: /workspace/.a1-cache/pocl-local/include
+-- POCL_INSTALL_PUBLIC_LIBDIR: /workspace/.a1-cache/pocl-local/lib64
+--  
+--  
+-- ******* Host LLVM Programs:
+--  
+-- LLVM_OPT: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/opt
+-- LLVM_LLC: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llc
+-- LLVM_AS: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-as
+-- LLVM_LINK: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-link
+-- LLVM_FILECHECK: HOST_LLVM_FILECHECK-NOTFOUND
+-- WITH_LLVM_CONFIG (User preferred llvm-config): /nix/store/miq5768cn0scabm3i2azigj09j2ip83b-formosa-llvm-20.1.8/bin/llvm-config
+-- LLVM_CONFIG_BIN: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/bin/llvm-config
+--  
+-- ******* Various Flags:
+--  
+-- HAVE_CLOCK_GETTIME: 1
+-- HAVE_GLEW: 
+-- HAVE_LIBXSMM: 0
+-- HAVE_LIBJPEG_TURBO: 
+-- HAVE_ONNXRT: 
+-- HAVE_OPENCV: 
+-- HOST_AS_FLAGS:  
+-- HOST_CLANG_FLAGS: --target=x86_64-unknown-linux-gnu 
+-- HOST_LD_FLAGS: -shared -nostartfiles 
+-- HOST_LLC_FLAGS: -relocation-model=pic -mtriple=x86_64-unknown-linux-gnu 
+-- 
+-- LIB_API_VERSION: 2
+-- LIB_BUILD_VERSION: 2.17.0
+-- ICD_LD_FLAGS: -Wl,-Bsymbolic
+-- EXTRA_KERNEL_FLAGS: 
+-- EXTRA_KERNEL_CXX_FLAGS: 
+-- EXTRA_KERNEL_CL_FLAGS: 
+-- EXTRA_KERNEL_C_FLAGS: 
+-- final KERNEL_CXX_FLAGS: -xc++ -std=c++11 -fno-stack-protector -fPIC -fno-jump-tables 
+-- final KERNEL_CL_FLAGS: -xcl -fno-stack-protector -fPIC -fno-jump-tables 
+-- final KERNEL_C_FLAGS: -xc -std=c11 -D__CBUILD__ -fno-math-errno -fno-stack-protector -fPIC -fno-jump-tables 
+-- 
+-- LLVM_VERSION: 20.1
+-- LLVM_HAS_RTTI: 
+-- LLVM_ASSERTS_BUILD: OFF
+-- LLVM_BUILD_MODE: Release
+-- LLVM_LIBDIR: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib
+-- LLVM_INCLUDE_DIRS: /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/include
+-- LLVM_ALL_TARGETS: X86 RISCV NVPTX
+-- LLVM_HOST_TARGET: x86_64-pc-linux-gnu
+-- HAVE_LLVM_SPIRV: 1
+-- HAVE_LLVM_SPIRV_LIB: 
+-- HAVE_LLVM_SPIRV_LIB_ERROR_HANDLING: 0
+-- USE_LLVM_SPIRV_TARGET: 
+-- 
+-- MAX_EXTENDED_ALIGNMENT: 
+-- OCL_KERNEL_TARGET: 
+-- OCL_KERNEL_TARGET_CPU: 
+-- HOST_DEVICE_ADDRESS_BITS: 64
+-- HOST_CPU_ENABLE_CL_KHR_FP16: 0
+-- HOST_CPU_ENABLE_CL_KHR_FP64: 0
+-- HOST_CPU_ENABLE_SPIRV: OFF
+-- 
+-- ----------- -------------------------------- --------
+-- libpocl will be linked to these llvm libs:
+-- /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMWindowsManifest.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMXRay.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLibDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDlltoolDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTelemetry.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTextAPIBinaryReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCoverage.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLineEditor.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXDesc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMNVPTXInfo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVTargetMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVDisassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVAsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVDesc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRISCVInfo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86TargetMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Disassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86AsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86CodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Desc.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMX86Info.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcDebugging.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcJIT.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMWindowsDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCJIT.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMJITLink.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInterpreter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMExecutionEngine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRuntimeDyld.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcTargetProcess.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOrcShared.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWP.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoLogicalView.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoGSYM.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMOption.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjectYAML.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjCopy.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCA.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCDisassembler.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLTO.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMPasses.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMReconv.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMHipStdPar.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCFGuard.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCoroutines.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMipo.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMVectorize.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSandboxIR.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMLinker.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInstrumentation.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOpenMP.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOffloading.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendOpenACC.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendHLSL.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendDriver.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFrontendAtomic.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMExtensions.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinkerParallel.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinkerClassic.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDWARFLinker.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMGlobalISel.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMIRParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAsmPrinter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSelectionDAG.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCodeGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTarget.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObjCARCOpts.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCodeGenTypes.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCGData.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMIRPrinter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInterfaceStub.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFileCheck.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFuzzMutate.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMScalarOpts.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMInstCombine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAggressiveInstCombine.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTransformUtils.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitWriter.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAnalysis.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMProfileData.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSymbolize.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoBTF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoPDB.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoMSF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoCodeView.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDebugInfoDWARF.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMObject.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTextAPI.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMCParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMIRReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMAsmParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMMC.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMFuzzerCLI.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMCore.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMRemarks.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBitstreamReader.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMBinaryFormat.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTargetParser.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMTableGen.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMSupport.so;/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libLLVMDemangle.so
+-- ----------- -------------------------------- --------
+-- libpocl will be linked to these clang libs:
+-- /nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib/libclang-cpp.so
+-- ----------- -------------------------------- --------
+-- system libs libpocl will be linked to (LLVM_SYSLIBS):
+-- 
+-- ----------- -------------------------------- --------
+-- ******* Enabled features:
+--  
+-- DEVELOPER_MODE: OFF
+-- ENABLE_CONFORMANCE: OFF
+-- ENABLE_HWLOC: OFF
+-- RENAME_POCL: OFF
+-- ENABLE_IPO: YES
+-- ENABLE_ICD: ON
+-- ENABLE_TCE: OFF
+-- ENABLE_TCEMC: 0
+-- ENABLE_HSA: OFF
+-- ENABLE_ALMAIF_DEVICE: OFF
+-- ENABLE_CUDA: OFF
+-- ENABLE_FORMOSA: ON
+-- ENABLE_CUDNN: OFF
+-- ENABLE_HOST_CPU_DEVICES: OFF
+-- ENABLE_PRINTF_IMMEDIATE_FLUSH: ON
+-- ENABLE_VULKAN: OFF
+-- ENABLE_ASAN (address sanitizer): OFF
+-- ENABLE_LSAN (leak sanitizer): OFF
+-- ENABLE_TSAN (thread sanitizer): OFF
+-- ENABLE_UBSAN (UB sanitizer): OFF
+-- ENABLE_LTTNG: OFF
+-- ENABLE_POCL_BUILDING: ON
+-- ENABLE_RELOCATION: ON
+-- ENABLE_PROXY_DEVICE: OFF
+-- ENABLE_PROXY_DEVICE_INTEROP: OFF
+-- ENABLE_REMOTE_SERVER: OFF
+-- ENABLE_REMOTE_CLIENT: OFF
+-- ENABLE_D2D_MIG: 
+-- ENABLE_RDMA: OFF
+-- ENABLE_CL_GET_GL_CONTEXT: 
+-- ENABLE_OPENGL_INTEROP: 
+-- ENABLE_EGL_INTEROP: 
+-- ENABLE_SIGUSR2_HANDLER: ON
+-- ENABLE_SLEEF: ON
+-- ENABLE_SPIRV: ON
+-- ENABLE_VALGRIND: OFF
+-- INSTALL_OPENCL_HEADERS (Install our headers): ON
+-- OCL_DRIVERS (Drivers built):  formosa
+-- OCL_TARGETS (Targets built):  formosa
+-- ENABLE_LLVM: ON
+-- ENABLE_CLANGIR: OFF
+-- POCL_ICD_ABSOLUTE_PATH: ON
+-- POCL_ASSERTS_BUILD: 0
+-- TESTS_USE_ICD: 1
+-- Available testsuites: AMDSDK3.0;ASL;arrayfire;clBLAS;CLBlast;clFFT;chipStar;conformance;CloverLeaf;Glow;Halide;IntelSVM;intel-compute-samples;oneapi-samples;simple-sycl-samples;dpcpp-book-samples;opencl-book-samples;OpenCV;OpenVX_CTS;Parboil;piglit;polybenchGPU;PyOpenCL;Rodinia;shoc;sycl-bench;SYCL_CTS;VexCL;ViennaCL;UnitCL
+-- Enabled testsuites: 
+-- Disabled testsuites: AMDSDK3.0;ASL;arrayfire;clBLAS;CLBlast;clFFT;chipStar;conformance;CloverLeaf;Glow;Halide;IntelSVM;intel-compute-samples;oneapi-samples;simple-sycl-samples;dpcpp-book-samples;opencl-book-samples;OpenCV;OpenVX_CTS;Parboil;piglit;polybenchGPU;PyOpenCL;Rodinia;shoc;sycl-bench;SYCL_CTS;VexCL;ViennaCL;UnitCL
+-- Testsuites are built from git master: OFF
+-- Enable internal doxygen documentation: OFF
+-- Kernel caching: ON
+-- Kernel library CPU variants: native
+-- Kernel library distro build: 0
+-- Use pocl custom memory allocator: OFF
+-- L1d cacheline size: 64
+-- Configuring done (0.3s)
+-- Generating done (0.2s)
+-- Build files have been written to: /workspace/.a1-cache/pocl-build
+[1/13] Building C object lib/CL/CMakeFiles/pocl_cache.dir/pocl_cache.c.o
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In file included from /nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/stdio.h:970,
+                 from /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:26:
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:93:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_bc_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 11 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_bc_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:101:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 13 or more bytes (assuming 4108) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_spv_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 12 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_spv_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:110:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 14 or more bytes (assuming 4109) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_program_mlir_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 13 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_program_mlir_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:120:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 15 or more bytes (assuming 4110) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_kernel_cachedir_path’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing up to 4095 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+......
+  215 |                       tempstring);
+      |                       ~~~~~~~~~~                           
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_kernel_cachedir_path’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:214:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 8192) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_kernel_cachedir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing up to 4095 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+......
+  231 |   program_device_dir (kernel_cachedir_path, program, device_i, tempstring);
+      |                                                                ~~~~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_kernel_cachedir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:231:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 8192) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_write_header’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:403:78: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+  403 |   int bytes_written = snprintf (header_path, POCL_MAX_PATHNAME_LENGTH, "%s/%s",
+      |                                                                              ^
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_write_header’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:403:23:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_update_program_last_access’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 14 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_update_program_last_access’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:417:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 16 or more bytes (assuming 4111) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_device_cachedir_exists’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_device_cachedir_exists’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:428:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_read_buildlog’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 10 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_read_buildlog’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:466:3:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 12 or more bytes (assuming 4107) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_append_to_buildlog’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:59: warning: ‘%s’ directive output may be truncated writing 10 bytes into a region of size between 0 and 4095 [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                           ^~
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_append_to_buildlog’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:487:5:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 12 or more bytes (assuming 4107) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_init_topdir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:703:38: warning: ‘/_UNCACHED’ directive output may be truncated writing 10 bytes into a region of size between 1 and 4096 [-Wformat-truncation=]
+  703 |                                   "%s/_UNCACHED", cache_topdir);
+      |                                      ^~~~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_init_topdir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:702:25:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output between 11 and 4106 bytes into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_init_topdir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:697:38: warning: ‘/tempdir’ directive output may be truncated writing 8 bytes into a region of size between 1 and 4096 [-Wformat-truncation=]
+  697 |                                   "%s/tempdir", cache_topdir);
+      |                                      ^~~~~~~~
+In function ‘snprintf’,
+    inlined from ‘pocl_cache_init_topdir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:696:25:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output between 9 and 4104 bytes into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c: In function ‘pocl_cache_cleanup_cachedir’:
+/workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:61: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+   84 |         = snprintf (path, POCL_MAX_PATHNAME_LENGTH, "%s/%s%s", cache_topdir,
+      |                                                             ^
+In function ‘snprintf’,
+    inlined from ‘program_device_dir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:84:11,
+    inlined from ‘pocl_cache_cleanup_cachedir’ at /workspace/.a1-cache/pocl-source/lib/CL/pocl_cache.c:780:7:
+/nix/store/1k8f0lkj10gsbb1fh0idr1423l37yj69-glibc-2.40-218-dev/include/bits/stdio2.h:68:10: note: ‘__builtin___snprintf_chk’ output 2 or more bytes (assuming 4097) into a destination of size 4096
+   68 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   69 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   70 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+[2/13] Building C object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/pocl-formosa.c.o
+[3/13] Building C object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-image.c.o
+[4/13] Linking CXX shared library lib/CL/libpocl.so.2.17.0
+[5/13] Creating library symlink lib/CL/libpocl.so.2 lib/CL/libpocl.so
+[6/13] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-util.cc.o
+[7/13] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-memory.cc.o
+[8/13] Linking CXX executable tests/unit/test_fs
+[9/13] Linking CXX executable tests/unit/test_runcmds
+[10/13] Building CXX object lib/CL/devices/formosa/CMakeFiles/pocl-devices-formosa.dir/formosa-llvm-util.cc.o
+[11/13] Linking CXX shared library lib/CL/devices/formosa/libpocl-devices-formosa.so
+[11/13] Install the project...
+-- Install configuration: "Release"
+-- Up-to-date: /workspace/.a1-cache/pocl-local/etc/OpenCL/vendors/pocl.icd
+-- Up-to-date: /workspace/.a1-cache/pocl-local/lib64/pkgconfig/pocl.pc
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_d3d10.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_d3d11.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_dx9_media_sharing.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_dx9_media_sharing_intel.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_ext.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_egl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_exp_tensor.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_exp_defined_builtin_kernels.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_ext_intel.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_ext_pocl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_formosa_stack_remap.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_gl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_gl_ext.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_half.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_icd.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_platform.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_va_api_media_sharing_intel.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl_version.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/opencl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/cl2.hpp
+-- Up-to-date: /workspace/.a1-cache/pocl-local/include/CL/opencl.hpp
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_enable_all_exts.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_builtin_renames.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_clang_opencl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/opencl-c.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/opencl-c-base.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel_c.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/_kernel_constants.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_types.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_device.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_spir.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/include/pocl_image_types.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/kernel-riscv64-formosa.bc
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/formosa/kernel_util.cl
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/formosa/wg_info.h
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/formosa/start.S
+-- Up-to-date: /workspace/.a1-cache/pocl-local/share/pocl/formosa/link.ld
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so
+-- Set non-toolchain portion of runtime path of "/workspace/.a1-cache/pocl-local/lib64/pocl/libpocl-devices-formosa.so" to ""
+-- Installing: /workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0
+-- Up-to-date: /workspace/.a1-cache/pocl-local/lib64/libpocl.so.2
+-- Set non-toolchain portion of runtime path of "/workspace/.a1-cache/pocl-local/lib64/libpocl.so.2.17.0" to "/nix/store/0ikpxpvfs81r4kkiprl34p8k2x62xl94-formosa-llvm-unwrapped-20.1.8/lib"
+-- Up-to-date: /workspace/.a1-cache/pocl-local/lib64/libpocl.so
+-- Installing: /workspace/.a1-cache/pocl-local/bin/poclcc

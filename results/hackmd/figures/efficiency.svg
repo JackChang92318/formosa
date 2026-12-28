@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="770" viewBox="0 0 1050 770" role="img">
+<title>Scaling efficiency</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#142841" font-size="14">
+<text x="26" y="36" text-anchor="start" font-size="24">Scaling efficiency</text>
+<text x="26" y="64" text-anchor="start" font-size="14">FORMOSA  •  Pipelined SM  •  CI subset  •  release</text>
+<rect x="695" y="49" width="15" height="15" fill="#8898ad"/>
+<text x="716" y="62" text-anchor="start" font-size="14">1 SM</text>
+<rect x="798" y="49" width="15" height="15" fill="#1665ab"/>
+<text x="819" y="62" text-anchor="start" font-size="14">2 SMs</text>
+<rect x="901" y="49" width="15" height="15" fill="#008568"/>
+<text x="922" y="62" text-anchor="start" font-size="14">4 SMs</text>
+<path d="M205 90 V706" stroke="#dce3e9"/>
+<text x="205" y="726" text-anchor="middle" font-size="14">0.00</text>
+<path d="M353 90 V706" stroke="#dce3e9"/>
+<text x="353" y="726" text-anchor="middle" font-size="14">0.20</text>
+<path d="M501 90 V706" stroke="#dce3e9"/>
+<text x="501" y="726" text-anchor="middle" font-size="14">0.40</text>
+<path d="M649 90 V706" stroke="#dce3e9"/>
+<text x="649" y="726" text-anchor="middle" font-size="14">0.60</text>
+<path d="M797 90 V706" stroke="#dce3e9"/>
+<text x="797" y="726" text-anchor="middle" font-size="14">0.80</text>
+<path d="M945 90 V706" stroke="#dce3e9"/>
+<text x="945" y="726" text-anchor="middle" font-size="14">1.00</text>
+<text x="192" y="129" text-anchor="end" font-size="16">parboil-histo</text>
+<rect x="205" y="100" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="112" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="117" width="518.7684647515471" height="13" fill="#1665ab"/>
+<text x="729.7684647515471" y="129" text-anchor="start" font-size="13">0.701</text>
+<rect x="205" y="134" width="286.610222747978" height="13" fill="#008568"/>
+<text x="497.610222747978" y="146" text-anchor="start" font-size="13">0.387</text>
+<text x="192" y="197" text-anchor="end" font-size="16">parboil-sgemm</text>
+<rect x="205" y="168" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="180" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="185" width="427.1075551954628" height="13" fill="#1665ab"/>
+<text x="638.1075551954627" y="197" text-anchor="start" font-size="13">0.577</text>
+<rect x="205" y="202" width="203.88996325662345" height="13" fill="#008568"/>
+<text x="414.88996325662345" y="214" text-anchor="start" font-size="13">0.276</text>
+<text x="192" y="265" text-anchor="end" font-size="16">parboil-spmv</text>
+<rect x="205" y="236" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="248" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="253" width="340.0239622940431" height="13" fill="#1665ab"/>
+<text x="551.023962294043" y="265" text-anchor="start" font-size="13">0.459</text>
+<rect x="205" y="270" width="163.4881262973472" height="13" fill="#008568"/>
+<text x="374.4881262973472" y="282" text-anchor="start" font-size="13">0.221</text>
+<text x="192" y="333" text-anchor="end" font-size="16">rodinia-bfs</text>
+<rect x="205" y="304" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="316" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="321" width="391.7477143005846" height="13" fill="#1665ab"/>
+<text x="602.7477143005847" y="333" text-anchor="start" font-size="13">0.529</text>
+<rect x="205" y="338" width="202.31997419562938" height="13" fill="#008568"/>
+<text x="413.31997419562936" y="350" text-anchor="start" font-size="13">0.273</text>
+<text x="192" y="401" text-anchor="end" font-size="16">rodinia-hotspot</text>
+<rect x="205" y="372" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="384" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="389" width="326.4663671332062" height="13" fill="#1665ab"/>
+<text x="537.4663671332062" y="401" text-anchor="start" font-size="13">0.441</text>
+<rect x="205" y="406" width="201.6590128583979" height="13" fill="#008568"/>
+<text x="412.6590128583979" y="418" text-anchor="start" font-size="13">0.273</text>
+<text x="192" y="469" text-anchor="end" font-size="16">rodinia-kmeans</text>
+<rect x="205" y="440" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="452" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="457" width="365.79962899095995" height="13" fill="#1665ab"/>
+<text x="576.79962899096" y="469" text-anchor="start" font-size="13">0.494</text>
+<rect x="205" y="474" width="181.91712739486627" height="13" fill="#008568"/>
+<text x="392.91712739486627" y="486" text-anchor="start" font-size="13">0.246</text>
+<text x="192" y="537" text-anchor="end" font-size="16">shoc-fft</text>
+<rect x="205" y="508" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="520" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="525" width="695.9388305579705" height="13" fill="#1665ab"/>
+<text x="906.9388305579705" y="537" text-anchor="start" font-size="13">0.940</text>
+<rect x="205" y="542" width="439.98034991644687" height="13" fill="#008568"/>
+<text x="650.9803499164468" y="554" text-anchor="start" font-size="13">0.595</text>
+<text x="192" y="605" text-anchor="end" font-size="16">shoc-scan</text>
+<rect x="205" y="576" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="588" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="593" width="277.03709904038743" height="13" fill="#1665ab"/>
+<text x="488.03709904038743" y="605" text-anchor="start" font-size="13">0.374</text>
+<rect x="205" y="610" width="201.6530594481678" height="13" fill="#008568"/>
+<text x="412.6530594481678" y="622" text-anchor="start" font-size="13">0.273</text>
+<text x="192" y="673" text-anchor="end" font-size="16">shoc-sort</text>
+<rect x="205" y="644" width="740.0" height="13" fill="#8898ad"/>
+<text x="951.0" y="656" text-anchor="start" font-size="13">1.000</text>
+<rect x="205" y="661" width="387.66473342002604" height="13" fill="#1665ab"/>
+<text x="598.6647334200261" y="673" text-anchor="start" font-size="13">0.524</text>
+<rect x="205" y="678" width="191.01140888080712" height="13" fill="#008568"/>
+<text x="402.01140888080715" y="690" text-anchor="start" font-size="13">0.258</text>
+<text x="575" y="754" text-anchor="middle" font-size="16">Speedup / number of SMs (ideal = 1)</text>
+</g></svg>

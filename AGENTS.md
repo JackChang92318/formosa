@@ -82,3 +82,16 @@ unless a clear architectural reason proves otherwise.
 - `compose-system` — Compose a Lua system hierarchy
 - `run-experiment` — Experiment on Formosa with a controlled setup
 - `develop-runtime` — Develop Formosa's OpenCL runtime (PoCL, HAL/SDK, firmware)
+
+## CA2026 local instructions
+Read PROJECT_SPEC.md, TASKS.md, PROGRESS.md, DECISIONS.md and results/course/ before resuming. Sources are https://hackmd.io/@sysprog/arch2026-projects and https://hackmd.io/@sysprog/B19kj64xmx. Preserve the original rules above. The course image takes precedence over local direnv.
+Pin FORMOSA 8cfb9d9788acb808349ea19f29c368241af3bbe4, LLVM f5837fa686b00a2dc4c8cdf79b900b39189e8fdb, PoCL 5d5b8b9e6184938bfe1a5817a48d3e6d8c5fb415 and Mesa a3dc4c344de16e4f7a016030415c343b0bceaaa5. Check results/versions.txt and flake.lock. Use only the tag and digest checked in results/tools/run.
+Run bash results/tools/run LABEL 'COMMAND' from the repo. It uses Ubuntu wsl-user, mapped IDs, official entrypoint and CI shell, temporary HOME, persistent .a1-cache, --pull=never and bridge for official dependencies. NET=none enables offline runs. Never mount secrets, home or Docker socket. Never use privileged mode, sudo, host installs or system changes.
+Autonomously resolve verified dependencies, build release, validate smoke, CI and two full default runs per PROJECT_SPEC.md. Diagnose before retry. Preserve every attempt, input, command, timestamp, exit code, raw statistic and log. Never reuse perf output paths. Compare all numeric fields exactly. Explain differences before further measurements. Write English evidence and local HackMD notes, communicate in Traditional Chinese.
+Inspect git status, latest log meta and docker ps before resuming. Missing exit means check running process and raw log first. Do not duplicate a run. Update progress after milestones. Never alter baseline code, expectations or pins, delete data, commit, push or publish. Stop for admin needs, required baseline or version changes, unverified sources, irreversible actions, material course ambiguity, unsafe blockers or completed A1. A2/A3 require new approval.
+
+## A2/A3 authorization (supersedes A1 stop)
+Work on ca2026/a2-a3 based on the pinned A1 commit. Local milestone commits and relevant simulator changes are authorized. Never push, publish, replace A1 files or change the dependency pins. Read results/a2/B19kj64xmx.md lines 168–225. Use bash results/a2/run LABEL 'COMMAND' (STAGE=a3 for A3 logs). Check each command's meta status, raw.log and stats. Never reuse perf directories. Finish and verify A2 before A3. Stop before personal tracks. Keep new English reports, raw data and checksums separate.
+
+## Common task review freeze
+Use Ubuntu 26.04.1 only, /path/to/formosa on ca2026/a2-a3. Do not use Ubuntu-20.04 or merge earlier track branches. The team remote already contains the two implementation commits. A1–A3 local measurements are accepted. Do not repeat successful experiments. Read the final SESSION_HANDOFF.md section, results/acceptance.md and UPLOAD_REVIEW.md. Check UPLOAD.tsv before staging. Push, upstream submission, publication and individual tracks await explicit authorization. Preserve original archives and manifests.
