@@ -42,6 +42,7 @@ function main(output_file, source_dir, module_name)
     { "FSA_CP_CTRL_BASE", hex(get("cp_ctrl_base")) },
     { "FSA_CP_CTRL_SIZE", hex(get("cp_ctrl_size")) },
     { "FSA_CP_PRINTBUF_BASE", hex(get("cp_printbuf_base")) },
+    { "FSA_CP_LAUNCH_EVENT", hex(get("cp_launch_event")) },
     { "FSA_CP_EXIT_BASE", hex(get("cp_exit_base")) },
     { "FSA_CP_PFREADER_BASE", hex(get("cp_pfreader_base")) },
     { "FSA_SYSTEM_INFO_BASE", hex(get("system_info_base")) },

@@ -14,6 +14,13 @@ from pathlib import Path
 import sys
 
 
+TIMING_METRICS = {
+    "kernel_elapsed_cycles": "System.cp.kernel_elapsed_cycles",
+    "kernel_launch_latency_cycles": "System.cp.kernel_launch_latency_cycles",
+    "kernel_launches": "System.cp.kernel_launches",
+    "sim_cycles": "System.sim_cycles",
+}
+
 METRICS = {
     "active_cycles": "System.PipelinedSM0.PipelinedCore.active_cycles",
     "ipc": "System.PipelinedSM0.PipelinedCore.ipc",
@@ -150,7 +157,12 @@ def collect(input_dir, cases=None):
         with path.open("rb") as f:
             data = tomllib.load(f)
         test_metrics = numeric_stats(data)
-        for name, dotted_path in METRICS.items():
+        metadata = path.with_name("case.json")
+        if metadata.is_file():
+            case = json.loads(metadata.read_text())
+            if "sim_wall_seconds" in case:
+                test_metrics["sim_wall_seconds"] = case["sim_wall_seconds"]
+        for name, dotted_path in (METRICS | TIMING_METRICS).items():
             if dotted_path in test_metrics:
                 test_metrics[name] = test_metrics[dotted_path]
         key = (

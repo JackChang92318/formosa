@@ -18,6 +18,14 @@
 #include <string>
 
 namespace cp {
+
+void LaunchRegister::Write(uint64_t event, const sc_clock &clock) {
+  LaunchLedger::Counts active;
+  for (const auto &counter : counters_)
+    active.push_back(static_cast<lv::stats::Integer>(counter));
+  ledger.Write(event, sc_time_stamp().value() / clock.period().value(), active);
+}
+
 CommandProcessor::CommandProcessor(const sc_module_name &modname,
                                    uint64_t mhart_id, const Param &param)
     : sc_module(modname),

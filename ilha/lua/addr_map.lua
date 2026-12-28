@@ -23,6 +23,7 @@ local AddressMap = {
   device_dma_csr_base = 0x00002040,
   device_dma_csr_bank = 0x40,
   device_dma_csr_size = 0x28,
+  cp_launch_event = 0x00002080, -- CP-local write-only timing register
 
   -- CLINT (SiFive layout inside 64 KiB window; on fab_agent)
   clint_base = 0x00050000,

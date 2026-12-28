@@ -153,6 +153,7 @@ void cp_retire_sm(void *args) {
     }
 
     if (kstate->wg_left == 0) {
+      cp_launch_event(kLaunchEnd);
       DPRINTF("[R]KDone:%d\r\n", kid);
 
       const FsaCompletionToken completion_token = kstate->completion_token;

@@ -124,6 +124,7 @@ if childpid == 0 then
   if args.stats and system.stats and system.stats.dump_toml then
     local ok, err = pcall(function()
       local stat_filename = args.stats
+      system:finish_statistics(stat_filename)
       local stat_file = assert(io.open(stat_filename, "w"), "Cannot open " .. stat_filename)
       lv.info("Writing stats to " .. stat_filename)
       stat_file:write(system.stats:dump_toml())

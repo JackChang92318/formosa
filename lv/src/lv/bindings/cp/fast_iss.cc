@@ -30,6 +30,7 @@ class FastISS : public sc_module {
   struct Param {
     sc_time instruction_cost = sc_time(2.5, SC_NS);
     sc_time quantum = sc_time(40, SC_NS);
+    uint64_t launch_event = 0;
     std::vector<LocalRegion> local_regions;
     LV_SCHEMA(FastISS, Param,
               LV_FIELD(instruction_cost,
@@ -37,6 +38,7 @@ class FastISS : public sc_module {
               LV_FIELD(quantum,
                        "Local-time threshold for synchronization at "
                        "cost-accounting points"),
+              LV_FIELD(launch_event, "Launch timing MMIO address (zero disables)"),
               LV_FIELD(local_regions,
                        "Regions eligible for private DMI execution"))
   };
@@ -53,9 +55,17 @@ class FastISS : public sc_module {
   sc_in<bool> *sw_int() { return &sw_interrupt_; }
   sc_in<bool> *timer_int() { return &timer_interrupt_; }
   lv::stats::Group stats() const { return stats_; }
+  void watch_activity(lv::stats::Expr counter) { timing_.Attach(counter); }
+  std::string finish_launches(lv::stats::Group system) const {
+    auto csv = timing_.ledger.Csv();
+    lv::stats::Metric cycles(&system, "sim_cycles", "Elapsed system clock periods");
+    cycles.set(sc_time_stamp().value() / clock_->period().value());
+    return csv;
+  }
 
  private:
   class Memory;
+  LaunchRegister timing_;
   const Param param_;
   sc_in<bool> clk_{"clock"};
   sc_in<bool> ext_interrupt_{"ext_interrupt"};
@@ -67,10 +77,14 @@ class FastISS : public sc_module {
   std::unique_ptr<Memory> memory_;
   sc_time local_ = SC_ZERO_TIME;
   struct Stats : lv::stats::Group {
+    Metric kernel_elapsed_cycles, kernel_launch_latency_cycles, kernel_launches;
     Metric instructions, dmi_fetches, dmi_reads, dmi_writes;
     Metric at_fetches, at_reads, at_writes, synchronizations;
     explicit Stats(const char *name)
         : Group(name),
+          LV_STAT(kernel_elapsed_cycles, "Total dispatch to final retirement cycles"),
+          LV_STAT(kernel_launch_latency_cycles, "Total cycles to first enqueue"),
+          LV_STAT(kernel_launches, "Completed non-aborted launches"),
           LV_STAT(instructions,
                   "Fetched instructions charged fixed execution cost"),
           LV_STAT(dmi_fetches, "Instruction fetches using a DMI pointer"),
@@ -244,6 +258,16 @@ class FastISS::Memory : public TLM_MemIF {
   }
   template <class T, class F>
   void Store(uint64_t address, T value, F fallback) {
+    if (owner_.param_.launch_event && address == owner_.param_.launch_event) {
+      if (sizeof(T) != 8) throw std::logic_error("invalid CP event store width");
+      owner_.Synchronize();
+      owner_.timing_.Write(value, *owner_.clock_);
+      const auto &ledger = owner_.timing_.ledger;
+      owner_.stats_.kernel_elapsed_cycles.set(ledger.elapsed);
+      owner_.stats_.kernel_launch_latency_cycles.set(ledger.latency);
+      owner_.stats_.kernel_launches.set(ledger.completed);
+      return;
+    }
     const auto *grant = Grant(address, sizeof(T), true);
     if (grant) {
       owner_.stats_.dmi_writes++;
@@ -350,6 +374,10 @@ LV_BINDING(cp, FastISS)
     .property("sw_int", &FastISS::sw_int, lv::doc("Software interrupt input"))
     .property("timer_int", &FastISS::timer_int,
               lv::doc("Timer interrupt input"))
+    .method("watch_activity", &FastISS::watch_activity, lv::params("counter"),
+            lv::doc("Sample a live activity counter at kernel boundaries"))
+    .method("finish_launches", &FastISS::finish_launches, lv::params("system"),
+            lv::doc("Record simulation length and return closed launch intervals"))
     .property("stats", &FastISS::stats,
               lv::doc("Initiator path and synchronization statistics"));
 

@@ -125,7 +125,9 @@ static bool sm_alloc(uint64_t local_mem_size, volatile struct sm_mmio **smp,
 }
 
 void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
+  cp_launch_event(kLaunchStart);
   if (!valid_kernel_dispatch_packet(packet)) {
+    cp_launch_event(kLaunchAbort);
     signal_kernel_failure(packet, kFsaKernelCompletionBadDimension);
     return;
   }
@@ -159,6 +161,7 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
   kernel_state_buf[kid].status = (FsaKernelStatus){0};
 
   if (kernel_state_buf[kid].wg_left == 0) {
+    cp_launch_event(kLaunchAbort);
     signal_kernel_failure(packet, kFsaKernelCompletionBadDimension);
     cp_kernel_state_buf_free(kid);
     return;
@@ -251,6 +254,7 @@ void handle_kernel_dispatch_packet(KernelDispatchPacket *packet) {
     sm->ENQ_INFO_PTR = (uint64_t)&wgi_buf[wbid];
     sm->ENQ_NUM_THREADS = wginfo.num_threads;
     asm volatile("fence w, w" ::: "memory");
+    if ((x | y | z) == 0) cp_launch_event(kFirstEnqueue);
     sm->ENQ_VALID = 1;
   } while (update_id(num_x, num_y, num_z, &x, &y, &z));
 }

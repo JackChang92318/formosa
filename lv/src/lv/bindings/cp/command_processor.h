@@ -17,11 +17,25 @@
 #include <cstdint>
 #include <string>
 
+#include <liblv/statistics.h>
+
 #include "gdbstub.h"
+#include "launch_ledger.h"
 #include "rv64/mem_if.h"
 #include "rv64/rv64.h"
 
 namespace cp {
+
+// Owned by the executing CP, after settling any local instruction time.
+class LaunchRegister {
+ public:
+  void Write(uint64_t event, const sc_clock &clock);
+  void Attach(lv::stats::Expr counter) { counters_.push_back(counter); }
+  LaunchLedger ledger;
+
+ private:
+  std::vector<lv::stats::Expr> counters_;
+};
 
 class TLM_MemIF : public instr_memory_if,
                   public data_memory_if,

@@ -171,6 +171,10 @@ if args[-2] != "no-stats":
         assert names() == {"rodinia-kmeans", "shoc-scan"}
         baseline = build_result(out)
         written = json.loads((out / "result.json").read_text())
+        for name, metrics in written["metrics"].items():
+            wall = json.loads((out / name / "case.json").read_text())["sim_wall_seconds"]
+            assert wall > 0 and metrics["sim_wall_seconds"] == wall
+            assert baseline["metrics"][name]["sim_wall_seconds"] == wall
         assert written["commit"] == "fixture"
         assert written["branch"] == "fixture-branch"
         run("opencl-extra/*")

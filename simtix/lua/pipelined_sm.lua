@@ -258,6 +258,7 @@ function PipelinedSM.new(name, options)
   -- Stats
   self.stats = stats.Group("PipelinedSM" .. id)
   self.stats:add_sub_group(self._core.stats)
+  self.active_cycles = self._core.stats:get("active_cycles")
   self.stats:add_sub_group(self._icache.stats)
   self.stats:add_sub_group(self._dcache.stats)
   self.stats:add_sub_group(self._local_mem.stats)

@@ -130,6 +130,7 @@ function System.new(name, config, opts)
 
   -- CP subsys
   self._cp = cp.FastISS("cp", 0, {
+    launch_event = addr.cp_launch_event,
     instruction_cost = system.cp.instruction_cost_cycles * self._period,
     quantum = system.cp.quantum_cycles * self._period,
     local_regions = {
@@ -399,9 +400,18 @@ function System.new(name, config, opts)
   self.stats:add_sub_group(self._cp.stats)
   for _, sm in ipairs(self._sm) do
     self.stats:add_sub_group(sm.stats)
+    if sm.active_cycles then self._cp:watch_activity(sm.active_cycles) end
   end
 
   return self
+end
+
+function System:finish_statistics(filename)
+  local launches = self._cp:finish_launches(self.stats)
+  local directory = filename:match("^(.*[/])") or ""
+  local file = assert(io.open(directory .. "launches.csv", "w"))
+  assert(file:write(launches))
+  assert(file:close())
 end
 
 function System:_initialize()

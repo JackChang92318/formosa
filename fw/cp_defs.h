@@ -15,6 +15,13 @@
 #include "command_packet.h"
 #include "dma.h"
 
+// CP-private, synchronous event store (cp::LaunchLedger::Event).
+enum cp_launch_event { kLaunchStart = 1, kFirstEnqueue, kLaunchEnd, kLaunchAbort };
+
+static inline void cp_launch_event(enum cp_launch_event event) {
+  *(volatile uint64_t *)FSA_CP_LAUNCH_EVENT = event;
+}
+
 // CP Parameters — bases from generated formosa_addr_map.h
 #ifndef CP_BASE
 #define CP_BASE ((uintptr_t)FSA_CP_BASE)

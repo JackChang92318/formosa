@@ -56,7 +56,10 @@ function run(target, opt)
     argv = table.join(opt.wrapper, { "--", binary }, argv)
     binary = "python3"
   end
-  local passed = import("testing").run_with(binary, argv, opt)
+  local testing = import("testing")
+  local started = os.mclock()
+  local passed = testing.run_with(binary, argv, opt)
+  local sim_wall_seconds = (os.mclock() - started) / 1000
   if perf then
     io.writefile(path.join(output, "stdout.log"), opt.stdout or "")
     io.writefile(path.join(output, "stderr.log"), opt.stderr or "")
@@ -82,6 +85,7 @@ function run(target, opt)
     json.mark_as_array(inputs)
     json.savefile(path.join(output, "case.json"), {
       passed = passed,
+      sim_wall_seconds = sim_wall_seconds,
       name = opt.name,
       args = args,
       wrapper = wrapper,
