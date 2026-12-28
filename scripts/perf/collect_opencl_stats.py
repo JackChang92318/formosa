@@ -9,6 +9,7 @@ import hashlib
 import json
 import math
 import os
+import re
 import tomllib
 from pathlib import Path
 import sys
@@ -136,6 +137,53 @@ def numeric_stats(data, prefix=""):
     return result
 
 
+def aggregate(metrics):
+    """Keep legacy SM0 aliases. Add sums only over peer modules."""
+    def count(key):
+        value = metrics.get(key)
+        if type(value) is not int or value < 0:
+            raise ValueError(f"Missing or invalid counter: {key}")
+        return value
+
+    def cache(prefix, paths):
+        keys = [path + ".total_hits" for path in paths]
+        misses = [path + ".total_misses" for path in paths]
+        if not any(k in metrics for k in keys + misses):
+            return  # Older core-only fixtures have no cache module.
+        h, m = sum(map(count, keys)), sum(map(count, misses))
+        metrics[prefix + "_total_hits"] = h
+        metrics[prefix + "_total_misses"] = m
+        metrics[prefix + "_hit_rate"] = 100 * h / (h + m) if h + m else "unavailable"
+
+    ids = {int(m[1]) for k in metrics if (m := re.match(r"System\.PipelinedSM(\d+)\.", k))}
+    if not ids:
+        return
+    if ids != set(range(len(ids))):
+        raise ValueError("Non-contiguous SM identifiers")
+    sms = [f"System.PipelinedSM{i}" for i in sorted(ids)]
+    metrics["num_sm"] = len(sms)
+    counters = {"total_instret"}
+    for key in metrics:
+        match = re.fullmatch(r"System\.PipelinedSM\d+\.PipelinedCore\.((?:total|committed)_\w+_instr)", key)
+        if match:
+            counters.add(match[1])
+    for key in sorted(counters):
+        metrics["all_sm_" + key] = sum(count(sm + ".PipelinedCore." + key) for sm in sms)
+    for name in ("ICache", "DCache"):
+        cache("all_sm_" + name.lower(), [sm + "." + name for sm in sms])
+    cache("l2", ["System.L2Cache"])
+    if any(k.startswith("System.dram_") for k in metrics):
+        for op in ("read_bytes", "write_bytes"):
+            total, gated = "dram_" + op, "dram_kernel_" + op
+            metrics[total] = count("System." + total)
+            metrics[gated] = count("System." + gated)
+            if metrics[gated] > metrics[total]:
+                raise ValueError(f"{gated} exceeds total")
+        cycles = count("kernel_elapsed_cycles")
+        payload = metrics["dram_kernel_read_bytes"] + metrics["dram_kernel_write_bytes"]
+        metrics["dram_bytes_per_cycle"] = payload / cycles if cycles else "unavailable"
+
+
 def collect(input_dir, cases=None):
     metrics = {}
     if cases is None:
@@ -165,6 +213,7 @@ def collect(input_dir, cases=None):
         for name, dotted_path in (METRICS | TIMING_METRICS).items():
             if dotted_path in test_metrics:
                 test_metrics[name] = test_metrics[dotted_path]
+        aggregate(test_metrics)
         key = (
             path.parent.relative_to(input_dir).as_posix()
             if path.name == "stats.toml"

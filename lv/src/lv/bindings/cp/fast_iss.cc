@@ -55,6 +55,7 @@ class FastISS : public sc_module {
   sc_in<bool> *sw_int() { return &sw_interrupt_; }
   sc_in<bool> *timer_int() { return &timer_interrupt_; }
   lv::stats::Group stats() const { return stats_; }
+  lv::stats::Expr launch_open() const { return open_; }
   void watch_activity(lv::stats::Expr counter) { timing_.Attach(counter); }
   std::string finish_launches(lv::stats::Group system) const {
     auto csv = timing_.ledger.Csv();
@@ -66,6 +67,9 @@ class FastISS : public sc_module {
  private:
   class Memory;
   LaunchRegister timing_;
+  // Live gate for downstream observers, not an accumulated statistic.
+  lv::stats::Group signals_{"signals"};
+  lv::stats::Metric open_{&signals_, "open", "CP dispatch interval in progress"};
   const Param param_;
   sc_in<bool> clk_{"clock"};
   sc_in<bool> ext_interrupt_{"ext_interrupt"};
@@ -263,6 +267,7 @@ class FastISS::Memory : public TLM_MemIF {
       owner_.Synchronize();
       owner_.timing_.Write(value, *owner_.clock_);
       const auto &ledger = owner_.timing_.ledger;
+      owner_.open_.set(ledger.open());
       owner_.stats_.kernel_elapsed_cycles.set(ledger.elapsed);
       owner_.stats_.kernel_launch_latency_cycles.set(ledger.latency);
       owner_.stats_.kernel_launches.set(ledger.completed);
@@ -374,6 +379,8 @@ LV_BINDING(cp, FastISS)
     .property("sw_int", &FastISS::sw_int, lv::doc("Software interrupt input"))
     .property("timer_int", &FastISS::timer_int,
               lv::doc("Timer interrupt input"))
+    .property("launch_open", &FastISS::launch_open,
+              lv::doc("Live dispatch interval indicator"))
     .method("watch_activity", &FastISS::watch_activity, lv::params("counter"),
             lv::doc("Sample a live activity counter at kernel boundaries"))
     .method("finish_launches", &FastISS::finish_launches, lv::params("system"),

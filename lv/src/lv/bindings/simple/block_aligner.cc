@@ -6,6 +6,8 @@
 #include <liblv/common/tlm_sink.h>
 #include <liblv/common/tlm_source.h>
 #include <liblv/mm/pool.h>
+#include <liblv/statistics.h>
+#include <optional>
 #include <sysc/kernel/sc_module.h>
 #include <sysc/kernel/sc_thread_process.h>
 #include <sysc/utils/sc_report.h>
@@ -51,6 +53,8 @@ class BlockAligner : public sc_module {
       tlm_utils::simple_initiator_socket<BlockAligner>::base_target_socket_type;
   using Source = const tlm_utils::simple_target_socket<lv::TlmSink>;
 
+  lv::stats::Group stats() const { return stats_; }
+  void set_gate(lv::stats::Expr gate) { gate_ = gate; }
   Source *from_port() const;
   void set_to_target(Target *t);
   Target *to_target() const;
@@ -63,6 +67,12 @@ class BlockAligner : public sc_module {
     std::unique_ptr<unsigned char[]> byte_enable_ptr;
   };
 
+  std::optional<lv::stats::Expr> gate_;
+  lv::stats::Group stats_{"Ingress"};
+  lv::stats::Metric reads_{&stats_, "read_bytes", "Read payload bytes"};
+  lv::stats::Metric writes_{&stats_, "write_bytes", "Write payload bytes"};
+  lv::stats::Metric gated_reads_{&stats_, "gated_read_bytes", "Gated read bytes"};
+  lv::stats::Metric gated_writes_{&stats_, "gated_write_bytes", "Gated write bytes"};
   lv::TlmSink from_;
   lv::TlmSource to_;
   Target *to_target_;
@@ -128,6 +138,12 @@ void BlockAligner::handle_raw_to_align_fw() {
     check_raw_trans(*raw_trans);
 
     bool is_write = raw_trans->is_write();
+    // Count ingress once, before alignment expands a partial request.
+    if (is_write || raw_trans->is_read()) {
+      (is_write ? writes_ : reads_) += raw_data_len;
+      if (gate_ && static_cast<lv::stats::Integer>(*gate_))
+        (is_write ? gated_writes_ : gated_reads_) += raw_data_len;
+    }
     uint32_t offset = raw_addr - aligned_addr;
     std::unique_ptr<unsigned char[]> aligned_strb_(
         new unsigned char[align_size_]);
@@ -211,6 +227,9 @@ LV_BINDING(simple, BlockAligner)
           return std::make_shared<BlockAligner>(name, align_size);
         },
         lv::params("name", "align_size"), lv::doc("Create a TLM block aligner"))
+    .property("stats", &BlockAligner::stats, lv::doc("Timed ingress byte counts"))
+    .method("set_gate", &BlockAligner::set_gate, lv::params("gate"),
+            lv::doc("Sample a live predicate for gated byte counts"))
     .property("from", &BlockAligner::from_port,
               lv::doc("Unaligned request port"))
     .property("to", &BlockAligner::to_target, &BlockAligner::set_to_target,

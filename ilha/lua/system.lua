@@ -398,6 +398,16 @@ function System.new(name, config, opts)
 
   self.stats = stats.Group("System")
   self.stats:add_sub_group(self._cp.stats)
+  self.stats:add_sub_group(self._l2cache.stats)
+  self._aligner:set_gate(self._cp.launch_open)
+  for _, op in ipairs({ "read_bytes", "write_bytes" }) do
+    self.stats:add_integer_formula(
+      "dram_" .. op, "L2 egress payload bytes", self._aligner.stats:get(op)
+    )
+    self.stats:add_integer_formula(
+      "dram_kernel_" .. op, "L2 egress while dispatch is open", self._aligner.stats:get("gated_" .. op)
+    )
+  end
   for _, sm in ipairs(self._sm) do
     self.stats:add_sub_group(sm.stats)
     if sm.active_cycles then self._cp:watch_activity(sm.active_cycles) end

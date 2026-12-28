@@ -17,7 +17,74 @@ from collect_opencl_stats import build_result, collect
 from compare_opencl_perf import comparable_deltas, markdown_table
 
 
+def test_scaling():
+    with tempfile.TemporaryDirectory() as directory:
+        path = Path(directory) / "example.toml"
+
+        def sm(i, hits, misses, active):
+            return f"""
+[System.PipelinedSM{i}.PipelinedCore]
+active_cycles = {active}
+total_instret = {active * 2}
+ipc = 2.0
+[System.PipelinedSM{i}.DCache]
+total_hits = {hits}
+total_misses = {misses}
+hit_rate = {10.0 * hits}
+[System.PipelinedSM{i}.DCache.bank0]
+total_hits = {hits}
+total_misses = {misses}
+[System.PipelinedSM{i}.ICache]
+total_hits = 0
+total_misses = 0
+hit_rate = nan
+"""
+
+        first = sm(0, 9, 1, 4)
+        path.write_text(first)
+        one = collect(path.parent)["example"]
+        aliases = dict(total_instret=8, active_cycles=4, ipc=2.0, dcache_hit_rate=90.0,
+                       dcache_total_misses=1, icache_hit_rate=None, icache_total_misses=0)
+        assert all(one[k] == v for k, v in aliases.items())
+        # Unequal activity windows, with no summed active time used as elapsed.
+        second = sm(1, 1, 9, 7)
+        shared = """
+[System]
+dram_read_bytes = 64
+dram_write_bytes = 32
+dram_kernel_read_bytes = 32
+dram_kernel_write_bytes = 8
+[System.cp]
+kernel_elapsed_cycles = 10
+[System.L2Cache]
+total_hits = 3
+total_misses = 1
+"""
+        path.write_text(first + second + shared)
+        two = collect(path.parent)["example"]
+        assert all(two[k] == v for k, v in aliases.items())
+        assert two["all_sm_total_instret"] == 22
+        assert two["System.PipelinedSM1.PipelinedCore.active_cycles"] == 7
+        assert two["all_sm_dcache_total_hits"] == two["all_sm_dcache_total_misses"] == 10
+        assert two["all_sm_dcache_hit_rate"] == 50
+        assert two["all_sm_icache_hit_rate"] == "unavailable"
+        assert two["l2_hit_rate"] == 75 and two["dram_bytes_per_cycle"] == 4
+        path.write_text(first + shared.replace("cycles = 10", "cycles = 0"))
+        assert collect(path.parent)["example"]["dram_bytes_per_cycle"] == "unavailable"
+        path.write_text(first + second.replace("total_hits = 1", "total_hits = 11"))
+        assert collect(path.parent)["example"]["all_sm_dcache_hit_rate"] == 100 * 20 / 30
+        for broken in [second.replace("total_hits = 1", ""), sm(1, -1, 9, 7),
+                       sm(2, 1, 9, 7), shared.replace("read_bytes = 64", "read_bytes = 1")]:
+            path.write_text(first + broken)
+            try:
+                collect(path.parent)
+            except ValueError:
+                continue
+            raise AssertionError("Invalid counter set accepted")
+
+
 def main():
+    test_scaling()
     repo = Path(__file__).resolve().parents[2]
     with tempfile.TemporaryDirectory(prefix="perf fixture ") as tmp:
         root = Path(tmp)
