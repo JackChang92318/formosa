@@ -27,35 +27,34 @@ for case in sorted(cases):
     metadata = cases[case]
     stats = metrics[case]
 
-    serialized = json.dumps(
-        metadata,
-        sort_keys=True
+    serialized = json.dumps(metadata, sort_keys=True)
+
+    input_hash = hashlib.sha256(serialized.encode("utf-8")).hexdigest()
+
+    rows.append(
+        [
+            case,
+            metadata["config"],
+            input_hash,
+            stats["active_cycles"],
+            stats["System.PipelinedSM0.PipelinedCore.collect_queue_full_stall_cycles"],
+        ]
     )
-
-    input_hash = hashlib.sha256(
-        serialized.encode("utf-8")
-    ).hexdigest()
-
-    rows.append([
-        case,
-        metadata["config"],
-        input_hash,
-        stats["active_cycles"],
-        stats["System.PipelinedSM0.PipelinedCore.collect_queue_full_stall_cycles"]
-    ])
 
 output = ROOT / "baseline.csv"
 
 with output.open("x", newline="") as f:
     writer = csv.writer(f, lineterminator="\n")
 
-    writer.writerow([
-        "case",
-        "config",
-        "input_hashes",
-        "active_cycles",
-        "collect_queue_full_stall_cycles"
-    ])
+    writer.writerow(
+        [
+            "case",
+            "config",
+            "input_hashes",
+            "active_cycles",
+            "collect_queue_full_stall_cycles",
+        ]
+    )
 
     writer.writerows(rows)
 
