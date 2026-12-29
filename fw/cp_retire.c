@@ -142,6 +142,7 @@ void cp_retire_sm(void *args) {
       continue;
     }
 
+    /* 每完成一個 Work-group，就將剩餘 Work-group 數量減少一次。 */
     kstate->wg_left--;
     DPRINTF("[R]left_after:%d\r\n", kstate->wg_left);
 
@@ -152,7 +153,10 @@ void cp_retire_sm(void *args) {
       kstate->status = kstatus;
     }
 
+    /* 紀錄end事件的地方 */
     if (kstate->wg_left == 0) {
+      /* 當最後一個 Work-group 完成，就通知模擬器關閉 Kernel 計時區間。 */
+      cp_kernel_event(kKernelEventEnd);
       DPRINTF("[R]KDone:%d\r\n", kid);
 
       const FsaCompletionToken completion_token = kstate->completion_token;
@@ -160,9 +164,13 @@ void cp_retire_sm(void *args) {
       if (kstatus_ptr != 0) {
         memcpy((void *)kstatus_ptr, &kstate->status, sizeof(kstate->status));
       }
+
+      /* 負責發布 Kernel 完成結果，讓 Host 得知工作已經完成。 */
       cp_publish_completion(completion_token, kstate->result);
       DPRINTF("[R]WriteCompletion token=0x%lx result=%u\r\n",
               (unsigned long)completion_token, (unsigned)kstate->result);
+
+      /* 釋放 Kernel State。 */
       cp_kernel_state_buf_free(kid);
     }
   }
