@@ -1,0 +1,98 @@
+=== Date ===
+2026-12-24T17:51:04+08:00
+=== FORMOSA Commit ===
+8cfb9d9788acb808349ea19f29c368241af3bbe4
+8cfb9d97 Merge branch 'feat/l1-bypass-read-pass' into 'main'
+=== Docker Image ===
+ghcr.io/formosa-gpgpu/formosa:sha-b857b8013a17e49b9d555823b09e8f940499ab65@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573
+=== Image Digest ===
+["ghcr.io/formosa-gpgpu/formosa@sha256:a443b4248538a1fee79bb797a50a432bf1ea5ca84841057c88179a687e7a1573"]
+=== CPU Information ===
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Byte Order:                              Little Endian
+Address sizes:                           39 bits physical, 48 bits virtual
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+NUMA node(s):                            1
+Vendor ID:                               GenuineIntel
+CPU family:                              6
+Model:                                   154
+Model name:                              12th Gen Intel(R) Core(TM) i5-12500H
+Stepping:                                3
+CPU MHz:                                 3110.400
+BogoMIPS:                                6220.80
+Virtualization:                          VT-x
+Hypervisor vendor:                       Microsoft
+Virtualization type:                     full
+L1d cache:                               96 KiB
+L1i cache:                               64 KiB
+L2 cache:                                2.5 MiB
+L3 cache:                                18 MiB
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Mitigation; Clear Register File
+Vulnerability Retbleed:                  Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities
+=== Memory ===
+              total        used        free      shared  buff/cache   available
+Mem:          1.9Gi       484Mi       940Mi        48Mi       479Mi       1.3Gi
+Swap:         2.0Gi       166Mi       1.8Gi
+=== Disk Space ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdf       1007G   61G  896G   7% /
+=== Docker Version ===
+Docker version 29.10.2, build 57d3ebd
+=== Resource Limits ===
+WSL2 memory: 2GB
+WSL2 processors: 4
+WSL2 swap: 2GB
+Container memory: 1500MiB
+Container memory+swap: 2500MiB
+Container CPU quota: 2
+Build jobs: 1
+=== Flake Lock Hash ===
+a37f135aea8b61f670102817cb61f224393f58872ece60041f747dff9c6c2ecb  flake.lock
+=== Companion Repository Access ===
+formosa-llvm commit=f5837fa686b00a2dc4c8cdf79b900b39189e8fdb
+HTTP status: 200
+formosa-mesa commit=a3dc4c344de16e4f7a016030415c343b0bceaaa5
+HTTP status: 200
+formosa-pocl commit=5d5b8b9e6184938bfe1a5817a48d3e6d8c5fb415
+HTTP status: 200
+
+=== Environment Troubleshooting ===
+Initial CI subset: 0/9 passed.
+The container lacked the standard /tmp directory.
+Created /tmp with permission 1777.
+Rodinia Kmeans diagnostic: 1/1 passed after the fix.
+Diagnostic test duration: 3.494 seconds.
+No FORMOSA source code changes were required for this fix.
+
+=== CI Subset Verification ===
+Command: xmake perf -j1 --ci -o results/env/ci-retry1
+Tests passed: 9/9 (100%)
+Test execution time: 74.036 seconds
+CI wall_seconds: 78.845
+Result: results/env/ci-retry1/result.json
+Cases: results/env/ci-retry1/cases.json
+POCL_DEBUG: disabled
