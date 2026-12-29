@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 FORMOSA term project contributors
+# SPDX-License-Identifier: Apache-2.0
+
+remote_url="$2"
+
+# Only handle pushes to the team repository.
+case "$remote_url" in
+    https://github.com/JackChang92318/formosa|\
+    https://github.com/JackChang92318/formosa.git|\
+    git@github.com:JackChang92318/formosa|\
+    git@github.com:JackChang92318/formosa.git)
+        ;;
+    *)
+        exit 0
+        ;;
+esac
+
+while read -r local_ref local_oid remote_ref remote_oid; do
+
+    # Ignore branch deletions and non-branch refs.
+    case "$local_ref" in
+        "(delete)") continue ;;
+    esac
+
+    case "$remote_ref" in
+        refs/heads/*) ;;
+        *) continue ;;
+    esac
+
+    branch="${remote_ref#refs/heads/}"
+
+    # Ignore protected and upstream contribution branches.
+    case "$branch" in
+        main|develop|upstream/*)
+            continue
+            ;;
+    esac
+
+    # Only generate links for URL-safe branch names.
+    case "$branch" in
+        *[!a-zA-Z0-9._/-]*) continue ;;
+    esac
+
+    printf "\nTeam Pull Request (use after successful push):\n"
+    printf "https://github.com/JackChang92318/formosa/compare/develop...%s?expand=1\n\n" "$branch"
+
+done
+
+exit 0
