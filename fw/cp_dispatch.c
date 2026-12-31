@@ -76,6 +76,8 @@ void cp_dispatch(void *args) {
     /* Spin until cmd buffer updated */
     DPRINTF("[D]PollCMD\r\n");
 
+    /* 如果前一個 Kernel 尚未完成，新的 Host Kernel Dispatch Packet 就必須等待。
+     */
     while (cp->CP_RD_PTR == cp->CP_WR_PTR || cp_memory_copy_is_active() ||
            host_launch_packet_is_blocked(&cmd_ring[cp->CP_RD_PTR])) {
       if (cp_reboot_is_requested()) {
